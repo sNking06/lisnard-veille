@@ -1,0 +1,25 @@
+{
+  "id": "7713625380787096865",
+  "date": "2026-11-29T16:06:07+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7713625380787096865",
+  "statut": "ok",
+  "integration": {
+    "type": "tiktok",
+    "id": "7713625380787096865"
+  },
+  "resume": "Vidéo : l'auteur annonce que sa première mesure pour augmenter le salaire net serait de baisser de 3 points la CSG sur les actifs, avec d'autres baisses de cotisations financées par des baisses de dépenses (« cotisez moins pour gagner plus »), pour au moins 200 € net de plus par mois sur les fiches de paie. Faisabilité non évaluée (pas de recherche web) ; le chiffrage de 200 € n'est pas établi ici.",
+  "base_du_resume": "transcription automatique (non relue)",
+  "citations": [
+    "baisser de 3 points la CSG sur les actifs",
+    "cotisez moins pour gagner plus"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-11-29T17:45:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-11-29 17:47, sans recherche web)",
+  "notes": "Contient une proposition fiscale (CSG), résumé seul sans évaluation de faisabilité."
+}
