@@ -1,0 +1,25 @@
+{
+  "id": "7713495507804409127",
+  "date": "2026-11-29T07:42:16+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7713495507804409127",
+  "statut": "ok",
+  "integration": {
+    "type": "tiktok",
+    "id": "7713495507804409127"
+  },
+  "resume": "Vidéo : l'auteur présente un projet de parc canin de plus de 1 000 m² aux Hespérides (Cannes), annoncé pour le second semestre 2027, avec square rénové interdit aux chiens, petits terrains de football, aire de jeux inclusive pour enfants handicapés et espace ping-pong/pique-nique. Projet municipal local ; faisabilité non évaluée (pas de recherche web).",
+  "base_du_resume": "transcription automatique (non relue)",
+  "citations": [
+    "nous allons lancer la réalisation d'un grand parc canin",
+    "plus de 1.000m²"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-11-29T09:45:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-11-29 09:47, sans recherche web)",
+  "notes": "Projet d'aménagement municipal local, résumé seul, sans évaluation de faisabilité."
+}
