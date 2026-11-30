@@ -1,0 +1,25 @@
+{
+  "id": "7713638474401860903",
+  "date": "2026-11-29T16:56:55+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7713638474401860903",
+  "statut": "ok",
+  "integration": {
+    "type": "tiktok",
+    "id": "7713638474401860903"
+  },
+  "resume": "Vidéo : l'auteur défend l'introduction d'une part de capitalisation dans le système de retraite, en y consacrant 1 point de PIB par an pour atteindre à terme 25 à 30 % de capitalisation, tout en conservant une part de répartition et de solidarité intergénérationnelle. Il affirme que l'épargne retraite rapporte plus que la répartition, y compris après les krachs boursiers. Faisabilité non évaluée (pas de recherche web) ; ces affirmations de rendement ne sont pas vérifiées ici.",
+  "base_du_resume": "transcription automatique (non relue)",
+  "citations": [
+    "1 point de PIB par an à la capitalisation",
+    "25 30% de capitalisation"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-11-30T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-11-30 09:47, sans recherche web)",
+  "notes": "Contient une proposition (capitalisation des retraites), résumé seul sans évaluation de faisabilité."
+}
