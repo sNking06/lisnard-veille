@@ -1,0 +1,25 @@
+{
+  "id": "2127750826315731382",
+  "date": "2026-12-01T13:05:03.000Z",
+  "source": "x",
+  "lien": "https://x.com/davidlisnard/status/2127750826315731382",
+  "statut": "ok",
+  "resume": "Publication (citant un post d'actualité) : l'auteur critique la condamnation du maire de Béziers (un an d'inéligibilité), estime qu'elle accroît l'insécurité juridique des maires, exprime son soutien et appelle à « un Droit non contradictoire ». Pas de mesure précise ; faits non vérifiés de façon indépendante.",
+  "base_du_resume": "texte complet de la publication (collecté via MCP X natif)",
+  "citations": [
+    "insécurité juridique",
+    "vivement le bon sens"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-01T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-01 17:47, sans recherche web)",
+  "integration": {
+    "type": "x",
+    "id": "2127750826315731382"
+  },
+  "notes": "Résumé seul. Le post cité (10 000 € d'amende, un an d'inéligibilité) est un relais de presse non vérifié."
+}

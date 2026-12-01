@@ -1,0 +1,24 @@
+{
+  "id": "2127750826315731382",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-01T13:05:03.000Z",
+  "url": "https://x.com/davidlisnard/status/2127750826315731382",
+  "texte": "Condamné par la justice de l’Etat parce qu’il a refusé de marier quelqu’un que l’Etat avait interdit d’être là !\n\nAvec entre autres une peine d’un an d’inégibilité, quelques mois après avoir gagné les élections à plus de 65 %.\n\nC’est absurde, c’est injuste, c’est grave. \n\nEt cela contribue à mettre toujours plus chaque maire en insécurité juridique.\n\nSoutien à @Menard_off et vivement un Droit non contradictoire, vivement le bon sens !",
+  "citation": {
+    "id": "2127745950571778307",
+    "texte": "Béziers Robert Ménard condamné à 10.000 euros d’amende et un an d’inéligibilité. →https://t.co/lzBA35ufVg https://t.co/KTSq8K3Jgo",
+    "auteur_id": null
+  },
+  "metriques": {
+    "bookmark_count": 74,
+    "impression_count": 83822,
+    "like_count": 5738,
+    "quote_count": 62,
+    "reply_count": 263,
+    "retweet_count": 1046
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

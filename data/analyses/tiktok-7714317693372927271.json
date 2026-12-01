@@ -1,0 +1,25 @@
+{
+  "id": "7714317693372927271",
+  "date": "2026-12-01T12:52:39+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7714317693372927271",
+  "statut": "ok",
+  "resume": "Vidéo courte : l'auteur affirme qu'il y a eu 370 000 titres de séjour supplémentaires l'an dernier, et environ 500 000 personnes en situation légale en comptant les demandeurs d'asile, ce qu'il juge « pas tenable ». Il plaide pour choisir qui on accueille, avec des conditions d'intégration et d'assimilation. Aucune mesure précise dans cet extrait ; chiffres non vérifiés.",
+  "base_du_resume": "transcription automatique (non relue)",
+  "citations": [
+    "pas tenable",
+    "choisir qui on accueille"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-01T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-01 17:47, sans recherche web)",
+  "integration": {
+    "type": "tiktok",
+    "id": "7714317693372927271"
+  },
+  "notes": "Résumé seul. Chiffres cités non vérifiés (« pays qui accueille le plus de demandeurs d'asile au monde » : non établi)."
+}
