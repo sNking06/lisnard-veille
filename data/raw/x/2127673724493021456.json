@@ -1,0 +1,20 @@
+{
+  "id": "2127673724493021456",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-01T07:58:40.000Z",
+  "url": "https://x.com/davidlisnard/status/2127673724493021456",
+  "texte": "Chers abonnés. Pour d’évidentes raisons quantitatives, je ne peux matériellement plus lire les messages qui me sont directement adressés sur les boîtes personnelles de mes réseaux sociaux, notamment sur X.\n\nEn outre s’agissant des demandes ou dossiers, il m’est impossible de répondre via les réseaux sociaux pour ces raisons matérielles mais aussi pour des raisons déontologiques. \n\nPar conséquent, pour tout ce qui nécessite un suivi, je vous remercie de vous adresser, selon les demandes, par mail, courrier ou téléphone à mes secrétariats respectifs de la mairie de Cannes, de l’Association des Maires de France ou de Nouvelle Énergie.\n\nMairie de Cannes \n\n- mail : secretariat-david.lisnard@ville-cannes.fr\n- Tel : 04 97 06 40 00\n- Courrier : 1, place Bernard Cornut-Gentille, 06400 Cannes \n\nAssociation des maires de France\n\n- mail : cabinet@amf.asso.fr\n- Tel : 01 44 18 13 56\n- Courrier : 41 quai d’Orsay, 75007 Paris\n\nNouvelle Énergie\n\n- mail : contact@unenouvelleenergie.fr\n- Tel : 01 45 71 08 14\n- Courrier : 69, rue des Entrepreneurs, 75015 Paris\n\nMerci de votre compréhension. Et je reste plus que jamais à votre disposition.",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 14,
+    "impression_count": 12270,
+    "like_count": 318,
+    "quote_count": 4,
+    "reply_count": 27,
+    "retweet_count": 53
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

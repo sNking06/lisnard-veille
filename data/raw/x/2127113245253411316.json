@@ -1,0 +1,20 @@
+{
+  "id": "2127113245253411316",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-11-29T18:51:32.000Z",
+  "url": "https://x.com/davidlisnard/status/2127113245253411316",
+  "texte": "L’essai dans les arrêts à la 85 ème ! Pour un ultime renversement. Sublime victoire française. 🔥🇫🇷🏉😎",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 49,
+    "impression_count": 186084,
+    "like_count": 10987,
+    "quote_count": 17,
+    "reply_count": 169,
+    "retweet_count": 478
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2127654448075837865",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-01T06:42:04.000Z",
+  "url": "https://x.com/davidlisnard/status/2127654448075837865",
+  "texte": "Toujours le même réflexe étatiste qui suspecte et complique la réussite.\n\nCette modification de l’IS proposée par le RN pénaliserait les entreprises qui veulent croître et serait un frein de plus à l’investissement et à l’embauche.\n\nOn n’aide pas les entrepreneurs en compliquant l’impôt, mais en réduisant la dépense publique pour baisser les impôts de production et libérer les forces vives de la nation.\n\nTout le contraire de l'interventionnisme du RN comme de tant d’autres.",
+  "citation": {
+    "id": "2127528623326335487",
+    "texte": "« Libérer l’économie » avec un IS progressif qui découragerait la croissance des entreprises, les pousserait à se fragmenter artificiellement et augmenterait leurs coûts de conformité ? https://t.co/PLCGRFIHpE",
+    "auteur_id": null
+  },
+  "metriques": {
+    "bookmark_count": 13,
+    "impression_count": 20121,
+    "like_count": 816,
+    "quote_count": 7,
+    "reply_count": 80,
+    "retweet_count": 197
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

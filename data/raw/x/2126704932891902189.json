@@ -1,0 +1,24 @@
+{
+  "id": "2126704932891902189",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-11-28T15:49:02.000Z",
+  "url": "https://x.com/davidlisnard/status/2126704932891902189",
+  "texte": "Citons dans ce maccarthysme d’extrême gauche la complicité décomplexée de @franceinfo :\n\nDes militants extrémistes qui empêchent dans la violence un repas (!!) deviennent simplement « des centaines de personnes ».\n\nEt ce qui est « très controversé », c’est cette manière de faire porter à un événement pacifique et convivial la responsabilité du chaos. \n\nTout est scandaleux dans cette présentation des faits.\n\nNos impôts servent la propagande d’extrême gauche.\n\nAu passage, que fait l’ @Arcom_fr ?\n\nSoutien aux forces de l’ordre blessées, aux convives empêchés et aux organisateurs diffamés. \n\nEt vive la liberté de vivre, la liberté de pratiquer nos traditions !",
+  "citation": {
+    "id": "2126674292050182502",
+    "texte": "Des centaines de personnes rassemblées à Biarritz contre la tenue d'un banquet du très controversé \"Canon français\" https://t.co/eEnGr4Lhg1",
+    "auteur_id": null
+  },
+  "metriques": {
+    "bookmark_count": 231,
+    "impression_count": 276790,
+    "like_count": 11322,
+    "quote_count": 100,
+    "reply_count": 523,
+    "retweet_count": 2722
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

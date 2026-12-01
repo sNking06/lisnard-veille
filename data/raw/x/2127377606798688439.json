@@ -1,0 +1,20 @@
+{
+  "id": "2127377606798688439",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-11-30T12:22:00.000Z",
+  "url": "https://x.com/davidlisnard/status/2127377606798688439",
+  "texte": "Comment éviter l’énergie négative du ressentiment ? Le paradoxe de Tocqueville. https://t.co/pifpf2S84W",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 196,
+    "impression_count": 141988,
+    "like_count": 2156,
+    "quote_count": 43,
+    "reply_count": 298,
+    "retweet_count": 515
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

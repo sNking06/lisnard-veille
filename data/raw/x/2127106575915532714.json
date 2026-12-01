@@ -1,0 +1,24 @@
+{
+  "id": "2127106575915532714",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-11-29T18:25:02.000Z",
+  "url": "https://x.com/davidlisnard/status/2127106575915532714",
+  "texte": "Encore un représentant du bloc central. \n\nEncore une attaque paresseuse et déconnectée de la réalité du pays.\n\nLe RN n’est pas au pouvoir qu’il donne déjà dans la leçon de Raison. Comme tous les notables qui ont conduit à la dégringolade de notre pays.\n\nVivement @Nouv_Energie : le mouvement de ceux qui veulent s’en sortir !",
+  "citation": {
+    "id": "2127054978351235083",
+    "texte": "Un pays, ça ne se joue pas à la tronçonneuse, à la broyeuse. Ça se joue en faisant du sur-mesure, de la broderie, en faisant attention au peuple qui l’habite. Notre pays doit être reconstruit, redressé, recousu avec minutie. https://t.co/FUSqeAeElJ",
+    "auteur_id": null
+  },
+  "metriques": {
+    "bookmark_count": 46,
+    "impression_count": 102399,
+    "like_count": 2273,
+    "quote_count": 23,
+    "reply_count": 443,
+    "retweet_count": 419
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
