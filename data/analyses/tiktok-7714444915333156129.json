@@ -1,0 +1,25 @@
+{
+  "id": "7714444915333156129",
+  "date": "2026-12-01T21:06:18+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7714444915333156129",
+  "statut": "ok",
+  "resume": "Vidéo courte : l'auteur cite une phrase attribuée à Jean Jaurès (« c'est en allant vers la mer que le fleuve reste fidèle à sa source ») pour plaider qu'il ne faut pas opposer conservation et progrès, ni transmission et création. Propos de principe, aucune mesure précise.",
+  "base_du_resume": "transcription automatique (non relue)",
+  "citations": [
+    "conserver ce qui est bien",
+    "ne pas opposer la transmission et la création"
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-02T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-02 09:47, sans recherche web)",
+  "integration": {
+    "type": "tiktok",
+    "id": "7714444915333156129"
+  },
+  "notes": "Résumé seul. Attribution de la citation non vérifiée (l'auteur lui-même dit « on vérifiera »)."
+}
