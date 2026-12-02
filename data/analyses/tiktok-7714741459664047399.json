@@ -1,0 +1,25 @@
+{
+  "id": "7714741459664047399",
+  "date": "2026-12-02T16:17:10+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7714741459664047399",
+  "integration": {
+    "type": "tiktok",
+    "id": "7714741459664047399"
+  },
+  "resume": "Extrait d'une prise de parole (~1 min) : l'auteur affirme que le pouvoir d'achat dépend de la capacité à produire et plaide pour supprimer des contraintes administratives qui compliquent l'ouverture d'un établissement, d'un entrepôt ou d'une usine. Il cite les lois d'exception des Jeux olympiques de Paris et de Notre-Dame comme précédent et propose des règles de protection de la nature simples et des objectifs clairs. Aucune mesure précise ni chiffrage dans l'extrait.",
+  "citations": [
+    "tout part de la création de valeur",
+    "des lois d'exception"
+  ],
+  "notes": "Résumé seul. Principe général de simplification, sans mesure chiffrée ni texte visé dans l'extrait.",
+  "statut": "ok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-02T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-02 17:47, sans recherche web)"
+}

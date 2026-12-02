@@ -1,0 +1,20 @@
+{
+  "id": "vxwSVhSSjPQ",
+  "reseau": "youtube",
+  "compte": "@david_lisnard",
+  "url": "https://www.youtube.com/watch?v=vxwSVhSSjPQ",
+  "embed": {
+    "type": "youtube",
+    "video_id": "vxwSVhSSjPQ"
+  },
+  "statut": "ok",
+  "date": "2026-12-02T13:19:10+00:00",
+  "titre": "David Lisnard invité de L'Heure des Pros face à Pascal Praud sur Cnews",
+  "description": "David Lisnard était ce matin l'invité de Pascal Praud dans l'émission l'Heure des Pros sur Cnews.\n\nSuivez moi sur mes réseaux 👇\n\nInstagram : https://www.instagram.com/davidlisnard/\nX : https://x.com/davidlisnard\nFacebook : https://www.facebook.com/lisnard.david\nTik Tok : https://www.tiktok.com/@david.lisnard\nLinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/\n\nAdhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion",
+  "duree_s": 1500,
+  "vues": 8729,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-vxwSVhSSjPQ.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
+}
