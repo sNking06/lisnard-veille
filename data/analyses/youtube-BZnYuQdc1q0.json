@@ -1,0 +1,26 @@
+{
+  "id": "BZnYuQdc1q0",
+  "date": "2026-12-03T10:41:11+00:00",
+  "source": "youtube",
+  "lien": "https://www.youtube.com/watch?v=BZnYuQdc1q0",
+  "titre": "David Lisnard invité de France Industrie",
+  "integration": {
+    "type": "youtube",
+    "id": "BZnYuQdc1q0"
+  },
+  "resume": "Intervention (~35 min) devant France Industrie. L'invité part du principe que la production de richesse précède sa distribution et place l'industrie au centre. Il évoque : baisse des impôts de production (« pas loin de trois points de PIB » selon lui, contre moins d'un en Allemagne), achèvement de la réforme de la CVAE, baisse des cotisations (« cotiser moins pour gagner plus ») compensée par une baisse de la dépense publique, passage de la CSG des actifs de 9,2 % à 6,6 % (environ un point de PIB, 30 milliards d'euros selon lui), suppression de l'ADEME et des DREAL, réduction d'environ 4 milliards de masse salariale à France Travail via l'IA, délais d'autorisation d'implantation industrielle ramenés sous un an (contre environ deux ans), équivalent européen du Buy American Act, et nucléaire/EPR2 en complément des renouvelables. Chiffres cités oralement, non vérifiés.",
+  "citations": [
+    "cotiser moins pour gagner plus",
+    "de 9,2 à 6,6"
+  ],
+  "notes": "Résumé seul. Vidéo longue : seules les propositions seraient cartées. Plusieurs mesures (CSG, impôts de production, suppression d'agences, délais d'autorisation, préférence européenne) mériteraient une analyse de faisabilité dédiée ; non réalisée ici (sans recherche web). Chiffres issus de la transcription automatique, non relue.",
+  "statut": "ok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-03T17:40:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-03, sans recherche web)"
+}
