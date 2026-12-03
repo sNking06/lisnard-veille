@@ -7,7 +7,14 @@
     "type": "youtube",
     "video_id": "PCrvEKNTAno"
   },
-  "statut": "degraded",
-  "date": null,
-  "erreur": "[Errno 2] No such file or directory: '/tmp/tmpuai28pik/PCrvEKNTAno.info.json'"
+  "statut": "ok",
+  "date": "2026-12-02T16:58:38+00:00",
+  "titre": "David Lisnard invité du Grand Oral du Tourisme",
+  "description": "Invité du Grand Oral du tourisme dans le cadre de l’élection présidentielle, @david_lisnard a répondu aux questions des professionnels et exposé son projet : réduire la bureaucratie et favoriser la liberté d’entreprendre, d’investir et d’innover.\n\n« L’intérêt de la filière touristique réside dans un État réorganisé, nettement plus performant. »\n\nPlutôt que de créer un ministère du Tourisme, David Lisnard préconise un État qui instaure les conditions de la compétitivité des entreprises, sans freiner leur développement.\n\nSuivez moi sur mes réseaux 👇\n\nInstagram : https://www.instagram.com/davidlisnard/\nX : https://x.com/davidlisnard\nFacebook : https://www.facebook.com/lisnard.david\nTik Tok : https://www.tiktok.com/@david.lisnard\nLinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/\n\nAdhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion",
+  "duree_s": 1922,
+  "vues": 13989,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-PCrvEKNTAno.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
 }

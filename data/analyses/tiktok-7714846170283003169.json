@@ -1,0 +1,24 @@
+{
+  "id": "7714846170283003169",
+  "date": "2026-12-02T23:03:28+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7714846170283003169",
+  "integration": {
+    "type": "tiktok",
+    "id": "7714846170283003169"
+  },
+  "resume": "Extrait (~37 s) : l'auteur soutient que la dégradation de la compétitivité française (instabilité fiscale, économique, sociale et budgétaire) a été produite « au nom de la stabilité politique » et appelle à un changement profond, qui ne passerait selon lui ni par le RN ni par LFI. Position politique et diagnostic ; aucune mesure précise ni chiffrage dans l'extrait.",
+  "citations": [
+    "la stabilité des postes mais pas la stabilité dans la performance"
+  ],
+  "notes": "Résumé seul. Diagnostic et positionnement politique ; le jugement sur d'autres formations est une opinion de l'auteur, non évaluée ici. Transcription automatique : « LFP/LFI » et certains mots sont approximatifs.",
+  "statut": "ok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-03T09:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-03, sans recherche web)"
+}

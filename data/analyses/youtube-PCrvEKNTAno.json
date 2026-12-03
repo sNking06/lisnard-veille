@@ -1,0 +1,26 @@
+{
+  "id": "PCrvEKNTAno",
+  "date": "2026-12-02T16:58:38+00:00",
+  "source": "youtube",
+  "lien": "https://www.youtube.com/watch?v=PCrvEKNTAno",
+  "titre": "David Lisnard invité du Grand Oral du Tourisme",
+  "integration": {
+    "type": "youtube",
+    "id": "PCrvEKNTAno"
+  },
+  "resume": "Entretien (~32 min) devant des professionnels du tourisme. L'invité présente le tourisme comme une activité de création de valeur dépendant des entreprises et d'un État recentré sur ses fonctions (sécurité, justice, aménagement du territoire, infrastructures). Il évoque : stabilité fiscale et baisse des impôts de production, financement par la capitalisation, soutien à la demande intérieure, maîtrise de l'économie de la recommandation par les IA génératives, une stratégie nationale des données, et un objectif de 100 milliards d'euros de recettes touristiques d'ici 3 ans (chiffre cité oralement, non vérifié). Il se dit favorable à un gouvernement resserré où le tourisme ne serait pas un ministère dédié, et, sur la bureaucratie, cite une réduction d'environ 25 000 postes à France Travail avec recours à l'IA pour le back-office (chiffres cités oralement, non vérifiés).",
+  "citations": [
+    "100 milliards",
+    "des règles claires"
+  ],
+  "notes": "Résumé seul. Vidéo longue : seules les propositions seraient cartées. Plusieurs mesures évoquées (objectif de recettes, suppression de postes à France Travail, baisse des impôts de production, stratégie nationale des données) mériteraient une analyse de faisabilité dédiée ; non réalisée ici (sans recherche web). Chiffres issus de la transcription automatique, non relue.",
+  "statut": "ok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-03T09:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-03, sans recherche web)"
+}
