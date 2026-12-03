@@ -1,0 +1,13 @@
+{
+  "id": "PCrvEKNTAno",
+  "reseau": "youtube",
+  "compte": "@david_lisnard",
+  "url": "https://www.youtube.com/watch?v=PCrvEKNTAno",
+  "embed": {
+    "type": "youtube",
+    "video_id": "PCrvEKNTAno"
+  },
+  "statut": "degraded",
+  "date": null,
+  "erreur": "[Errno 2] No such file or directory: '/tmp/tmpuai28pik/PCrvEKNTAno.info.json'"
+}
