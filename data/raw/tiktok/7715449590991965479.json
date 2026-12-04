@@ -1,0 +1,19 @@
+{
+  "id": "7715449590991965479",
+  "reseau": "tiktok",
+  "compte": "david.lisnard",
+  "url": "https://www.tiktok.com/@david.lisnard/video/7715449590991965479",
+  "embed": {
+    "type": "tiktok",
+    "video_id": "7715449590991965479"
+  },
+  "statut": "ok",
+  "date": "2026-12-04T14:05:00+00:00",
+  "description": "",
+  "duree_s": 29,
+  "vues": 4151,
+  "transcription": {
+    "fichier": "data/transcripts/tiktok-7715449590991965479.txt",
+    "source": "sous-titres automatiques TikTok (non relus)"
+  }
+}
