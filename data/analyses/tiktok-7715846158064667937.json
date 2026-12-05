@@ -1,0 +1,24 @@
+{
+  "id": "7715846158064667937",
+  "date": "2026-12-05T15:43:52+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7715846158064667937",
+  "integration": {
+    "type": "tiktok",
+    "id": "7715846158064667937"
+  },
+  "resume": "Extrait de 28 s, ton humoristique : l'auteur dit renoncer à une mention de prix pour ne pas être accusé d'humour grivois et déclare avoir besoin de « se mettre une armure » en ce moment. Aucune proposition.",
+  "citations": [
+    "j'ai besoin de me mettre une armure"
+  ],
+  "notes": "Résumé seul. Pas de contenu programmatique. Transcription automatique, non relue.",
+  "statut": "ok",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-05T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-05, sans recherche web)",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement"
+}
