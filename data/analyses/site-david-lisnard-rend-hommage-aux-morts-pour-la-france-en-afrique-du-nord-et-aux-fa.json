@@ -1,0 +1,26 @@
+{
+  "id": "david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-fa",
+  "date": "2026-12-08T07:59:50.453Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/",
+  "statut": "ok",
+  "titre": "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis",
+  "integration": {
+    "type": "none",
+    "id": "david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-fa"
+  },
+  "resume": "Compte rendu de l'allocution de David Lisnard lors de la cérémonie du samedi 5 décembre à Cannes (Journée nationale d'hommage aux morts pour la France pendant la guerre d'Algérie et les combats du Maroc et de la Tunisie). Il rappelle le sacrifice des soldats (plus de 25 000 morts selon l'article, dont 21 Cannois), le drame des rapatriés, pieds-noirs et harkis, et l'accueil de familles de harkis à Cannes à partir de 1964, ainsi que l'inscription en 2023 de la cité des Mimosas parmi les lieux ouvrant droit à réparation. Il appelle à fonder les relations franco-algériennes sur « la vérité, le respect mutuel, la réciprocité », en estimant qu'il est « temps que son régime respecte la France », et réaffirme son soutien au journaliste Christophe Gleizes, détenu en Algérie.",
+  "citations": [
+    "Cette guerre a endeuillé les deux rives de la Méditerranée.",
+    "Le peuple algérien n'est pas notre adversaire. Mais il est temps que son régime respecte la France."
+  ],
+  "notes": "Résumé seul : discours commémoratif et position de principe sur les relations franco-algériennes, sans mesure concrète (aucune disposition juridique, chiffrage ou calendrier). Chiffres de l'article non vérifiés.",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-08T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-08 17:47, sans recherche web)",
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie"
+}
