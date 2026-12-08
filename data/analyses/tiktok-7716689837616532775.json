@@ -1,0 +1,26 @@
+{
+  "id": "7716689837616532775",
+  "date": "2026-12-07T22:17:46+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7716689837616532775",
+  "integration": {
+    "type": "tiktok",
+    "id": "7716689837616532775"
+  },
+  "resume": "Vidéo d'environ 40 s en question-réponse sur les crèches. La question, dans une transcription automatique approximative (« j'ai 1 papa récemment »), porte sur le manque de place en crèche ou son coût trop élevé, et demande ce qui sera fait pour les jeunes parents. L'auteur renvoie à ce qu'il dit avoir fait à Cannes : des crèches « extrêmement abordables sur le plan tarifaire », qui accueillent plus de familles qu'avant, avec « quasiment pas d'attente ». Il ajoute que la baisse de la natalité « va aider à régler ce type de problème ». Il écarte une « approche idéologique » et cite trois modes de garde — crèches municipales, crèches privées et garde à domicile — qu'il estime fonctionner « plutôt pas mal en France ». Il situe la principale difficulté dans le recrutement de personnels suffisamment formés pour s'occuper des nourrissons et des très jeunes enfants, et dans leur rémunération, plutôt que dans les structures. Aucun chiffrage national, calendrier ni dispositif juridique n'est présenté.",
+  "citations": [
+    "les crèches sont extrêmement abordables sur le plan tarifaire",
+    "il faut des crèches municipales il faut également des crèches privées",
+    "la grosse difficulté c'est de trouver maintenant des salariés"
+  ],
+  "notes": "Résumé seul : transcription automatique approximative. Affirmations sur les tarifs et les délais d'attente des crèches de Cannes non vérifiées. Pluralité des modes de garde évoquée sans mesure chiffrée ; analyse de faisabilité non réalisée.",
+  "statut": "ok",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-08T09:40:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-08, sans recherche web)",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement"
+}
