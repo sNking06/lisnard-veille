@@ -1,0 +1,25 @@
+{
+  "id": "2130575328963637348",
+  "date": "2026-12-09T08:08:37.000Z",
+  "source": "x",
+  "lien": "https://x.com/davidlisnard/status/2130575328963637348",
+  "integration": {
+    "type": "x",
+    "id": "2130575328963637348"
+  },
+  "statut": "ok",
+  "resume": "Publication citant une vidéo BFMTV dans laquelle Édouard Geffray, ministre de l'Éducation nationale, annonce la création d'un « observatoire national du bâti scolaire associant l'ensemble des acteurs de l'Éducation » (annonce du 7 décembre 2026). L'auteur critique la création de cet organisme (« un machin de plus ») et prédit qu'il sera « l'observatoire le plus éphémère de la Ve République ». Il oppose à cette annonce l'idée de « libérer […] les forces locales pour faire de beaux bâtiments scolaires », sans préciser de modalité (transfert de compétence, financement, calendrier).",
+  "base_du_resume": "texte complet de la publication et de la publication citée (collecté via MCP X natif)",
+  "citations": [
+    "Ce sera l'observatoire le plus éphémère de la Ve République.",
+    "On libérera plutôt les forces locales pour faire de beaux bâtiments scolaires."
+  ],
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "notes": "Résumé seul : orientation générale (« libérer les forces locales ») sans mesure concrète et actionnable ; analyse de faisabilité non réalisée. Le partage des compétences sur le bâti scolaire entre communes (écoles), départements (collèges) et régions (lycées) n'est pas abordé par la publication.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-09T09:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-09 09:41)"
+}

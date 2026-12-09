@@ -1,0 +1,24 @@
+{
+  "id": "2130575328963637348",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-09T08:08:37.000Z",
+  "url": "https://x.com/davidlisnard/status/2130575328963637348",
+  "texte": "Ah, un machin de plus. \n\nCe sera l’observatoire le plus éphémère de la Ve République. \n\nOn libérera plutôt les forces locales pour faire de beaux bâtiments scolaires.\n\n#OnArrive https://t.co/wxNIPN63jE",
+  "citation": {
+    "id": "2129955128866128297",
+    "texte": "Édouard Geffray, ministre de l'Éducation nationale, annonce la création d'un \"observatoire national du bâti scolaire associant l'ensemble des acteurs de l'Éducation\" https://t.co/WsL0ZYn2fh",
+    "auteur_id": "133663801"
+  },
+  "metriques": {
+    "bookmark_count": 8,
+    "impression_count": 8924,
+    "like_count": 810,
+    "quote_count": 6,
+    "reply_count": 38,
+    "retweet_count": 140
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

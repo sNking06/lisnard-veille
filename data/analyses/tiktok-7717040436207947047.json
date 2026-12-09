@@ -1,0 +1,68 @@
+{
+  "id": "7717040436207947047",
+  "date": "2026-12-08T20:58:20+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7717040436207947047",
+  "integration": {
+    "type": "tiktok",
+    "id": "7717040436207947047"
+  },
+  "statut": "ok",
+  "resume": "Vidéo d'environ 29 s, sans légende. L'auteur affirme que la France « concentre 40 % de tous les droits de succession de toute l'Union européenne » (phrase répétée en fin de vidéo). Il estime que la question n'est pas d'alléger la transmission des successions mais de la supprimer, en invoquant « le respect de la propriété privée » et la volonté de « favoriser la fluidité entre les générations ». Aucun calendrier, aucun périmètre (successions seules ou aussi donations) ni aucune compensation budgétaire ne sont précisés.",
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; transcription gardée en local seulement",
+  "citations": [
+    "Je veux la supprimer parce que je suis pour le respect de la propriété privée",
+    "la France […] concentre 40% de tous les droits de succession de toute l'Union européenne"
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Supprimer les droits de succession.",
+      "cout": "Perte de recettes de l'ordre de 16 à 21 Md€ par an selon le périmètre et l'année, non chiffrée par la publication. Eurostat (gov_10a_taxag, poste D91A « droits de succession et de donation ») : France 20,8 Md€ en 2024 et 21,1 Md€ en 2025. Cour des comptes (communication de juin 2024) : droits de succession seuls 16,6 Md€ en 2023. Le périmètre (successions seules ou aussi donations) n'est pas précisé dans la vidéo.",
+      "cadre_juridique": "Article 34 de la Constitution : la loi fixe « l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures » ; une suppression passe donc par la loi (loi de finances ou loi ordinaire). Le droit civil des successions et libéralités, également du domaine de la loi (art. 34), n'est pas modifié par la seule suppression de l'impôt. Pas d'harmonisation européenne des droits de succession identifiée.",
+      "competence": "État (Parlement, par la loi). Les recettes des droits de mutation à titre gratuit reviennent à l'État.",
+      "precedents": "Étranger (OCDE, brochure « L'impôt sur les successions dans les pays de l'OCDE ») : impôt sur les successions supprimé en Suède (2004 ; entrée en vigueur le 1er janvier 2005 selon le Riksdag), en Autriche (2008), en Norvège (2014) et en République tchèque (2014), ainsi qu'en Australie (1979), au Canada (1972), en Israël (1980), au Mexique (1961), en Nouvelle-Zélande (1992) et en Slovaquie (2004). France : pas de suppression ; la Cour des comptes rappelle au contraire des hausses en 2011-2012 (tarifs en ligne directe, abattement enfants ramené de 159 325 € à 100 000 €).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Adoption d'une loi supprimant les droits (article 34 de la Constitution) ; majorité parlementaire requise.",
+        "Compensation de la perte de recettes (ordre de grandeur 16 à 21 Md€ par an selon le périmètre) par d'autres recettes ou des baisses de dépenses, dans un contexte de finances publiques contraintes ; aucune compensation n'est indiquée dans la publication.",
+        "Articulation avec les droits de donation : supprimer les seuls droits de succession tout en maintenant ceux de donation créerait une incitation à transmettre de son vivant (effet non évalué ici).",
+        "Précision du périmètre : successions en ligne directe seulement, ou toutes transmissions, y compris donations et assurance-vie (non précisé)."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Affirmation « 40 % » : selon Eurostat (D91A), la part de la France dans l'UE-27 est de 44,5 % en 2024 (20,8 Md€ sur 46,8 Md€) et de 39,1 % en 2025 (21,1 Md€ sur 53,9 Md€) ; l'ordre de grandeur est cohérent avec 2025, l'année de référence n'est pas donnée. Transcription automatique non relue."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Eurostat, gov_10a_taxag — impôts en capital D91A (droits de succession et de donation), France et UE-27, 2024-2025",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/gov_10a_taxag/default/table?lang=en",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Cour des comptes, Les droits de succession, communication à la commission des finances de l'Assemblée nationale (juin 2024)",
+      "url": "https://www.ccomptes.fr/sites/default/files/2024-09/20240925-Droits-de-succession%C2%A0_1.pdf",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "OCDE, L'impôt sur les successions dans les pays de l'OCDE (brochure)",
+      "url": "https://www.oecd.org/content/dam/oecd/fr/topics/policy-issues/politique-fiscale/impot-sur-les-successions-dans-les-pays-de-l-ocde-brochure.pdf",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Sveriges riksdag, Slopad arvsskatt och gåvoskatt (prop. 2004/05:25)",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/slopad-arvsskatt-och-gavoskatt-prop-20040525_gs01sku18/",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Conseil constitutionnel, texte intégral de la Constitution du 4 octobre 1958 (article 34)",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-09"
+    }
+  ],
+  "notes": "Transcription gardée en local seulement. Le chiffre de 40 % est commenté dans les doutes de la proposition.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-09T09:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-09 09:41)"
+}
