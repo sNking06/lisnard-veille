@@ -1,0 +1,84 @@
+{
+  "id": "7717258499272494369",
+  "date": "2026-12-09T11:04:33+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7717258499272494369",
+  "integration": {
+    "type": "tiktok",
+    "id": "7717258499272494369"
+  },
+  "statut": "ok",
+  "resume": "Vidéo d'environ 78 s, sans légende, construite comme une réponse à une question sur l'inquiétude de parents face à des affaires de pédophilie dans le périscolaire. L'auteur qualifie le sujet de « vrai sujet » et de « grave sujet ». Il indique que, dans la commune dont il a la charge, des cas existent, « très souvent intrafamilial », et mentionne aussi des violences entre enfants. Il aborde ensuite les agents du périscolaire. Il dit avoir constaté qu'il ne peut pas « imposer la production de certaines pièces du casier judiciaire entre les 2 et les 3 », et que la commune refuse de recruter lorsque les personnes refusent de fournir ces éléments, situation qu'il situe « à la limite du droit », en évoquant aussi le manque de personnel et les obligations d'encadrement. Il formule deux mesures : rendre obligatoire la production d'un maximum de pièces du casier pour tous ceux qui s'occupent des enfants, et connecter les fichiers afin qu'une personne renvoyée pour des éléments avérés de pédophilie ne puisse pas être recrutée par une autre collectivité sans que celle-ci en soit informée.",
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; transcription gardée en local seulement",
+  "citations": [
+    "il faut évidemment que la production des pièces qui permettent de définir s'il y a des antécédents […] criminels et pédophiles soit obligatoire",
+    "si je renvoie quelqu'un pour des éléments avérés de pédophilie bien une autre collectivité pourrait le recruter sans être forcément informé"
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Rendre obligatoire la production d'un maximum de pièces du casier judiciaire pour toutes les personnes qui s'occupent des enfants.",
+      "cout": "non établi",
+      "cadre_juridique": "Pour l'accès à la fonction publique, l'article L. 321-1 du code général de la fonction publique subordonne la qualité de fonctionnaire à l'absence de mentions, au bulletin n° 2 du casier judiciaire, incompatibles avec l'exercice des fonctions ; la même exigence vaut pour les contractuels (décret n° 88-145 du 15 février 1988, art. 2). L'article R. 79 du code de procédure pénale prévoit la délivrance du bulletin n° 2 aux collectivités territoriales pour le contrôle d'emplois impliquant un contact habituel avec des mineurs. Le bulletin n° 2 est délivré à l'administration, pas remis par le candidat. Le bulletin n° 3 ne peut être demandé que par la personne concernée (articles R. 82, 777 et 781 du code de procédure pénale) ; un employeur peut en demander la présentation, sans pouvoir l'exiger ni en conserver une copie (CNIL). Le bulletin n° 3 contient moins de mentions que le bulletin n° 2 (Service-Public). La formulation « entre les 2 et les 3 », issue de sous-titres automatiques, ne permet pas d'identifier avec certitude les pièces visées.",
+      "competence": "État (loi ou règlement) pour modifier les règles de délivrance et de production des bulletins du casier judiciaire. Les collectivités territoriales appliquent les contrôles lors du recrutement.",
+      "precedents": "France : le contrôle d'honorabilité des accueils collectifs de mineurs interroge déjà le bulletin n° 2, le FIJAISV et la base des cadres interdits (CADINT), via le système d'information prévu par l'arrêté du 19 avril 2012 et le « SI Honorabilité » créé par l'arrêté du 31 mars 2021. Le Sénat (rapport d'information d'octobre 2026, « Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire ») recommande de rendre obligatoires, avant toute prise de poste dans tous les accueils périscolaires, y compris les remplacements courts, l'attestation d'honorabilité ou la vérification des fichiers (B2, FIJAISV, FIJAIT, CADINT), et de soumettre à ce contrôle les accueils non déclarés, qui concerneraient près de 40 % des communes.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser quelles pièces sont visées : le bulletin n° 2, déjà accessible aux collectivités pour les emplois au contact habituel de mineurs, est plus complet que le bulletin n° 3, que seul l'intéressé peut obtenir.",
+        "Si la mesure consiste à obliger le candidat à remettre le bulletin n° 3, elle suppose une base légale, car ce bulletin ne peut être délivré à un tiers ; et elle n'ajouterait pas d'informations par rapport à un bulletin n° 2 déjà consulté par l'administration.",
+        "Étendre le contrôle aux accueils périscolaires non déclarés comme accueils collectifs de mineurs, lacune relevée par le Sénat en octobre 2026.",
+        "Respecter l'encadrement des données relatives aux condamnations pénales (finalité, accès limité, durée de conservation)."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Sous-titres automatiques non relus : « anti-cédants délectuels et affectionneries » et « entre les 2 et les 3 » sont des transcriptions incertaines. L'auteur indique lui-même refuser de recruter lorsque les pièces demandées ne sont pas fournies, et se dit « à la limite du droit »."
+    },
+    {
+      "texte": "Connecter les fichiers afin qu'une collectivité soit informée lorsqu'une personne a été écartée ailleurs pour des faits avérés de pédophilie, et ne la recrute pas sans le savoir.",
+      "cout": "non établi",
+      "cadre_juridique": "Il existe déjà des fichiers consultables pour les activités au contact de mineurs : le bulletin n° 2 du casier judiciaire, le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes (FIJAISV, article 706-53-7 du code de procédure pénale) et le fichier des cadres interdits (CADINT), qui recense les personnes faisant l'objet d'une suspension ou d'une interdiction d'exercer dans les accueils collectifs de mineurs. Une interdiction administrative d'exercer peut être prononcée par le préfet. Ces fichiers ne conservent pas nécessairement la trace d'un simple renvoi ou d'un non-renouvellement de vacation décidé par une collectivité, en l'absence de condamnation ou de mesure administrative inscrite.",
+      "competence": "État pour la création ou l'extension d'un fichier national et pour les règles d'inscription et de consultation. Collectivités territoriales et organisateurs d'accueils pour la consultation avant recrutement et le signalement au préfet.",
+      "precedents": "France : le CADINT bloque, dans l'application TAM, l'emploi d'une personne faisant l'objet d'une interdiction d'exercer en accueil collectif de mineurs. Le Sénat (octobre 2026) relève que des personnes écartées d'un secteur peuvent exercer dans un autre, faute de « portage » des sanctions, et que le non-renouvellement de vacations ne laisse pas de trace. Il recommande de créer, en miroir du CADINT, un fichier des suspensions et des interdictions dans le milieu scolaire, partagé entre les secteurs accueillant des enfants, dont le périscolaire, et de créer une sanction pénale pour défaut de signalement au préfet de faits graves, afin d'alimenter le CADINT.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les décisions inscrites : condamnation, interdiction administrative, sanction disciplinaire, ou simple éviction par l'employeur, cette dernière n'étant pas systématiquement tracée aujourd'hui.",
+        "Prévoir une base légale, l'autorité gestionnaire, les employeurs habilités à consulter, la durée de conservation et les droits des personnes concernées.",
+        "Articuler le nouveau partage avec les fichiers existants (B2, FIJAISV, FIJAIT, CADINT) plutôt que de créer un doublon, et couvrir le passage entre scolaire, périscolaire et autres secteurs accueillant des enfants.",
+        "Encadrer l'inscription de faits « avérés » avant condamnation définitive, au regard de la présomption d'innocence."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La vidéo ne précise ni le fichier à créer ou à interconnecter, ni les décisions qui y figureraient. Les sous-titres automatiques ne sont pas relus."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Service-Public, Casier judiciaire : bulletins n° 1, n° 2 et n° 3",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14710",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Service-Public, Qui peut accéder au bulletin n° 2 du casier judiciaire ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35453",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "CNIL, Extrait de casier judiciaire : l'employeur peut-il le demander et le conserver ?",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/extrait-de-casier-judiciaire-lemployeur-peut-il-le-demander-et-le-conserver",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Sénat, Protéger nos enfants : 25 mesures pour mettre fin aux défaillances systémiques du périscolaire (synthèse, octobre 2026)",
+      "url": "https://www.senat.fr/rap/r26-073/r26-073-syn.pdf",
+      "consulte_le": "2026-12-09"
+    },
+    {
+      "titre": "Légifrance, arrêté du 19 avril 2012, article 2 (SIAM, SI Honorabilité, casier, FIJAISV, cadres interdits)",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052026322",
+      "consulte_le": "2026-12-09"
+    }
+  ],
+  "notes": "Transcription gardée en local seulement. Deux mesures concrètes identifiées. Le constat sur le caractère souvent intrafamilial des cas et les violences entre enfants n'est pas une proposition.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-09T17:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-09 17:40)"
+}

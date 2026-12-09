@@ -1,0 +1,24 @@
+{
+  "id": "2130628377606234113",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-09T11:39:25.000Z",
+  "url": "https://x.com/davidlisnard/status/2130628377606234113",
+  "texte": "Et que les outre-mer soient enfin respectées dans le choix des dates de l’élection présidentielle. \nEn effet, le calendrier retenu par le président de la république, initialement imposé une date de second tour le samedi… 1er mai notamment aux Antilles françaises, en Guyane, en Polynésie. Ce n’est pas respectueux.",
+  "citation": {
+    "id": "2130614043152896413",
+    "texte": "Emmanuel Macron a demandé à Laurent Nuñez de «nouvelles consultations» sur les dates de l’élection. → https://t.co/Z912uIEEGd https://t.co/OEQOY5xlDC",
+    "auteur_id": "8350912"
+  },
+  "metriques": {
+    "bookmark_count": 21,
+    "impression_count": 37612,
+    "like_count": 978,
+    "quote_count": 3,
+    "reply_count": 64,
+    "retweet_count": 164
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
