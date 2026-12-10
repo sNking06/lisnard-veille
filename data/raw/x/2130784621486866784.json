@@ -1,0 +1,19 @@
+{
+  "id": "2130784621486866784",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-09T22:00:16.000Z",
+  "url": "https://x.com/davidlisnard/status/2130784621486866784",
+  "texte": "Ginette Kolinka est morte à 101 ans. Déportée à Birkenau à 19 ans, elle a fait de sa survie une mission : témoigner, devant des générations d'élèves, de ce que la haine des Juifs peut produire quand rien ne l'arrête.\nElle laisse un devoir. Que sa voix ne s'éteigne pas. Que la mémoire ne se réduise pas à une cérémonie. Que l'antisémitisme, qui resurgit aujourd'hui, soit combattu partout, sans complaisance ni euphémisme. Que cessé de se rependre la haine de l’autre pour de qu’il est et non ce qu’il fait, caractéristique du racisme.\n\nhttps://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209",
+  "metriques": {
+    "bookmark_count": 23,
+    "impression_count": 57399,
+    "like_count": 2215,
+    "quote_count": 13,
+    "reply_count": 98,
+    "retweet_count": 381
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_posts_by_ids)"
+}
