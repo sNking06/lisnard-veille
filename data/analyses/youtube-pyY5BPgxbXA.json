@@ -1,0 +1,162 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Limiter les entrées annuelles à moins de 100 000 (étudiants compris), avec sélection plus exigeante des étudiants étrangers, révision du regroupement familial et recentrage de l'asile, via une révision constitutionnelle (art. 89) suivie d'un référendum.",
+      "cout": "Non établi (aucun chiffrage dans l'émission ni dans le compte rendu).",
+      "cadre_juridique": "Art. 89 de la Constitution (texte consulté) : la révision doit être votée en termes identiques par les deux assemblées puis approuvée par référendum (ou 3/5 en Congrès pour un projet de révision). Le Conseil constitutionnel a censuré en 2024 (décision 2023-863 DC, art. 1er, consultée) l'obligation faite au Parlement de fixer des objectifs chiffrés d'immigration pour des motifs de procédure parlementaire, sans trancher la question des quotas sur le fond. Compatibilité avec la CEDH (vie familiale), le droit de l'Union (étudiants, regroupement) et le droit d'asile (Constitution, Convention de Genève) : non consultée, non établie.",
+      "competence": "État ; Parlement (Sénat compris, dont l'accord est indispensable) ; contraintes UE/CEDH.",
+      "precedents": "Danemark cité par l'invité (« modèle danois ») : non vérifié ici (non établi).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Majorités identiques à l'Assemblée et au Sénat sur le texte de révision, puis référendum favorable.",
+        "Définition du périmètre des plafonds par catégorie de séjour.",
+        "Articulation avec la CEDH et le droit de l'Union (étudiants, regroupement familial, asile) à démontrer."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Texte constitutionnel et décision lus ; compatibilité conventionnelle non analysée. Le chiffre 100 000 provient du compte rendu du site, pas retrouvé tel quel dans la transcription automatique."
+    },
+    {
+      "texte": "Retirer la nationalité française à des personnes binationales l'ayant récemment acquise et ayant commis des actes de délinquance graves ou répétés (critères à préciser juridiquement).",
+      "cout": "Non établi.",
+      "cadre_juridique": "Loi (voire révision constitutionnelle selon la rédaction) ; droit existant sur la déchéance de nationalité et décisions du Conseil constitutionnel : non consultés ici (non établi). Principe d'égalité et interdiction de l'apatridie à examiner.",
+      "competence": "État (Parlement, Conseil constitutionnel, Conseil d'État).",
+      "precedents": "Non établi (aucun précédent consulté).",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Critères précis (gravité, durée depuis l'acquisition) conformes au principe d'égalité entre Français.",
+        "Compatibilité avec le droit constitutionnel et conventionnel (à établir).",
+        "Mesure limitée aux binationaux : justification de la différence de traitement."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition décrite seulement dans le compte rendu du site ; terme absent de la transcription automatique ; aucune recherche juridique menée. Verdict de prudence faute de sources."
+    },
+    {
+      "texte": "Instaurer un contrat de travail unique, recentrer le droit du travail sur les grands principes et l'ordre public en laissant plus de place aux accords d'entreprise, en maintenant une cause réelle et sérieuse pour tout licenciement.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Loi (art. 34 : droit du travail) ; articulation avec le code du travail, les conventions collectives et les normes internationales (OIT, UE) : non consultée (non établi).",
+      "competence": "État (Parlement) ; partenaires sociaux pour la négociation collective.",
+      "precedents": "Contrats uniques/assouplissements débattus en France : non établi ici (aucune source consultée).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Maintien de la cause réelle et sérieuse annoncé : fixer le régime de rupture de ce contrat.",
+        "Concertation avec les partenaires sociaux (code du travail, art. L1 : à vérifier).",
+        "Écriture d'un nouveau cadre légal remplaçant CDI/CDD."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'invité a précisé en direct que la cause réelle et sérieuse resterait nécessaire ; le contenu exact du contrat reste à détailler."
+    },
+    {
+      "texte": "Désindexation partielle et provisoire des pensions de retraite au-dessus de 2 200 € (sans hausse de fiscalité), et passage progressif à un système mêlant répartition et capitalisation (voir la carte YouTube R0W-wEevJB4 pour la capitalisation).",
+      "cout": "Non établi : l'invité cite un besoin de financement de 5,6 Md€ et 85 Md€ d'impôts affectés aux retraites (oral, non vérifié) ; aucune économie chiffrée pour la désindexation.",
+      "cadre_juridique": "Loi ordinaire / loi de financement de la sécurité sociale (art. 34). Contrôle du Conseil constitutionnel sur le respect des attentes légitimes et l'égalité : non consulté (non établi).",
+      "competence": "État (Parlement).",
+      "precedents": "Non établi (aucune source consultée).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Seuil et durée définis dans la loi (« provisoire »).",
+        "Respect des exigences constitutionnelles de justification de l'atteinte aux pensions (à vérifier).",
+        "Effet sur les finances publiques à chiffrer."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Chiffres entendus dans une transcription automatique approximative."
+    },
+    {
+      "texte": "Laisser le choix entre l'assurance maladie actuelle et un assureur offrant une couverture dès le premier euro, dans un panier de soins garanti par la puissance publique, en réduisant les frais de gestion et en préservant les ALD.",
+      "cout": "Non établi (aucune estimation des économies de gestion ni des effets de sélection).",
+      "cadre_juridique": "Loi (sécurité sociale, art. 34). Compatibilité avec le droit de l'Union sur la concurrence/assurance : non consultée (non établi).",
+      "competence": "État (Parlement) ; assureurs et Assurance maladie.",
+      "precedents": "Système néerlandais cité comme inspiration (franchise explicitement écartée par l'invité) ; détails non vérifiés ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définition légale du panier de soins garanti et financement.",
+        "Dispositifs contre la sélection des risques.",
+        "Maintien de la prise en charge des ALD."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Mécanisme encore peu détaillé ; aucune analyse de cas étranger menée."
+    },
+    {
+      "texte": "Supprimer la carte scolaire en milieu urbain et créer un « crédit éducation » (majoré pour les familles modestes) suivant le choix des familles, avec établissements agréés et cahier des charges (accueil du handicap), plus des internats d'excellence.",
+      "cout": "Non établi (aucun chiffrage ; majoration sociale annoncée).",
+      "cadre_juridique": "Loi (art. 34 : enseignement) ; financement d'établissements privés sous contrat et liberté d'enseignement : régime non consulté (non établi).",
+      "competence": "État ; communes/départements/régions pour l'immobilier scolaire selon le niveau.",
+      "precedents": "Dans l'émission, un intervenant a cité des études (OCDE) jugeant ce type de dispositif peu efficace sur les inégalités ; l'invité a répondu par la modulation sociale. Non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Régime d'agrément et d'évaluation des établissements.",
+        "Mécanisme évitant la sélection des élèves.",
+        "Maintien d'écoles de proximité en zone rurale (annoncé)."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Discussion contradictoire en plateau ; efficacité non évaluée ici (hors faisabilité de mise en œuvre)."
+    },
+    {
+      "texte": "Créer 20 000 places de prison supplémentaires et des établissements adaptés aux primo-délinquants.",
+      "cout": "Non établi (coût de construction/fonctionnement non précisé).",
+      "cadre_juridique": "Programmation budgétaire (loi de programmation) ; aucune difficulté constitutionnelle apparente, non analysée en détail.",
+      "competence": "État (ministère de la Justice, administration pénitentiaire).",
+      "precedents": "Programmes de construction pénitentiaire antérieurs : non consultés (non établi).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Financement pluriannuel et délais de construction/recrutement.",
+        "Foncier et acceptabilité locale."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Chiffre issu du seul compte rendu du site (absent de la transcription automatique)."
+    },
+    {
+      "texte": "Réduire de 750 000 les postes bureaucratiques, en réaffecter 300 000 au terrain (soit 450 000 postes publics en moins), avec 80 Md€ d'économies dès la première année dont près de 30 Md€ en année pleine pour cette réorganisation, grâce à l'IA et la simplification.",
+      "cout": "Objectif annoncé : 80 Md€ la première année ; ~30 Md€ en année pleine attribués à la réorganisation (compte rendu du site). Effectifs de la fonction publique et coût moyen d'un poste : non établis ici.",
+      "cadre_juridique": "Loi de finances et textes statutaires ; statut de la fonction publique, droit à la négociation, délais de préavis : non consultés (non établi).",
+      "competence": "État, collectivités territoriales (leur autonomie encadre toute réduction d'effectifs locaux), hôpitaux.",
+      "precedents": "Non établi.",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Les 80 Md€ de la première année supposent des mesures dépassant la seule réorganisation (30 Md€) : le solde n'est pas détaillé.",
+        "Calendrier de départs et de reconversion d'agents compatible avec le statut.",
+        "Gains attendus de l'IA non démontrés à l'échelle de l'État."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Pour la première année, verdict de prudence fondé sur les chiffres de l'invité lui-même ; une réduction d'effectifs étalée sur le quinquennat serait un autre scénario (non évalué)."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Constitution du 4 octobre 1958 (texte en vigueur), art. 89 – Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-11"
+    },
+    {
+      "titre": "Décision n° 2023-863 DC du 25 janvier 2024 – Conseil constitutionnel (art. 1er, objectifs chiffrés d'immigration)",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm",
+      "consulte_le": "2026-12-11"
+    },
+    {
+      "titre": "Compte rendu site Nouvelle Énergie – L'Heure de vérité",
+      "url": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+      "consulte_le": "2026-12-11"
+    }
+  ],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-11T17:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-11 17:47)",
+  "id": "pyY5BPgxbXA",
+  "date": "2026-12-11T11:21:02+00:00",
+  "source": "youtube",
+  "lien": "https://www.youtube.com/watch?v=pyY5BPgxbXA",
+  "titre": "David Lisnard dans L'Heure de vérité sur France 2.",
+  "integration": {
+    "type": "youtube",
+    "id": "pyY5BPgxbXA"
+  },
+  "resume": "Entretien d'environ 1 h 51 diffusé le 10/12 sur France 2 (L'Heure de vérité). Vidéo longue : seules les propositions sont analysées ici — plafond d'immigration (< 100 000 entrées) par révision constitutionnelle, déchéance de nationalité de binationaux récemment naturalisés, contrat de travail unique, désindexation partielle des pensions > 2 200 €, choix d'assureur maladie dès le premier euro, fin de la carte scolaire urbaine et crédit éducation, 20 000 places de prison, réduction de 450 000 postes publics et 80 Md€ d'économies la première année. Les positions sans mesure vérifiable (Ukraine, Algérie, alliances) ne sont pas analysées.",
+  "base_du_resume": "sous-titres YouTube automatiques (non relus) recoupés avec le compte rendu publié sur le site Nouvelle Énergie ; transcription gardée en local seulement",
+  "citations": [
+    "il y a deux façons de réviser la Constitution, l'article 11 ou l'article 89",
+    "le crédit éducation de l'État sera plus important pour des enfants de milieu pauvre"
+  ],
+  "notes": "Sélection des propositions les plus précises ; recherches limitées à la Constitution et à une décision du Conseil constitutionnel (consultées le 11/12). Beaucoup de points restent « non établi ». Sous-titres automatiques approximatifs (chiffres parfois déformés) : plusieurs chiffres proviennent du compte rendu du site. Proposition retraite par capitalisation déjà analysée (carte YouTube R0W-wEevJB4). Verdicts sur la mise en œuvre, non sur l'opportunité. Transcription non commitée."
+}

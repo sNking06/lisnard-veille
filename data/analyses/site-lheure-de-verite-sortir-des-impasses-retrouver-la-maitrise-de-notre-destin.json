@@ -1,0 +1,25 @@
+{
+  "statut": "ok",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-11T17:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-11 17:47)",
+  "id": "lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin",
+  "date": "2026-12-11T10:54:51.484Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+  "titre": "L'Heure de vérité : sortir des impasses, retrouver la maîtrise de notre destin",
+  "integration": {
+    "type": "none",
+    "id": "lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin"
+  },
+  "resume": "Compte rendu publié par Nouvelle Énergie de l'entretien de L'Heure de vérité (France 2, 10/12) : droit du travail (contrat unique avec cause réelle et sérieuse), immigration (< 100 000 entrées, révision par l'article 89, perte de nationalité de binationaux récemment naturalisés), retraites et santé (répartition + capitalisation, choix d'assureur), réorganisation de l'État (objectif de 80 Md€ d'économies, 450 000 postes en moins), sécurité (20 000 places de prison), éducation (crédit éducation, fin de la carte scolaire urbaine), puis positions sur l'Ukraine, l'Algérie et les alliances.",
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie",
+  "citations": [
+    "Que chaque Français puisse être propriétaire de sa vie et que la France redevienne propriétaire de son destin."
+  ],
+  "notes": "Résumé seul : les propositions sont analysées sur la carte YouTube pyY5BPgxbXA (même émission). Chiffres cités par l'article, non vérifiés ici (non établi)."
+}

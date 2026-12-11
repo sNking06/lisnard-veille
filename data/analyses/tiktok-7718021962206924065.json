@@ -1,0 +1,54 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Supprimer un grand nombre de « petites taxes » à faible rendement (celles qui coûtent plus à collecter qu'elles ne rapportent).",
+      "cout": "Non établi : le nombre (248) et le rendement unitaire (< 175 M€) sont des chiffres oraux non vérifiés ; le gain net éventuel (coût de collecte évité) n'est pas chiffré.",
+      "cadre_juridique": "Loi (art. 34 de la Constitution : l'assiette et le taux des impositions relèvent de la loi), en pratique loi de finances.",
+      "competence": "État (Parlement) ; certaines taxes sont affectées à des opérateurs ou collectivités, non précisé.",
+      "precedents": "Non établi (aucun précédent de toilettage de taxes à faible rendement consulté ici).",
+      "verdict": "faisable",
+      "conditions": [
+        "Liste précise des taxes visées (non fournie).",
+        "Compensation ou suppression des dépenses financées par les taxes affectées."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucune liste ni chiffre vérifié ; sous-titres automatiques."
+    },
+    {
+      "texte": "Supprimer en premier les accises sur l'électricité pour rendre du pouvoir d'achat, et les surtaxes sur les entreprises créées ces dernières années.",
+      "cout": "Non établi (aucun montant de recettes ni de compensation donné dans la vidéo).",
+      "cadre_juridique": "Loi de finances (art. 34). Le droit de l'Union fixe des niveaux minimaux de taxation de l'énergie : non consulté ici, à vérifier (non établi).",
+      "competence": "État (Parlement) ; cadre UE pour l'énergie.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Financement de la perte de recettes (réduction de dépenses ou autre recette).",
+        "Respect des minima européens de taxation de l'électricité (à vérifier).",
+        "Identification précise des « surtaxes » visées."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Pas de recherche juridique ni budgétaire menée ; « assises » interprété comme « accises »."
+    }
+  ],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-11T17:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-11 17:47)",
+  "id": "7718021962206924065",
+  "date": "2026-12-11T12:27:10+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7718021962206924065",
+  "integration": {
+    "type": "tiktok",
+    "id": "7718021962206924065"
+  },
+  "resume": "Vidéo d'environ 44 s, sans légende, extrait d'entretien. L'auteur reprend un chiffre de 55,6 % de prélèvements sur le travail et évoque 248 « petites taxes » rapportant chacune moins de 175 M€, certaines coûtant plus à collecter qu'elles ne rapportent. Il annonce vouloir en supprimer beaucoup, en commençant par les accises sur l'électricité et les surtaxes sur les entreprises créées ces dernières années.",
+  "base_du_resume": "transcription automatique TikTok (sous-titres non relus) ; transcription gardée en local seulement",
+  "citations": [
+    "il va falloir en supprimer beaucoup de ces taxes"
+  ],
+  "notes": "Chiffres (55,6 %, 248 taxes, 175 M€) cités oralement, non vérifiés ici : « non établi ». « Assises » dans la transcription = très probablement « accises » (sous-titres automatiques). Verdicts sur la mise en œuvre uniquement."
+}

@@ -1,0 +1,41 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Remplacer l'aide médicale d'État par une aide médicale d'urgence limitée aux soins urgents et à la maladie grave.",
+      "cout": "Non établi : la vidéo cite 1,5 Md€ pour l'AME actuelle ; aucune estimation de l'économie nette (effets sur les urgences hospitalières, santé publique) n'est donnée.",
+      "cadre_juridique": "Loi ordinaire pour modifier le périmètre de l'aide (code de l'action sociale et des familles). Exigences constitutionnelles (protection de la santé, alinéa 11 du Préambule de 1946) et contrôle du Conseil constitutionnel : non consultés ici (non établi).",
+      "competence": "État (Parlement, ministère de la Santé).",
+      "precedents": "L'auteur évoque un « monde d'avant » l'AME ; le détail de ce régime antérieur et les réformes du périmètre de l'AME ne sont pas établis ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir juridiquement le périmètre des soins « urgents » conservés.",
+        "Compatibilité avec les exigences constitutionnelles de protection de la santé (à vérifier).",
+        "Évaluer les effets en retour sur les coûts hospitaliers."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucune recherche web ni source juridique consultée pour cette carte ; sous-titres automatiques."
+    }
+  ],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-11T17:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-11 17:47)",
+  "id": "7718054135316204839",
+  "date": "2026-12-11T14:32:02+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7718054135316204839",
+  "integration": {
+    "type": "tiktok",
+    "id": "7718054135316204839"
+  },
+  "resume": "Vidéo d'environ 56 s, sans légende, format « vrai ou faux ». L'auteur juge faux que supprimer l'aide médicale d'État (AME) laisserait des malades sans soins : il estime que l'AME couvre aujourd'hui un panel trop large de soins (cité : 1,5 Md€, soins dentaires, esthétiques) et propose de revenir à une aide médicale d'urgence pour la maladie grave, qui coûterait moins cher.",
+  "base_du_resume": "transcription automatique TikTok (sous-titres non relus) ; transcription gardée en local seulement",
+  "citations": [
+    "ne laisser personne face à la maladie et la maladie grave",
+    "avoir une aide médicale d'urgence"
+  ],
+  "notes": "Le coût de 1,5 Md€ et la nature « esthétique » de certains soins sont des affirmations orales non vérifiées (non établi). Le verdict porte sur la mise en œuvre, non sur l'opportunité."
+}

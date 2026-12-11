@@ -1,0 +1,20 @@
+{
+  "id": "pyY5BPgxbXA",
+  "reseau": "youtube",
+  "compte": "@david_lisnard",
+  "url": "https://www.youtube.com/watch?v=pyY5BPgxbXA",
+  "embed": {
+    "type": "youtube",
+    "video_id": "pyY5BPgxbXA"
+  },
+  "statut": "ok",
+  "date": "2026-12-11T11:21:02+00:00",
+  "titre": "David Lisnard dans L'Heure de vérité sur France 2.",
+  "description": "David Lisnard était l’invité ce jeudi 10 décembre de l’émission L’Heure de vérité, présentée par Caroline Roux sur France 2.\n\nSuivez @david_lisnard sur ses réseaux sociaux : \n\nInstagram : https://www.instagram.com/davidlisnard/\nX : https://x.com/davidlisnard\nFacebook : https://www.facebook.com/lisnard.david\nTik Tok : https://www.tiktok.com/@david.lisnard\nLinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/\n\nAdhérer à Nouvelle Énergie : https://soutenir.unenouvelleenergie.fr/adhesion",
+  "duree_s": 6653,
+  "vues": 14479,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-pyY5BPgxbXA.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
+}
