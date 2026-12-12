@@ -1,0 +1,25 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-12T17:45:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-12 17:47)",
+  "source": "tiktok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "resume": "Vidéo d'environ 74 s, sans légende, extrait d'entretien. L'auteur décrit son parcours professionnel (saisons en brasserie à Cannes dès 16 ans, presse locale, imprimerie, gestion de structures) et plaide pour revoir un modèle social qui, selon lui, enferme dans la pauvreté et pénalise les actifs : « plus il faut cotiser, moins on gagne », d'où l'idée de dépenser moins pour cotiser moins. Orientation générale, sans mesure précise ni chiffrage.",
+  "citations": [
+    "on ne peut redistribuer que ce que l'on a produit",
+    "revoir le modèle social"
+  ],
+  "notes": "Position de principe sans dispositif identifiable (pas de taux, périmètre ni calendrier) : aucune proposition analysable en faisabilité. Transcription automatique imparfaite.",
+  "id": "7718445331209391399",
+  "date": "2026-12-12T15:50:08+00:00",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7718445331209391399",
+  "integration": {
+    "type": "tiktok",
+    "id": "7718445331209391399"
+  }
+}
