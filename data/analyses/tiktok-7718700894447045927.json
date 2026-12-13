@@ -1,0 +1,25 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-13T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-13 09:47)",
+  "source": "tiktok",
+  "base_du_resume": "transcription automatique (non relue) ; transcription gardée en local seulement",
+  "resume": "Vidéo d'environ 51 s, sans légende, extrait d'entretien. Interrogé sur la composition d'un futur gouvernement, l'auteur évoque un « gouvernement resserré, commando », avec des objectifs quantifiés et datés sur les 200 premiers jours, une responsabilité sur les moyens puis sur les résultats. Il cite des profils (syndicaliste, ancien ministre, ancien dirigeant patronal) sans nom, et des critères : vision partagée, courage, jugement, capacité de travail. Aucun chiffrage.",
+  "citations": [
+    "gouvernement commando",
+    "objectifs quantifiés datés sur les 200 premiers jours"
+  ],
+  "notes": "Principe d'organisation déjà évoqué (entretien LEGEND, 10/12) ; pas de dispositif précis (nombre de ministres, indicateurs, sanctions) : non analysable en faisabilité. Transcription automatique imparfaite.",
+  "id": "7718700894447045927",
+  "date": "2026-12-13T08:22:05+00:00",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7718700894447045927",
+  "integration": {
+    "type": "tiktok",
+    "id": "7718700894447045927"
+  }
+}
