@@ -1,0 +1,13 @@
+{
+  "id": "XVzs-pCYG5o",
+  "reseau": "youtube",
+  "compte": "@david_lisnard",
+  "url": "https://www.youtube.com/watch?v=XVzs-pCYG5o",
+  "embed": {
+    "type": "youtube",
+    "video_id": "XVzs-pCYG5o"
+  },
+  "statut": "degraded",
+  "date": null,
+  "erreur": "[Errno 2] No such file or directory: '/tmp/tmpkw30efxc/XVzs-pCYG5o.info.json'"
+}
