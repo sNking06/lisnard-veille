@@ -1,0 +1,20 @@
+{
+  "id": "LhhpXpCDeI0",
+  "reseau": "youtube",
+  "compte": "@david_lisnard",
+  "url": "https://www.youtube.com/watch?v=LhhpXpCDeI0",
+  "embed": {
+    "type": "youtube",
+    "video_id": "LhhpXpCDeI0"
+  },
+  "statut": "ok",
+  "date": "2026-12-15T14:11:24+00:00",
+  "titre": "Cette campagne, c’est d’abord la vôtre !",
+  "description": "Cette campagne, c’est d’abord la vôtre !",
+  "duree_s": 191,
+  "vues": 501,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-LhhpXpCDeI0.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
+}

@@ -7,7 +7,14 @@
     "type": "youtube",
     "video_id": "XVzs-pCYG5o"
   },
-  "statut": "degraded",
-  "date": null,
-  "erreur": "[Errno 2] No such file or directory: '/tmp/tmpkw30efxc/XVzs-pCYG5o.info.json'"
+  "statut": "ok",
+  "date": "2026-12-15T09:52:03+00:00",
+  "titre": "David Lisnard face à Marc Olivier Fogiel sur RTL",
+  "description": "David Lisnard était face à Marc Olivier Fogiel ce mardi 15 décembre sur RTL. \n\nSuivez moi sur mes réseaux 👇\n\nInstagram : https://www.instagram.com/davidlisnard/\nX : https://x.com/davidlisnard\nFacebook : https://www.facebook.com/lisnard.david\nTik Tok : https://www.tiktok.com/@david.lisnard\nLinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/\n\nAdhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion",
+  "duree_s": 930,
+  "vues": 28277,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-XVzs-pCYG5o.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
 }

@@ -1,0 +1,104 @@
+{
+  "id": "XVzs-pCYG5o",
+  "date": "2026-12-15T09:52:03+00:00",
+  "source": "youtube",
+  "lien": "https://www.youtube.com/watch?v=XVzs-pCYG5o",
+  "titre": "David Lisnard face à Marc Olivier Fogiel sur RTL",
+  "statut": "ok",
+  "integration": {
+    "type": "youtube",
+    "id": "XVzs-pCYG5o"
+  },
+  "resume": "Entretien RTL (~15 min, 15 décembre 2026) avec Marc-Olivier Fogiel : questions sur le « flou » du projet (retraites, 450 000 postes de fonctionnaires), la Sécurité sociale, l'écologie, la déchéance de nationalité, la polémique sur un porte-parole, la mort de Quentin Deranque, la date du second tour. Seules les propositions de politique publique concrètes sont retenues ci-dessous ; polémiques et échanges de plateau exclus.",
+  "base_du_resume": "sous-titres YouTube automatiques (non relus) — propositions concrètes uniquement retenues ; transcription gardée en local seulement",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Mettre en place un « étage » de retraite par capitalisation, en complément du système par répartition.",
+      "cout": "Non établi : le montant des cotisations, le taux de l'étage et le coût de la transition (retraites actuelles à financer pendant la constitution de l'épargne) ne sont pas donnés.",
+      "cadre_juridique": "Relève de la loi (art. 34 de la Constitution : sécurité sociale). Des dispositifs facultatifs de retraite par capitalisation existent déjà (épargne retraite, PER) ; un étage obligatoire ou collectif supposerait une loi organisant gestion, fiscalité et garanties (non revérifié ici).",
+      "competence": "État (Parlement et Gouvernement) ; partenaires sociaux selon le modèle retenu.",
+      "precedents": "France : épargne retraite facultative existante. Étranger (ex. fonds de pension dans d'autres pays) : non établi dans l'entretien, non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le caractère obligatoire ou facultatif, les taux et les gestionnaires.",
+        "Financer la période de transition (double charge répartition + capitalisation).",
+        "Fixer les garanties en cas de baisse des marchés.",
+        "Chiffrage : non établi."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition formulée en une phrase, sans paramètres ; l'intervieweur lui-même relève l'absence de précisions (âge, cotisation) et l'orateur répond que c'est « du programmatique »."
+    },
+    {
+      "texte": "Permettre aux assurés de rester à l'assurance maladie (guichet unique) ou de choisir une assurance privée non lucrative, avec obligation d'accueillir tout patient sans sélection ; maintien de la prise en charge des affections de longue durée et d'une couverture universelle, à expérimenter.",
+      "cout": "Non établi. L'orateur cite un surcoût de gestion de « 17 à 18 milliards d'euros » attribué à un double guichet (il invoque la Cour des comptes) : chiffre et périmètre non vérifiés ici.",
+      "cadre_juridique": "L'affiliation à la sécurité sociale et le champ de l'assurance maladie obligatoire relèvent de la loi (art. 34) ; un choix entre caisse publique et assureurs supposerait de modifier le code de la sécurité sociale. Une expérimentation peut être autorisée par la loi dans un cadre limité dans le temps (art. 37-1 de la Constitution, non revérifié). Compatibilité avec le droit de l'Union (concurrence, assurance) : non établie ici.",
+      "competence": "État (Parlement, ministère de la Santé, assurance maladie).",
+      "precedents": "Étranger : l'orateur évoque des systèmes comparables « ailleurs » sans les nommer ; non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi précisant statut des assureurs (non lucratifs), obligation d'accueil sans sélection et mécanisme de compensation des risques.",
+        "Garantir que les affections de longue durée restent couvertes comme aujourd'hui, ce que l'orateur affirme.",
+        "Cadre d'expérimentation et évaluation avant généralisation.",
+        "Chiffrer les économies de gestion annoncées : non établi."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Modalités non détaillées (« on cherche des modalités ») ; le chiffre de 17-18 Md€ et la comparaison internationale ne sont pas sourcés ici. Aucune source consultée."
+    },
+    {
+      "texte": "Remettre en cause le principe de précaution inscrit dans la Constitution, pour faciliter la recherche scientifique et l'innovation (sans « détruire des protections »).",
+      "cout": "Non établi : mesure de principe, pas d'impact budgétaire direct identifiable.",
+      "cadre_juridique": "Le principe de précaution figure à l'article 5 de la Charte de l'environnement, intégrée au bloc de constitutionnalité (révision de 2005, non revérifié ici). Sa modification passe par l'article 89 : vote identique des deux assemblées puis référendum, ou Congrès à la majorité des 3/5.",
+      "competence": "Parlement et, selon la voie, corps électoral (révision constitutionnelle).",
+      "precedents": "France : précédent de révision de 2005 (inscription de la Charte). Étranger / Union européenne (principe de précaution présent dans les traités) : non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Majorité des 3/5 en Congrès ou référendum.",
+        "Rédaction précisant ce qui est supprimé ou réécrit (suppression, encadrement, évaluation scientifique) ; l'orateur ne le dit pas.",
+        "Articulation avec le droit de l'Union, où le principe existe aussi."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Intention formulée sans texte ni périmètre ; sources non consultées."
+    },
+    {
+      "texte": "Étendre l'article 25 du code civil (déchéance de nationalité pour un binational récemment naturalisé) à des actes criminels et délictuels « répétitifs et graves », avec une période probatoire de respect des lois ; modalités laissées au Parlement et aux juristes.",
+      "cout": "Non établi (mesure juridique ; coût de gestion et contentieux non chiffrés).",
+      "cadre_juridique": "L'article 25 du code civil encadre aujourd'hui la déchéance (notamment pour terrorisme ; conditions de délai et de nationalité à revérifier). Son extension relève de la loi, sous le contrôle du Conseil constitutionnel (principe d'égalité, proportionnalité, interdiction de créer des apatrides prévue par des engagements internationaux : non revérifié ici). L'orateur indique lui-même que le périmètre « est aux juristes, au Parlement de le définir ».",
+      "competence": "État (Parlement) ; juges administratifs et constitutionnel pour le contrôle.",
+      "precedents": "France : déchéance pour terrorisme (art. 25) ; l'orateur cite un régime plus large entre 1938 et 1998, non vérifié ici. Autres pays : non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir précisément les infractions visées, le seuil de répétition et la durée de la période probatoire.",
+        "Respect du principe d'égalité entre Français et de la proportionnalité (censure possible).",
+        "Éviter l'apatridie, selon les engagements internationaux de la France."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun seuil ni liste d'infractions donnés ; cadre juridique cité de mémoire, non revérifié."
+    },
+    {
+      "texte": "Lever l'interdiction de la recherche (et a fortiori de l'extraction) sur le gaz de schiste, pour laisser les scientifiques déterminer les techniques possibles.",
+      "cout": "Non établi.",
+      "cadre_juridique": "La loi de 2011 interdit la fracturation hydraulique ; un régime d'expérimentations scientifiques sous contrôle public y est mentionné (non revérifié ici). Modifier ou abroger ce régime relève de la loi ; le Conseil constitutionnel a validé la loi de 2011 en 2013 (non revérifié). Le principe de précaution (Charte de l'environnement) constituerait un cadre à respecter.",
+      "competence": "État (Parlement, ministère chargé de l'énergie ; autorisations minières).",
+      "precedents": "France : interdiction de la fracturation hydraulique depuis 2011. Importations de gaz de schiste américain (liquéfié) : affirmées par l'orateur, non vérifiées ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi modifiant la loi de 2011 ou précisant le régime de recherche.",
+        "Évaluation environnementale et acceptabilité locale.",
+        "Compatibilité avec les objectifs climatiques et le droit de l'environnement (Union européenne, Charte)."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'affirmation « on interdit la recherche » est celle de l'orateur ; la loi mentionne des expérimentations à des fins scientifiques : portée exacte non vérifiée."
+    }
+  ],
+  "sources": [],
+  "citations": [
+    "cotiser moins pour gagner plus",
+    "une contribution selon ses moyens et ça, on le garde"
+  ],
+  "notes": "Vidéo longue : propositions seulement, sans reprise des polémiques ni des jugements portés sur des tiers. Aucune source externe consultée : tout élément juridique est cité de mémoire et à vérifier. Autres sujets abordés sans détail de mesure : date du second tour (avancer le scrutin évoqué pour limiter les contraintes outre-mer), position sur les vols intérieurs (critique de l'interdiction), 450 000 postes (non précisés dans l'entretien). Transcription automatique non relue, non commitée.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-15T17:55:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-15 17:47)"
+}
