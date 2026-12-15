@@ -1,0 +1,68 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Supprimer les agences régionales de santé (ARS) et confier aux élus locaux, avec les professionnels de santé, l'organisation de l'offre de soins et le pilotage des hôpitaux de proximité.",
+      "cout": "Non établi : aucun chiffrage dans la publication. L'économie dépend de ce qui remplace les ARS (transfert de personnels et de missions).",
+      "cadre_juridique": "Les ARS ont été créées par la loi dite HPST de 2009 (code de la santé publique) : leur suppression et le transfert de leurs compétences relèvent de la loi ordinaire (non vérifié ici). Les compétences en matière d'assurance maladie et de financement des établissements restent nationales.",
+      "competence": "État (loi, financement de l'assurance maladie) ; collectivités et élus locaux pour les nouvelles responsabilités proposées.",
+      "precedents": "Non établi dans la vidéo. Des expériences de gouvernance régionale de la santé existent à l'étranger (non vérifiées ici).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi précisant quelles missions (planification, autorisations, sécurité sanitaire, contrôle) sont transférées et à qui.",
+        "Garantir une égalité d'accès aux soins entre territoires et la continuité de la veille sanitaire.",
+        "Mécanisme de financement local précisé (la vidéo n'en donne pas)."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition énoncée en quelques mots ; articulation avec l'État et l'assurance maladie non précisée. Aucune source consultée."
+    },
+    {
+      "texte": "Ouvrir l'accès direct aux spécialistes, sans passage obligatoire par le médecin traitant.",
+      "cout": "Non établi : aucun chiffrage dans la publication.",
+      "cadre_juridique": "Le parcours de soins coordonné (médecin traitant) relève du code de la sécurité sociale ; des accès directs existent déjà pour certaines spécialités (non détaillé ici, non vérifié). Une extension relève de la loi ou de textes réglementaires et conventionnels.",
+      "competence": "État et assurance maladie (loi, conventions avec les professionnels).",
+      "precedents": "Non établi : des accès directs partiels existent déjà en France (non vérifié).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les spécialités concernées et le remboursement.",
+        "Évaluer l'effet sur la dépense de santé et sur les délais d'accès aux spécialistes."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La vidéo ne précise ni les spécialités ni les conditions de remboursement."
+    },
+    {
+      "texte": "Garantir la liberté d'installation des médecins, accompagnée d'incitations contre les déserts médicaux (zones rurales, quartiers difficiles), et la liberté de choix du médecin pour chaque patient.",
+      "cout": "Non établi : aucun chiffrage dans la publication. Le coût des incitations n'est pas précisé.",
+      "cadre_juridique": "La liberté d'installation est le principe actuel du système libéral français (non vérifié ici) ; des incitations financières existent déjà. Une loi sur une régulation de l'installation a été débattue au Parlement (non vérifié). La proposition de rester sur la liberté et les incitations ne demande pas de réforme constitutionnelle.",
+      "competence": "État et assurance maladie (incitations, conventions) ; collectivités (aides locales à l'installation).",
+      "precedents": "Non établi dans la vidéo ; plusieurs dispositifs d'incitation existent (non détaillés ici).",
+      "verdict": "faisable",
+      "conditions": [
+        "Définir le montant et le ciblage des incitations ; l'efficacité de ces incitations sur les déserts médicaux n'est pas établie ici."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Mesure largement proche du statu quo ; son efficacité contre les déserts médicaux n'est pas évaluée ici."
+    }
+  ],
+  "resume": "Vidéo d'environ 39 s, sans légende. L'auteur annonce, pour la santé : supprimer les ARS, ouvrir l'accès direct aux spécialistes, garantir la liberté d'installation des médecins avec des incitations contre les déserts médicaux, garantir le libre choix du médecin, et confier aux élus locaux, avec les professionnels, l'organisation de l'offre de soins et le pilotage des hôpitaux de proximité.",
+  "citations": [
+    "supprimerons les ARS",
+    "liberté d'installation des médecins"
+  ],
+  "notes": "Les trois propositions regroupent plusieurs annonces énoncées en une phrase chacune. La transcription écrit « IRS » et « déserts bidicaux » : erreurs de transcription pour ARS et déserts médicaux, probables mais non confirmées. Aucune source consultée (fiabilité faible).",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-15T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-15 09:47)",
+  "id": "7719202161292250401",
+  "date": "2026-12-14T16:46:56+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7719202161292250401",
+  "integration": {
+    "type": "tiktok",
+    "id": "7719202161292250401"
+  },
+  "base_du_resume": "transcription automatique TikTok (sous-titres non relus) ; transcription gardée en local seulement"
+}

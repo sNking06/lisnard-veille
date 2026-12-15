@@ -1,0 +1,41 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Inscrire le respect du principe de non-rétroactivité fiscale à la hausse et garantir un environnement juridique et fiscal stable et prévisible pour les particuliers et les entreprises.",
+      "cout": "Non établi : aucun chiffrage. Une interdiction de la rétroactivité réduirait la marge de manœuvre budgétaire du Parlement ; effet non évalué.",
+      "cadre_juridique": "En droit actuel, la non-rétroactivité est constitutionnellement garantie pour les peines (art. 8 de la Déclaration de 1789) ; en matière fiscale, le législateur peut en principe appliquer une règle nouvelle à des situations en cours sous réserve d'un motif d'intérêt général suffisant et du respect des situations légalement acquises (jurisprudence du Conseil constitutionnel, non revérifiée ici). Une interdiction générale pourrait passer par une loi organique ou une révision constitutionnelle ; elle ne peut être absolue sans contrainte pour les lois de finances.",
+      "competence": "Parlement (loi de finances, éventuelle loi organique ou révision constitutionnelle) ; Conseil constitutionnel pour le contrôle.",
+      "precedents": "Non établi : des principes de sécurité juridique et de confiance légitime existent en droit européen et français (non détaillés ici).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Choisir le niveau de norme (loi organique ou Constitution) et définir précisément ce qu'est une « rétroactivité à la hausse » (effet sur l'année en cours, sur les investissements déjà faits).",
+        "Prévoir des exceptions (lutte contre la fraude, corrections techniques).",
+        "Préciser l'effet sur l'équilibre des finances publiques."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Les affirmations sur les modifications récentes de l'amortissement des LMNP et des indemnités de licenciement ne sont pas vérifiées ici (non établi). Les autres engagements du tweet (« moins d'État », « plus de liberté ») sont trop généraux pour une analyse de faisabilité."
+    }
+  ],
+  "resume": "Publication critiquant des modifications qu'elle qualifie de rétroactives du régime fiscal de l'amortissement des locations meublées non professionnelles (LMNP) et des indemnités de licenciement, et dénonçant une rupture du « pacte de confiance » avec les contribuables. L'auteur promet pour 2027 un environnement juridique et fiscal « stable et prévisible », le respect du principe de non-rétroactivité fiscale à la hausse, « moins d'État gourmand et imprévisible » et « plus de liberté et de responsabilité ».",
+  "citations": [
+    "rompt une fois de plus le pacte de confiance",
+    "non-rétroactivité fiscale à la hausse"
+  ],
+  "notes": "Une seule proposition identifiable est analysée (non-rétroactivité fiscale à la hausse). Les faits reprochés au Gouvernement ne sont pas vérifiés ici.",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-15T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-15 09:47)",
+  "id": "2132553806173131197",
+  "date": "2026-12-14T19:10:22.000Z",
+  "source": "x",
+  "lien": "https://x.com/davidlisnard/status/2132553806173131197",
+  "integration": {
+    "type": "x",
+    "id": "2132553806173131197"
+  },
+  "base_du_resume": "texte complet de la publication (note_tweet, collecté via MCP X natif)"
+}

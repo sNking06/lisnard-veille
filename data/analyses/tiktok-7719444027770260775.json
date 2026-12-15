@@ -1,0 +1,40 @@
+{
+  "statut": "ok",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Inscrire le principe de subsidiarité dans la Constitution et au cœur des institutions.",
+      "cout": "Non établi : mesure de principe, coût non chiffré ; l'impact budgétaire dépend des transferts de compétences qui en découleraient.",
+      "cadre_juridique": "Une révision de la Constitution passe par l'article 89 (vote identique des deux assemblées puis référendum, ou Congrès à la majorité des 3/5). La Constitution mentionne déjà, à l'article 72 (révision de 2003), que les collectivités prennent les décisions pouvant le mieux être prises à leur échelon (non revérifié ici). La portée juridique dépendrait de la rédaction retenue.",
+      "competence": "Parlement et, selon la voie choisie, corps électoral (révision constitutionnelle).",
+      "precedents": "Non établi dans la vidéo ; le principe existe dans le droit de l'Union européenne (non vérifié ici).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Majorité requise au Parlement (3/5 en Congrès) ou référendum.",
+        "Rédaction précisant la portée (qui peut invoquer le principe, devant quel juge) et son articulation avec l'article 72.",
+        "Détailler les transferts de compétences concrets : la vidéo n'en donne pas."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition de principe, sans rédaction ni liste de compétences ; sources non consultées."
+    }
+  ],
+  "resume": "Vidéo d'environ 41 s, sans légende. L'auteur dit vouloir « rendre le pouvoir aux Français » en rapprochant le pouvoir des citoyens, et annonce l'inscription de la subsidiarité « au cœur de nos institutions » et dans la Constitution : ce que les familles, entreprises, associations et collectivités savent faire doit leur être laissé.",
+  "citations": [
+    "nous inscrirons la subsidiarité au cœur de nos institutions"
+  ],
+  "notes": "Aucune source consultée. L'orateur attribue le terme à la doctrine sociale de l'Église : affirmation non vérifiée ici.",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-15T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-15 09:47)",
+  "id": "7719444027770260775",
+  "date": "2026-12-15T08:25:44+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7719444027770260775",
+  "integration": {
+    "type": "tiktok",
+    "id": "7719444027770260775"
+  },
+  "base_du_resume": "transcription automatique TikTok (sous-titres non relus) ; transcription gardée en local seulement"
+}
