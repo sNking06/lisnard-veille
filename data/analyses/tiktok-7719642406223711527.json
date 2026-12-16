@@ -1,0 +1,24 @@
+{
+  "statut": "ok",
+  "analyse_realisee": false,
+  "propositions": [],
+  "resume": "Vidéo d'environ 67 s, sans légende. L'orateur évoque les outre-mer comme un « potentiel » plutôt qu'un poids, estime qu'ils sont régulés et normés par Paris et Bruxelles, cite en exemple une route nationale en Guyane et l'impossibilité pour un maire d'utiliser des matériaux de construction de pays voisins faute de norme européenne, et affirme que 42 % des importations viennent de l'Hexagone contre 10 % d'Australie. Aucune mesure précise annoncée.",
+  "citations": [
+    "on les empêche d'être proches de leurs voisins"
+  ],
+  "notes": "Constat sans proposition identifiable : résumé seul. Les chiffres et exemples sont ceux de l'orateur, non vérifiés ici.",
+  "id": "7719642406223711527",
+  "date": "2026-12-15T21:15:22+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7719642406223711527",
+  "integration": {
+    "type": "tiktok",
+    "id": "7719642406223711527"
+  },
+  "base_du_resume": "transcription automatique TikTok (sous-titres non relus) ; transcription gardée en local seulement",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-16T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-16 09:47)",
+  "sources": []
+}
