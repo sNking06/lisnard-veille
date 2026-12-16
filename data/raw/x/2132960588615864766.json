@@ -1,0 +1,20 @@
+{
+  "id": "2132960588615864766",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-15T22:06:47.000Z",
+  "url": "https://x.com/davidlisnard/status/2132960588615864766",
+  "texte": "Vive la France de plein air https://t.co/YCnma21JRW",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 265,
+    "impression_count": 322831,
+    "like_count": 4671,
+    "quote_count": 160,
+    "reply_count": 521,
+    "retweet_count": 956
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

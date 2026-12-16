@@ -1,0 +1,24 @@
+{
+  "id": "2133180239383564665",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-16T12:39:36.000Z",
+  "url": "https://x.com/davidlisnard/status/2133180239383564665",
+  "texte": "Magnifique !\n\nEn 1974, Pompidou et Messmer lançaient le programme nucléaire qui nous éclaire encore aujourd’hui.\n\nPlus de cinquante ans plus tard, le CEA maintient un plasma pendant 38 minutes et 42 secondes à Cadarache. Record mondial ! \n\nPendant ce temps, l’élargissement tardif de notre parc ne donnera aucun nouveau réacteur avant 2038.\n\nEntre les deux : vingt ans d’hésitations politiques et d’immobilisme sur l’électrification du pays.\n\nLa fusion et les réacteurs à neutrons rapides doivent être développés. Le nucléaire existant, préservé. \n\nCar l’énergie, c’est la souveraineté, et c’est aussi la collectivité, la production, donc la richesse collective et le pouvoir d’achat individuel.",
+  "citation": {
+    "id": "2132860908179210454",
+    "texte": "🇫🇷⚛️ FLASH | La France BAT SON RECORD MONDIAL dans la course à la fusion nucléaire. Le CEA a maintenu un plasma pendant 38 minutes et 42 secondes dans son réacteur expérimental WEST.\n\nPromesse d'une énergie propre, sûre, peu coûteuse et quasi-inépuisable, la fusion nucléaire fait l'objet de recherches fondamentales depuis des décennies. (BFM)",
+    "auteur_id": "971820228"
+  },
+  "metriques": {
+    "bookmark_count": 35,
+    "impression_count": 47338,
+    "like_count": 2354,
+    "quote_count": 20,
+    "reply_count": 123,
+    "retweet_count": 338
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
