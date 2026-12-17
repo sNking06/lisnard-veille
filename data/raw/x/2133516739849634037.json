@@ -1,0 +1,24 @@
+{
+  "id": "2133516739849634037",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-17T10:56:44.000Z",
+  "url": "https://x.com/davidlisnard/status/2133516739849634037",
+  "texte": "Voilà. https://t.co/GtcYynr9Y8",
+  "citation": {
+    "id": "2133438192799932613",
+    "auteur_id": "122253091",
+    "texte": ".@LePoint l’avait prédit juin, c’est advenu : faute d’avoir adapté à temps sa législation au pacte asile et immigration, la France ne maîtrise plus les entrées de demandeurs d’asile : l’incroyable faille de Roissy-Charles-de-Gaulle"
+  },
+  "metriques": {
+    "bookmark_count": 39,
+    "impression_count": 84241,
+    "like_count": 1596,
+    "quote_count": 6,
+    "reply_count": 105,
+    "retweet_count": 313
+  },
+  "type": "citation",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
