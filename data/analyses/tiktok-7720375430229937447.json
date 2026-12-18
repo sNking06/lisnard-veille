@@ -1,0 +1,54 @@
+{
+ "statut": "ok",
+ "analyse_realisee": true,
+ "propositions": [
+  {
+   "texte": "Instaurer un étage de retraite par capitalisation obligatoire et individuelle, adossé à la croissance, en complément d'un socle de répartition conservé comme lien intergénérationnel et filet de sécurité (notamment pour le minimum vieillesse) ; chaque actif deviendrait propriétaire d'une part de sa retraite, transmissible à ses enfants, et pourrait choisir son âge de départ selon ce qu'il a cotisé.",
+   "cout": "Non établi : la vidéo ne donne ni taux de cotisation, ni calendrier, ni chiffrage de la transition. Les analyses du COR déjà utilisées dans les cartes précédentes identifient la « double contribution » des actifs (financer les pensions actuelles tout en constituant son capital) comme principal obstacle de la transition.",
+   "cadre_juridique": "Création d'un régime obligatoire : relève de la loi (art. 34 de la Constitution, sécurité sociale ; lois de financement de la sécurité sociale). Des régimes obligatoires par capitalisation collective existent déjà en France, dont la RAFP pour les fonctionnaires (selon les cartes précédentes).",
+   "competence": "État (Parlement, Gouvernement, LFSS) ; partenaires sociaux pour les régimes complémentaires.",
+   "precedents": "Même proposition déjà analysée dans les cartes site « Assises de l'AFER », TikTok 7697298297811242272 et YouTube XVzs-pCYG5o. Étranger : expériences de transition vers la capitalisation recensées par le COR (Chili, Mexique, Suède), d'après les cartes précédentes.",
+   "verdict": "faisable_sous_conditions",
+   "conditions": [
+    "Financer la transition (double cotisation, mise à contribution des retraités actuels ou prise en charge par l'État), arbitrage non précisé dans la vidéo.",
+    "Définir le taux, la gestion et les garanties de l'étage capitalisé, y compris pour les bas revenus et le minimum vieillesse.",
+    "Préciser les règles de transmission aux enfants et de libre choix de l'âge de départ.",
+    "Vote d'une loi et des LFSS successives ; montée en charge longue."
+   ],
+   "fiabilite": "moyenne",
+   "doutes": "Transcription automatique non relue. Aucune source externe reconsultée ce jour : les éléments COR et RAFP proviennent des analyses antérieures de la même proposition. Le chiffre « 25 % de naissances en moins en 15 ans » n'a pas été vérifié."
+  }
+ ],
+ "sources": [
+  {
+   "titre": "COR – Montée en charge de la capitalisation (12 nov. 2025), citée par les cartes précédentes",
+   "url": "https://www.cor-retraites.fr/sites/default/files/2025-11/COR_Transition%20capitalisation_12-11-2025.pdf",
+   "consulte_le": "2026-10-15"
+  },
+  {
+   "titre": "RAFP – Retraite additionnelle de la fonction publique, citée par les cartes précédentes",
+   "url": "https://www.rafp.fr/",
+   "consulte_le": "2026-10-17"
+  }
+ ],
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-18T09:50:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-18 09:42)",
+ "resume": "Vidéo d'environ 82 s publiée le 17 décembre 2026 (21:39, heure de Paris), sans légende. L'orateur défend un nouveau modèle de retraite : un étage de capitalisation obligatoire et individuelle en complément d'un socle de répartition, avec des droits transmissibles et un libre choix de l'âge de départ. Il évoque aussi la baisse des naissances et critique les positions d'autres responsables sur les retraites.",
+ "citations": [
+  "1 étage de capitalisation obligatoire et individuelle",
+  "en complément d'un socle de répartition conservé comme lien intergénérationnel et filet de sécurité",
+  "chacun pourra enfin choisir librement son âge de départ"
+ ],
+ "notes": "Une proposition retenue. Les critiques adressées à d'autres responsables ne sont pas analysées. Transcription gardée en local seulement.",
+ "base_du_resume": "sous-titres automatiques TikTok (non relus), récupérés localement le 18/12 (absents du dépôt car transcriptions non suivies)",
+ "id": "7720375430229937447",
+ "date": "2026-12-17T20:39:50+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7720375430229937447",
+ "integration": {
+  "type": "tiktok",
+  "id": "7720375430229937447"
+ }
+}
