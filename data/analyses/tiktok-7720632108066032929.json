@@ -1,0 +1,39 @@
+{
+ "id": "7720632108066032929",
+ "date": "2026-12-18T13:15:55+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7720632108066032929",
+ "integration": { "type": "tiktok", "id": "7720632108066032929" },
+ "statut": "ok",
+ "base_du_resume": "sous-titres automatiques TikTok (non relus)",
+ "resume": "Vidéo d'environ 74 s publiée le 18 décembre 2026 (14:15, heure de Paris), sans légende. Une voix off présente l'objectif de « bien soigner » et affirme que David Lisnard le conserve, avec le maintien d'une couverture maladie universelle solidaire financée selon les revenus. Elle indique que 6 millions de Français n'auraient pas de médecin traitant et oppose deux voies : garder l'organisation actuelle en augmentant impôts et cotisations, ou la changer. Elle chiffre à plus de 17 milliards d'euros par an le coût de gestion du système de santé et relève que sécurité sociale et complémentaires traitent souvent les mêmes remboursements. Elle présente la proposition d'un guichet unique au choix de l'assuré, qui pourrait rester à l'assurance maladie ou choisir une assurance à but non lucratif obligée d'accepter tous les patients, avec maintien d'une protection intégrale pour les maladies graves et les plus fragiles.",
+ "citations": [
+  "David lissnar propose 1 seul guichet au choix de l'assurer",
+  "choisir 1 assurance à but non lucratif obligé d'accepter tous les patients"
+ ],
+ "analyse_realisee": true,
+ "propositions": [
+  {
+   "texte": "Instaurer un guichet unique au choix de l'assuré : rester à l'assurance maladie ou choisir une assurance à but non lucratif obligée d'accepter tous les patients, en maintenant une couverture maladie universelle solidaire financée selon les revenus et une protection intégrale pour les maladies graves et les plus fragiles, sans sélection liée à l'âge ou à l'état de santé.",
+   "cout": "Non établi : la vidéo ne chiffre pas la réforme. Elle cite un coût de gestion du système de santé de « plus de 17 milliards d'euros par an » et « 6 millions » de Français sans médecin traitant : chiffres non vérifiés ici.",
+   "cadre_juridique": "L'affiliation à la sécurité sociale et le champ de l'assurance maladie obligatoire relèvent de la loi (art. 34 de la Constitution) ; ouvrir un choix entre caisse publique et assureurs supposerait de modifier le code de la sécurité sociale. Compatibilité avec le droit de l'Union (concurrence, assurance) : non établie ici.",
+   "competence": "État (Parlement, Gouvernement, assurance maladie) ; organismes complémentaires pour la part qu'ils gèrent.",
+   "precedents": "Même proposition déjà analysée dans la carte YouTube XVzs-pCYG5o (entretien RTL). Des systèmes de concurrence entre caisses existent à l'étranger (par exemple Pays-Bas, Allemagne) : non vérifiés ici.",
+   "verdict": "faisable_sous_conditions",
+   "conditions": [
+    "Loi précisant le statut des assureurs (à but non lucratif), l'obligation d'accueil sans sélection et un mécanisme de compensation des risques entre organismes.",
+    "Garantir le maintien de la couverture universelle et de la protection intégrale des maladies graves et des plus fragiles.",
+    "Définir l'articulation avec les complémentaires actuelles et le financement selon les revenus.",
+    "Chiffrer les économies de gestion attendues : non établi."
+   ],
+   "fiabilite": "faible",
+   "doutes": "Sous-titres automatiques non relus ; la vidéo est une voix off à la troisième personne. Modalités (calendrier, périmètre des remboursements concernés) non détaillées. Aucune source externe consultée ce jour."
+  }
+ ],
+ "sources": [],
+ "notes": "Une proposition retenue. Transcription gardée en local seulement.",
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-18T17:55:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-18 17:44)"
+}
