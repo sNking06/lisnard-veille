@@ -1,0 +1,25 @@
+{
+ "statut": "ok",
+ "analyse_realisee": false,
+ "propositions": [],
+ "sources": [],
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-19T09:50:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-19 09:44)",
+ "resume": "Publication du 19 décembre 2026 (08:46, heure de Paris) qui cite une vidéo de Jean-Luc Mélenchon associant propriété et esclavage. L'auteur répond que « l'esclavage est précisément la négation de la propriété de soi », présente « être propriétaire de sa vie » comme le cœur de son projet et énumère des orientations générales sans chiffrage ni calendrier : augmentation du salaire net, retraite par capitalisation, école exigeante et fin de la carte scolaire en milieu urbain, lutte contre les « rentes statutaires », promotion du civisme et des solidarités locales. Il conclut par un appel à soutenir Nouvelle Énergie (#OnArrive).",
+ "citations": [
+  "l’esclavage est précisément la négation de la propriété de soi.",
+  "« être propriétaire de sa vie » est le cœur de mon projet de renouveau de notre pays."
+ ],
+ "notes": "Résumé seul : échange polémique avec Jean-Luc Mélenchon ; les orientations citées (salaire net, capitalisation, carte scolaire) ne sont pas détaillées ici et ont déjà été évaluées dans d'autres cartes (site Le Crayon, BFMTV/RMC, TikTok capitalisation). La vidéo citée n'a pas été transcrite.",
+ "base_du_resume": "texte intégral de la publication (MCP X natif, note_tweet)",
+ "id": "2134193657125171578",
+ "date": "2026-12-19T07:46:33.000Z",
+ "source": "x",
+ "lien": "https://x.com/davidlisnard/status/2134193657125171578",
+ "integration": {
+  "type": "x",
+  "id": "2134193657125171578"
+ }
+}
