@@ -1,0 +1,24 @@
+{
+ "id": "7722122082594655527",
+ "date": "2026-12-22T13:37:47+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7722122082594655527",
+ "integration": {
+  "type": "tiktok",
+  "id": "7722122082594655527"
+ },
+ "statut": "ok",
+ "base_du_resume": "transcription automatique faster-whisper (small, non relue)",
+ "resume": "Vidéo d'environ 35 s publiée le 22 décembre 2026 (14:37, heure de Paris), sans légende. Extrait d'une soirée où l'humoriste Patrick Sébastien intervient en invité surprise par téléphone ; échange de plaisanteries, sans proposition.",
+ "citations": [
+  "Qui pourrait être ce soir notre invité surprise ?"
+ ],
+ "analyse_realisee": false,
+ "propositions": [],
+ "sources": [],
+ "notes": "Résumé seul ; aucune proposition. Transcription automatique de qualité médiocre, gardée en local seulement.",
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-22T17:55:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-22 17:47)"
+}

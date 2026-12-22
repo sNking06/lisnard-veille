@@ -1,0 +1,22 @@
+{
+ "id": "7722077673253571873",
+ "date": "2026-12-22T10:45:30+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7722077673253571873",
+ "integration": {
+  "type": "tiktok",
+  "id": "7722077673253571873"
+ },
+ "statut": "ok",
+ "base_du_resume": "aucune (ni légende ni transcription disponibles)",
+ "resume": "Vidéo d'environ 21 s publiée le 22 décembre 2026 (11:45, heure de Paris), sans légende ni transcription disponible. Contenu non résumable : voir le lecteur officiel.",
+ "citations": [],
+ "analyse_realisee": false,
+ "propositions": [],
+ "sources": [],
+ "notes": "Résumé seul ; à réanalyser si des sous-titres deviennent disponibles.",
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-22T17:55:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-22 17:47)"
+}
