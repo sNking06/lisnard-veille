@@ -7,7 +7,14 @@
     "type": "youtube",
     "video_id": "x1zq7Ul3_FA"
   },
-  "statut": "degraded",
-  "date": null,
-  "erreur": "[Errno 2] No such file or directory: '/tmp/tmp34is_fsj/x1zq7Ul3_FA.info.json'"
+  "statut": "ok",
+  "date": "2026-12-22T11:28:38+00:00",
+  "titre": "🎄 DLIVE de Noël avec David Lisnard",
+  "description": "Pour ce dernier DLIVE de l’année, retrouvons-nous pour une soirée spéciale Noël ! 🎅\n\nSuivez moi sur mes réseaux 👇\n\nInstagram : https://www.instagram.com/davidlisnard/\nX : https://x.com/davidlisnard\nFacebook : https://www.facebook.com/lisnard.david\nTik Tok : https://www.tiktok.com/@david.lisnard\nLinkedIn : https://www.linkedin.com/in/david-lisnard-9b064917/\n\nAdhérer à Nouvelle Énergie 👉: https://soutenir.unenouvelleenergie.fr/adhesion",
+  "duree_s": 5035,
+  "vues": 37230,
+  "transcription": {
+    "fichier": "data/transcripts/youtube-x1zq7Ul3_FA.txt",
+    "source": "sous-titres YouTube automatiques (non relus)"
+  }
 }
