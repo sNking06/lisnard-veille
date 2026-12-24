@@ -1,0 +1,130 @@
+{
+  "statut": "ok",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-24T10:10:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-24 09:41)",
+  "id": "dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative",
+  "date": "2026-12-18T16:12:56.056Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+  "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative",
+  "integration": {
+    "type": "none",
+    "id": "dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative"
+  },
+  "analyse_realisee": true,
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie (entretien accordé à Valeurs actuelles)",
+  "resume": "Entretien de David Lisnard publié par Nouvelle Énergie, accordé à Valeurs actuelles, centré sur l'école : objectif de placer la France dans les dix premiers pays européens sur les fondamentaux en cinq ans, fondamentaux enseignés le matin, fin de la sectorisation en milieu urbain avec un financement qui suit l'élève, examen de passage en sixième et filières en quatrième, formation des enseignants en alternance, plan handicap, internats disciplinaires, décentralisation. Il évoque aussi les économies budgétaires (environ 80 Md€ visés), une immigration de travail par quotas, l'extension de la déchéance de nationalité, et des positions sur la fin de vie, la PMA et la GPA.",
+  "propositions": [
+    {
+      "texte": "Supprimer la sectorisation scolaire en milieu urbain (la maintenir en zone rurale) et faire suivre à l'élève un financement public modulé, avec des bonifications selon la pauvreté, le handicap et, temporairement, pour les élèves allophones ; maintenir un établissement public d'excellence par ancien canton. En cas de demande supérieure aux places, l'établissement recruterait une partie des élèves, le reste étant attribué par tirage au sort avec priorités (déjà inscrits, fratries, handicap). Dispositif ouvert aux établissements publics et privés sous contrat à but non lucratif respectant laïcité, mixité, tronc national et évaluation nationale.",
+      "cout": "Non établi. L'intéressé cite un coût par élève d'environ 10 000 € dans le primaire (bâtiments et collectivités compris), dont environ 6 000 € pour l'État, et environ 12 000 € au collège et au lycée : chiffres non vérifiés ici.",
+      "cadre_juridique": "L'organisation scolaire et les règles d'affectation relèvent de la loi et du règlement (code de l'éducation) ; le financement des établissements privés sous contrat est encadré par la loi (loi Debré de 1959, non revérifié ici). L'article précise que des modalités pourraient être expérimentées localement.",
+      "competence": "État (ministère de l'Éducation nationale) ; collectivités pour les bâtiments scolaires.",
+      "precedents": "L'intéressé cite le Danemark comme source d'inspiration ; modalités et résultats non vérifiés ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi redéfinissant l'affectation des élèves et le financement par élève.",
+        "Critères d'attribution transparents en cas de surnombre et capacité d'accueil des établissements demandés.",
+        "Conditions d'éligibilité des établissements privés (laïcité, mixité, programmes).",
+        "Maintien de l'offre en zone rurale."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Montant de la dotation par élève et coût global non fixés ; effets sur la mixité sociale discutés dans l'entretien, non évalués ici."
+    },
+    {
+      "texte": "Instaurer un examen de passage en sixième, puis proposer en quatrième trois filières (générale, professionnelle, technologique) avec un tronc commun, et permettre de changer de filière à échéances régulières sur la base d'un examen national, jusqu'à la terminale.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Relève de la loi et du règlement (organisation du collège, code de l'éducation). Le « collège unique » résulte notamment de la loi de 1975 (non revérifié ici).",
+      "competence": "État (ministère de l'Éducation nationale).",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le contenu et les conséquences de l'examen d'entrée en sixième.",
+        "Organiser les passerelles (fréquence non fixée : « je ne peux pas encore dire »).",
+        "Moyens d'orientation et d'accueil dans chaque filière."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Fréquence des passerelles non arrêtée."
+    },
+    {
+      "texte": "Créer un institut de formation des enseignants faisant intervenir des professeurs confirmés et des agrégés, avec deux années de transition en alternance et un professeur tuteur expérimenté.",
+      "cout": "Non établi.",
+      "cadre_juridique": "La formation des enseignants relève de la loi et du règlement (code de l'éducation ; instituts existants).",
+      "competence": "État ; universités.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le statut, le financement et l'articulation avec les instituts existants.",
+        "Disponibilité de tuteurs et rémunération des périodes d'alternance."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Organisation et coût non précisés."
+    },
+    {
+      "texte": "Lancer un plan permettant de prendre en charge 20 000 enfants en situation de handicap supplémentaires sur le quinquennat, en y consacrant environ un milliard d'euros lorsque les économies liées à la démographie scolaire seront effectives, et développer les classes ULIS.",
+      "cout": "Environ 1 Md€ selon l'intéressé, financé par les économies attendues de la baisse démographique (environ 6 Md€ à encadrement constant selon lui, non vérifié). Coût par place : non établi.",
+      "cadre_juridique": "Relève de la loi de finances et de l'organisation médico-sociale (places en IME) ; compétence partagée avec les départements et les agences régionales de santé selon les structures (non revérifié ici).",
+      "competence": "État ; départements ; ARS pour les établissements médico-sociaux.",
+      "precedents": "L'article cite l'IGAS : plusieurs dizaines de milliers d'enfants en attente pour 75 700 places, délai moyen de 21 mois (non vérifié ici).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Disponibilité effective des économies démographiques.",
+        "Recrutement de personnels spécialisés.",
+        "Programmation des places avec les départements et les ARS."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Calendrier dépendant des économies démographiques."
+    },
+    {
+      "texte": "Permettre d'extraire les élèves violents ou perturbateurs récidivistes vers des internats disciplinaires, après les premières sanctions, en renforçant le pouvoir du chef d'établissement et en conservant le conseil de discipline ; procédure contradictoire avec audition de l'enfant et des parents et recours administratif non suspensif.",
+      "cout": "Non établi (création et fonctionnement d'internats non chiffrés).",
+      "cadre_juridique": "Le régime disciplinaire des établissements relève du code de l'éducation (conseil de discipline, droits de la défense) ; la création d'internats disciplinaires supposerait une base légale ou réglementaire et le respect des droits de l'enfant (non revérifié ici).",
+      "competence": "État (ministère de l'Éducation nationale).",
+      "precedents": "L'intéressé cite l'accueil de jeunes dans les services municipaux de Cannes ; non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les faits déclencheurs, la durée du placement et l'autorité décisionnaire.",
+        "Garanties procédurales (contradictoire, recours).",
+        "Financement et encadrement des internats."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Critères et durée non précisés."
+    },
+    {
+      "texte": "Recruter les nouveaux enseignants par contrat tout en revalorisant leur rémunération, les enseignants déjà titulaires conservant leur statut.",
+      "cout": "L'intéressé propose d'affecter au moins 2 Md€ des économies démographiques au reste de la réforme, notamment aux rémunérations ; coût total non établi.",
+      "cadre_juridique": "Le statut de fonctionnaire relève de la loi (statut général de la fonction publique) ; le recrutement contractuel d'enseignants existe déjà de façon limitée (non revérifié ici).",
+      "competence": "État.",
+      "precedents": "L'intéressé cite la coexistence de fonctionnaires et de contractuels dans l'armée et les collectivités ; non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi modifiant les modalités de recrutement.",
+        "Attractivité des contrats pour recruter suffisamment d'enseignants.",
+        "Financement de la revalorisation."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Part des recrutements concernés non précisée."
+    },
+    {
+      "texte": "Décentraliser l'Éducation nationale en créant des « îlots de responsabilité locale », sans exclure un transfert de certaines responsabilités aux collectivités ou aux futures provinces.",
+      "cout": "Non établi.",
+      "cadre_juridique": "L'organisation de l'Éducation nationale relève de la loi ; un transfert aux collectivités relève des lois de décentralisation ; la création de provinces supposerait une réforme territoriale, voire constitutionnelle selon son ampleur (non revérifié ici).",
+      "competence": "État ; collectivités.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les compétences transférées et leur financement.",
+        "Existence des « provinces » envisagées."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Périmètre présenté comme ouvert (« ne s'interdire aucune réflexion »)."
+    }
+  ],
+  "citations": [
+    "rétablir la discipline, rendre de la liberté et supprimer l’idéologie"
+  ],
+  "notes": "Autres mesures budgétaires évoquées (objectif d'environ 80 Md€ d'économies, suppression d'aides, moratoire sur les normes, 450 000 postes), immigration de travail par quotas et extension de la déchéance de nationalité : déjà présentées ailleurs, non réévaluées ici. Positions sur la fin de vie, la PMA et la GPA : positions, pas de mesure arrêtée (retour à la loi Claeys-Leonetti envisagé mais « j'hésite »). Économies et propositions de calendrier scolaire présentées comme pistes à discuter. Aucune source externe consultée : éléments juridiques cités de mémoire, à vérifier."
+}

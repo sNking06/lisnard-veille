@@ -1,0 +1,69 @@
+{
+  "statut": "ok",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-24T10:10:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-24 09:41)",
+  "id": "dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere",
+  "date": "2026-12-18T16:12:35.100Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+  "titre": "Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère",
+  "integration": {
+    "type": "none",
+    "id": "dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere"
+  },
+  "analyse_realisee": true,
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie (entretien accordé à L'Express)",
+  "resume": "Entretien de David Lisnard publié par Nouvelle Énergie, accordé à L'Express, sur sa vision géopolitique : approche « réaliste », soutien à l'Ukraine et recherche d'une paix respectueuse du droit des peuples, attachement à l'Otan et à la solidarité européenne (articles 5 et 42.7), dissuasion nucléaire, outre-mer, subsidiarité européenne. Quelques orientations plus concrètes portent sur l'industrie de défense et l'Europe.",
+  "propositions": [
+    {
+      "texte": "Faire passer par l'État des commandes pluriannuelles aux industriels français de l'armement, pour leur donner de la visibilité et leur permettre d'investir, des drones à bas coût aux systèmes plus élaborés.",
+      "cout": "Non établi (montants et durée des commandes non précisés).",
+      "cadre_juridique": "Les commandes publiques de défense relèvent de la loi de programmation militaire et des lois de finances ; les marchés de défense sont soumis à un régime particulier du code de la commande publique et du droit de l'Union (non revérifié ici).",
+      "competence": "État (ministère des Armées, direction générale de l'armement).",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Inscription budgétaire pluriannuelle.",
+        "Capacité industrielle à répondre aux commandes."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Orientation formulée sans montant ni calendrier."
+    },
+    {
+      "texte": "Faire d'une défense aérienne et antimissile multicouches, adaptée à la géographie française et européenne, une priorité, distincte du « Dôme de fer » israélien conçu pour un territoire exigu.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Relève de la programmation militaire et du budget de l'État ; coopération européenne possible.",
+      "competence": "État ; coopération européenne.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définition capacitaire et industrielle.",
+        "Financement pluriannuel."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Priorité annoncée sans calendrier ni chiffrage."
+    },
+    {
+      "texte": "Négocier un « traité de démocratisation de l'Europe » revoyant la répartition des compétences entre institutions, pour faire de la subsidiarité la règle dominante, en réunissant des majorités qualifiées (au moins quinze États représentant au moins 65 % de la population).",
+      "cout": "Non établi.",
+      "cadre_juridique": "La révision des traités européens suit l'article 48 du traité sur l'Union européenne : accord de tous les États membres puis ratification par chacun selon ses règles constitutionnelles (non revérifié ici). La majorité qualifiée citée concerne les décisions courantes du Conseil, pas la révision des traités.",
+      "competence": "Union européenne et États membres ; ratification nationale (Parlement ou référendum).",
+      "precedents": "Non établi.",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Accord unanime des États membres sur l'ouverture et le contenu de la révision.",
+        "Ratification par chaque État membre.",
+        "Majorités nationales favorables en France."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Le seuil de majorité qualifiée mentionné ne suffit pas pour réviser les traités, qui exigent l'unanimité ; règle citée de mémoire."
+    }
+  ],
+  "citations": [
+    "Je suis un réaliste."
+  ],
+  "notes": "L'essentiel de l'entretien relève de positions doctrinales (réalisme, alliances, dissuasion) qui ne sont pas des mesures évaluables. Autres orientations évoquées sans modalités : politique commune européenne d'équipement, ambition sur le code minier, union des marchés de capitaux, diversification des approvisionnements en matériaux critiques. Aucune source externe consultée : éléments juridiques cités de mémoire, à vérifier."
+}

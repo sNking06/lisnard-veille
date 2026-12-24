@@ -1,0 +1,24 @@
+{
+  "statut": "ok",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-24T10:10:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-24 09:41)",
+  "id": "7722633324937661735",
+  "date": "2026-12-23T22:41:36+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7722633324937661735",
+  "integration": {
+    "type": "tiktok",
+    "id": "7722633324937661735"
+  },
+  "analyse_realisee": false,
+  "propositions": [],
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 26 s publiée le 23 décembre 2026 (23:41, heure de Paris). Échange avec un interlocuteur qui dit avoir qualifié David Lisnard de « ni d'extrême droite ni d'extrême gauche ni d'extrême France », puis évoque son parcours personnel (enfance modeste, mère ouvrière) et les valeurs qu'il dit en avoir tirées : travail, respect, partage. Aucune proposition de politique publique.",
+  "citations": [
+    "la valeur du travail la valeur du respect la valeur du partage"
+  ],
+  "notes": "Résumé seul : témoignage et échange personnel, sans mesure à évaluer. Sous-titres automatiques non relus ; transcription récupérée localement le 24/12 (absente après la collecte GitHub), gardée en local seulement."
+}

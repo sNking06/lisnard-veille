@@ -1,0 +1,184 @@
+{
+  "statut": "ok",
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-24T10:10:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-24 09:41)",
+  "id": "x1zq7Ul3_FA",
+  "date": "2026-12-22T11:28:38+00:00",
+  "source": "youtube",
+  "lien": "https://www.youtube.com/watch?v=x1zq7Ul3_FA",
+  "titre": "🎄 DLIVE de Noël avec David Lisnard",
+  "integration": {
+    "type": "youtube",
+    "id": "x1zq7Ul3_FA"
+  },
+  "analyse_realisee": true,
+  "base_du_resume": "sous-titres YouTube automatiques (non relus) — propositions concrètes uniquement retenues ; transcription gardée en local seulement",
+  "resume": "Direct d'environ 1 h 24 (« DLIVE de Noël », 22 décembre 2026) où David Lisnard répond aux questions des internautes, avec des interventions d'invités. Sujets : Sécurité sociale, aides aux entreprises, institutions, énergie, immigration, protection de l'enfance, contrat de travail, audiovisuel public, retraites, économies budgétaires. Seules les propositions de politique publique sont retenues ci-dessous ; échanges personnels, messages de vœux et interventions d'invités exclus.",
+  "propositions": [
+    {
+      "texte": "Mettre fin au « double guichet » Assurance maladie / complémentaires en expérimentant un système de couverture universelle où l'assuré choisit comme guichet unique l'Assurance maladie ou un organisme (par exemple une mutuelle) ayant l'obligation de l'accueillir.",
+      "cout": "Non établi. L'orateur évoque une économie « à minima 7 milliards d'euros » liée aux frais de gestion (transcription automatique, périmètre peu clair) et un déficit de la Sécurité sociale de 22 Md€ dont 16 Md€ pour l'assurance maladie : chiffres non vérifiés ici.",
+      "cadre_juridique": "L'affiliation et l'organisation de l'assurance maladie relèvent de la loi (art. 34 de la Constitution) ; une expérimentation peut être autorisée par la loi (art. 37-1, non revérifié).",
+      "competence": "État (Parlement, ministère de la Santé).",
+      "precedents": "L'orateur cite le régime local d'Alsace-Moselle et des pays scandinaves ; non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi définissant le statut des organismes, l'obligation d'accueil et la compensation des risques.",
+        "Cadre d'expérimentation et évaluation.",
+        "Maintien de la couverture des affections de longue durée."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition déjà analysée sur d'autres cartes (X du 22/12, YouTube XVzs-pCYG5o)."
+    },
+    {
+      "texte": "Supprimer progressivement les aides aux entreprises, parallèlement à la baisse des prélèvements pesant sur le travail, l'investissement et le capital.",
+      "cout": "Non établi (montant des aides visées et des baisses de prélèvements non précisés dans ce direct).",
+      "cadre_juridique": "Les aides et la fiscalité des entreprises relèvent de la loi de finances ; certaines aides sont encadrées par le droit de l'Union sur les aides d'État (non revérifié ici).",
+      "competence": "État ; Union européenne pour l'encadrement des aides.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Inventaire des dispositifs visés.",
+        "Calendrier de baisse des prélèvements compensant la suppression des aides.",
+        "Engagements contractuels en cours."
+      ],
+      "fiabilite": "faible",
+      "doutes": "« Progressivement » : rythme non précisé."
+    },
+    {
+      "texte": "Instaurer un septennat renouvelable et faire en sorte que le président de la République retrouve une fonction « au-dessus de la mêlée » tout en engageant sa responsabilité sur la politique menée.",
+      "cout": "Non établi (mesure institutionnelle).",
+      "cadre_juridique": "La durée du mandat présidentiel est fixée par l'article 6 de la Constitution ; sa modification suppose une révision constitutionnelle (art. 89) : vote identique des deux assemblées puis référendum ou Congrès à la majorité des 3/5 (non revérifié ici).",
+      "competence": "Parlement et, selon la voie, corps électoral.",
+      "precedents": "France : septennat en vigueur de 1873 à 2000, remplacé par le quinquennat après le référendum de 2000 (non revérifié ici).",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Majorité des 3/5 au Congrès ou référendum.",
+        "Préciser le sens de la responsabilité présidentielle évoquée."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Contenu institutionnel au-delà de la durée du mandat peu détaillé."
+    },
+    {
+      "texte": "Réduire le nombre de parlementaires, présentés comme une piste pour leur donner plus de moyens et renforcer leur contrôle, avec moins de lois.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Le nombre de parlementaires est fixé par une loi organique dans la limite de l'article 24 de la Constitution (non revérifié ici).",
+      "competence": "État (Parlement).",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi organique et avis du Conseil constitutionnel.",
+        "Redécoupage des circonscriptions."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Présenté comme « une piste », sans ampleur chiffrée."
+    },
+    {
+      "texte": "Donner la priorité, dans l'architecture énergétique, aux énergies pilotables décarbonées, en pratique le nucléaire et l'hydroélectricité, avec une ambition renouvelée pour l'hydroélectrique.",
+      "cout": "Non établi.",
+      "cadre_juridique": "La programmation énergétique relève de la loi (programmation pluriannuelle de l'énergie) ; les concessions hydroélectriques sont encadrées par le droit de l'Union (non revérifié ici).",
+      "competence": "État ; Union européenne.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Loi de programmation.",
+        "Délais de construction ou de rénovation des installations.",
+        "Règlement du contentieux européen sur les concessions hydroélectriques."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Orientation déjà évoquée ailleurs ; modalités non détaillées."
+    },
+    {
+      "texte": "Recourir au référendum pour « maîtriser » les flux migratoires, et plus largement pour des choix de société ; à défaut de majorité parlementaire, procéder par référendum.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Le référendum de l'article 11 de la Constitution porte sur l'organisation des pouvoirs publics, des réformes économiques, sociales ou environnementales et les services publics qui y concourent ; son usage en matière d'immigration et ses limites ont fait l'objet de débats juridiques (non revérifié ici). Les règles d'entrée et de séjour doivent aussi respecter le droit de l'Union et la CEDH.",
+      "competence": "Président de la République sur proposition du Gouvernement ou du Parlement ; corps électoral.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Recevabilité constitutionnelle de la question posée.",
+        "Formulation précise des mesures soumises au vote.",
+        "Compatibilité avec le droit européen."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Mesures migratoires soumises au référendum non détaillées dans ce passage."
+    },
+    {
+      "texte": "Donner aux employeurs de personnels adultes au contact d'enfants l'accès aux informations du casier judiciaire relatives aux infractions concernées.",
+      "cout": "Non établi.",
+      "cadre_juridique": "L'accès au casier judiciaire (bulletins n° 2 et 3) est encadré par le code de procédure pénale ; certaines professions au contact de mineurs font déjà l'objet de vérifications (non revérifié ici). Protection des données personnelles à respecter.",
+      "competence": "État.",
+      "precedents": "L'orateur cite la pratique de sa commune ; non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les infractions et les employeurs concernés.",
+        "Garanties de confidentialité et de proportionnalité."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Proposition déjà analysée sur une carte TikTok du 09/12 (périscolaire)."
+    },
+    {
+      "texte": "Créer un contrat de travail unique pour les nouveaux entrants sur le marché du travail, dont les droits augmentent avec l'ancienneté, en conservant les mêmes garanties en cas de licenciement ; l'orateur précise qu'il ne s'agit pas de supprimer le CDI.",
+      "cout": "Non établi.",
+      "cadre_juridique": "Le droit du contrat de travail relève de la loi (code du travail) ; l'orateur indique que ses équipes consultent des juristes en droit social.",
+      "competence": "État ; partenaires sociaux consultés.",
+      "precedents": "L'orateur cite la « flexisécurité » des pays scandinaves ; non vérifié ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir la progression des droits et le régime de rupture.",
+        "Articulation avec les contrats existants pour les salariés en poste."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Modalités annoncées comme en cours de rédaction."
+    },
+    {
+      "texte": "Réformer les retraites avec un compte individuel comportant une part de répartition solidaire et un étage obligatoire de capitalisation (fonds souverain garanti par l'État ou placements plus risqués au choix), permettant de partir à l'âge de son choix sous réserve d'un niveau minimal de pension ; pour la transition, une réforme paramétrique avec un âge de départ à 65 ans et 43,5 années de cotisation.",
+      "cout": "Non établi. L'orateur évoque un déficit prévu de 6 Md€ (transcription automatique, organisme non identifiable) ; non vérifié ici.",
+      "cadre_juridique": "Les retraites relèvent de la loi (art. 34 de la Constitution) ; la transition entre répartition et capitalisation pose la question du financement des pensions en cours.",
+      "competence": "État ; régimes de retraite.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Financement de la transition.",
+        "Niveau minimal de pension et garanties du fonds souverain.",
+        "Taux de cotisation affecté à la capitalisation."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Présentation détaillée annoncée lors d'une conférence de presse à venir."
+    },
+    {
+      "texte": "Réaliser environ 80 milliards d'euros d'économies (4,7 % de 1 750 Md€ de dépenses publiques selon l'orateur), notamment par un moratoire sur les normes, la non-indexation de certaines prestations, la réduction d'organismes redondants, et économiser plus d'un milliard d'euros sur l'audiovisuel public, notamment en fermant des chaînes.",
+      "cout": "Objectif d'environ 80 Md€ et plus d'1 Md€ sur l'audiovisuel public selon l'orateur ; non vérifié ici.",
+      "cadre_juridique": "Les dépenses publiques sont fixées par les lois de finances et de financement de la sécurité sociale ; l'audiovisuel public relève de la loi et de contrats d'objectifs (non revérifié ici).",
+      "competence": "État ; organismes de sécurité sociale ; collectivités selon les dépenses.",
+      "precedents": "Non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Détail des mesures par poste.",
+        "Majorités parlementaires pour les lois de finances.",
+        "Effets sociaux des non-indexations."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Objectif global déjà présenté ailleurs ; ventilation partielle."
+    },
+    {
+      "texte": "Ne pas rétablir d'impôt sur la fortune.",
+      "cout": "Sans objet (absence de création d'impôt).",
+      "cadre_juridique": "La fiscalité relève de la loi de finances.",
+      "competence": "État.",
+      "precedents": "France : impôt sur la fortune remplacé par l'impôt sur la fortune immobilière en 2018 (non revérifié ici).",
+      "verdict": "faisable",
+      "conditions": [],
+      "fiabilite": "faible",
+      "doutes": "Position de maintien du droit existant plutôt que mesure nouvelle."
+    }
+  ],
+  "citations": [
+    "je veux supprimer les aides aux entreprises",
+    "je propose un Septena renouvelable"
+  ],
+  "notes": "Vidéo longue : propositions seulement. Autres sujets abordés sans mesure détaillée : cumul des mandats et retour des parlementaires ayant une expérience d'élu local (« c'est pas une priorité »), provinces, agriculture et distorsions de concurrence, établissements disciplinaires pour adolescents, DRH de l'État (annoncé, détaillé plus tard). Sous-titres automatiques non relus : certaines citations peuvent être déformées. La collecte de cette vidéo était dégradée jusqu'au 23/12 au soir ; métadonnées et sous-titres désormais disponibles. Aucune source externe consultée : éléments juridiques cités de mémoire, à vérifier."
+}
