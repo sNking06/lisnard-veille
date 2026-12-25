@@ -1,0 +1,20 @@
+{
+  "id": "2136239557859500381",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-24T23:16:14.000Z",
+  "url": "https://x.com/davidlisnard/status/2136239557859500381",
+  "texte": "Très belle nuit de Noël en famille. Dans la lumière de la joie. https://t.co/WCTlPgzi7E",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 72,
+    "impression_count": 60366,
+    "like_count": 4185,
+    "quote_count": 14,
+    "reply_count": 251,
+    "retweet_count": 426
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "7723134160310734119",
+ "date": "2026-12-25T07:05:21+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7723134160310734119",
+ "integration": {
+  "type": "tiktok",
+  "id": "7723134160310734119"
+ },
+ "statut": "ok",
+ "analyse_realisee": false,
+ "propositions": [],
+ "sources": [],
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-25T09:55:00+01:00",
+ "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-25 09:45)",
+ "base_du_resume": "légende et sous-titres automatiques TikTok (non relus)",
+ "resume": "Vidéo d'environ 86 s publiée le 25 décembre 2026 (08:05, heure de Paris), légendée « Beau Noël en famille à vous tous ». David Lisnard présente Noël comme une fête de l'« espérance », pour ceux qui ont la foi chrétienne comme pour les autres, a une pensée pour les personnes qui souffrent, sont malades, isolées ou seules, et remercie ceux qui travaillent, protègent et soignent. Il évoque une année difficile, avec « beaucoup d'impôts, beaucoup de charges » pour ceux qui investissent ou paient des impôts, ainsi que les difficultés des plus modestes, et souhaite que l'on retrouve « un travail bien rémunéré ». Vœux de Noël, sans mesure précise. Même vidéo que celle jointe au post X 2136239557859500381.",
+ "citations": [
+  "Noël est 1 fête de l'espérance universelle",
+  "beaucoup d'impôts beaucoup de charges"
+ ],
+ "notes": "Résumé seul : vœux de Noël ; l'évocation des impôts et des charges est un constat général, sans mesure à évaluer. Sous-titres automatiques non relus."
+}
