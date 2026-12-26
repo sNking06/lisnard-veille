@@ -1,0 +1,42 @@
+{
+ "id": "7723580500350160161",
+ "date": "2026-12-26T11:57:08+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7723580500350160161",
+ "integration": {
+  "type": "tiktok",
+  "id": "7723580500350160161"
+ },
+ "statut": "ok",
+ "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+ "resume": "Vidéo d'environ 121 s publiée le 26 décembre 2026 (12:57, heure de Paris), sans légende. Après des vœux de Noël, David Lisnard parle de « cadeaux empoisonnés » qu'il attribue à « cet état qui surprélève et qui surdistribue ». Il cite des mesures qu'il présente comme rétroactives et défavorables sur le plan fiscal, visant les indemnités de licenciement et les indemnités de rupture de certains contrats de travail, ainsi que des prélèvements sociaux et des prélèvements supplémentaires sur l'investissement et les revenus. Il évoque « 27 milliards d'euros en plus d'impôts et de charges dans le projet de budget ». Il juge ces hausses « insupportables » et estime qu'elles pénalisent ceux qui travaillent et ceux qui créent du travail, et qu'elles produiraient du chômage et de la précarité. Il oppose l'interdiction de la rétroactivité pénale défavorable à l'absence d'une règle comparable pour des mesures fiscales significatives. Il affirme qu'avec Nouvelle Énergie il n'y aura pas de mesure fiscale rétroactive défavorable significative sur des éléments fondamentaux. Il dit aussi vouloir relancer la prospérité en incitant au travail et à l'investissement, et présente cela comme la meilleure politique sociale. Il cite enfin la dette, en affirmant que chaque nouveau-né naît avec « au moins cinquante-deux-mille euros de dette publique », et appelle à rétablir les comptes publics.",
+ "citations": [
+  "nous mettrons 1 terme à cela",
+  "il n'y aura pas de mesure rétroactive fiscale défavorable",
+  "cinquante-deux-mille euros de dette publique"
+ ],
+ "analyse_realisee": true,
+ "propositions": [
+  {
+   "texte": "Mettre fin aux mesures fiscales rétroactives défavorables significatives portant sur des éléments fondamentaux.",
+   "cout": "Non établi : la vidéo ne chiffre pas cette règle. Les montants cités (« 27 milliards d'euros en plus d'impôts et de charges », prélèvements sociaux) décrivent le projet de budget critiqué, pas le coût de l'engagement ; chiffres non vérifiés ici.",
+   "cadre_juridique": "En droit actuel, la non-rétroactivité est constitutionnellement garantie pour les peines (art. 8 de la Déclaration de 1789). En matière fiscale, le législateur peut en principe appliquer une règle nouvelle à des situations en cours, sous réserve d'un motif d'intérêt général suffisant et du respect des situations légalement acquises (jurisprudence du Conseil constitutionnel, non revérifiée ici). Un engagement de ne pas adopter de mesure fiscale rétroactive défavorable significative pourrait relever d'une pratique législative, d'une loi organique ou d'une révision constitutionnelle ; il ne lie pas à lui seul les législatures suivantes.",
+   "competence": "Parlement (loi de finances, éventuelle loi organique ou révision constitutionnelle) ; Conseil constitutionnel pour le contrôle.",
+   "precedents": "Même engagement déjà analysé dans la carte X 2132553806173131197 (non-rétroactivité fiscale à la hausse). Portée exacte des précédents : non établie ici.",
+   "verdict": "faisable_sous_conditions",
+   "conditions": [
+    "Définir ce qu'est une mesure « significative » et quels « éléments fondamentaux » sont visés.",
+    "Choisir le niveau de norme (pratique, loi organique ou Constitution), car une simple déclaration politique ne lie pas les lois de finances suivantes.",
+    "Prévoir d'éventuelles exceptions (lutte contre la fraude, corrections techniques) et préciser l'effet sur l'équilibre budgétaire."
+   ],
+   "fiabilite": "faible",
+   "doutes": "Sous-titres automatiques non relus. La vidéo ne précise ni le véhicule juridique ni le calendrier. Les critiques factuelles du projet de budget ne sont pas vérifiées ici."
+  }
+ ],
+ "sources": [],
+ "notes": "Une proposition retenue : l'absence de mesure fiscale rétroactive défavorable significative. L'incitation au travail et à l'investissement, et le rétablissement des comptes publics, restent des orientations générales sans mesure détaillée. Le chiffre de 52 000 euros de dette par nouveau-né n'est pas vérifié. Transcription gardée en local seulement.",
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-26T15:45:00+01:00",
+ "genere_par": "Grok Bot (suivi proactif 2026-12-26)"
+}
