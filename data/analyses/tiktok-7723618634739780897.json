@@ -1,0 +1,43 @@
+{
+ "id": "7723618634739780897",
+ "date": "2026-12-26T14:25:06+00:00",
+ "source": "tiktok",
+ "lien": "https://www.tiktok.com/@david.lisnard/video/7723618634739780897",
+ "integration": {
+  "type": "tiktok",
+  "id": "7723618634739780897"
+ },
+ "statut": "ok",
+ "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+ "resume": "Vidéo d'environ 23 s publiée le 26 décembre 2026 (15:25, heure de Paris), sans légende. David Lisnard présente les enfants comme une priorité (« rien n'est plus important que nos enfants »). Il indique qu'un maire, ou un employeur, n'a pas accès aux antécédents d'une personne condamnée pour des faits de pédophilie, et que la personne recrutée n'est pas obligée de fournir son casier judiciaire. Il précise que, dans sa commune, malgré les difficultés de recrutement, une personne qui refuse n'est pas recrutée. Il estime qu'il faudra que tous les employeurs de personnel adulte au contact des enfants aient accès à ces données.",
+ "citations": [
+  "rien n'est plus important que que nos enfants",
+  "la personne que vous recrutez n'est pas obligée de vous donner le casier judiciaire",
+  "il faudra qu'on ait accès à ses données pour tous les employeurs"
+ ],
+ "analyse_realisee": true,
+ "propositions": [
+  {
+   "texte": "Donner à tous les employeurs de personnel adulte au contact des enfants l'accès aux données relatives aux condamnations pour des faits de pédophilie (casier judiciaire).",
+   "cout": "non établi : la vidéo ne chiffre pas la mesure.",
+   "cadre_juridique": "Pour l'accès à la fonction publique, l'article L. 321-1 du code général de la fonction publique subordonne la qualité de fonctionnaire à l'absence de mentions, au bulletin n° 2 du casier judiciaire, incompatibles avec l'exercice des fonctions ; la même exigence vaut pour les contractuels. L'article R. 79 du code de procédure pénale prévoit la délivrance du bulletin n° 2 aux collectivités territoriales pour le contrôle d'emplois impliquant un contact habituel avec des mineurs. Le bulletin n° 3 ne peut être demandé que par la personne concernée ; un employeur peut en demander la présentation, sans pouvoir l'exiger (CNIL). Les employeurs privés n'ont en principe pas d'accès direct au casier judiciaire. Les références juridiques reprennent celles de la carte TikTok 7717258499272494369 et n'ont pas été revérifiées ici.",
+   "competence": "État (loi ou règlement) pour modifier les règles d'accès aux bulletins du casier judiciaire et aux fichiers associés. Les collectivités et les employeurs appliquent les contrôles lors du recrutement.",
+   "precedents": "France : le contrôle d'honorabilité des accueils collectifs de mineurs interroge déjà le bulletin n° 2, le FIJAISV et la base des cadres interdits (CADINT), notamment via le « SI Honorabilité » créé par l'arrêté du 31 mars 2021. Le Sénat (rapport d'information d'octobre 2026 sur les défaillances du périscolaire) recommande de rendre obligatoires, avant toute prise de poste dans les accueils périscolaires, l'attestation d'honorabilité ou la vérification de ces fichiers. Même sujet déjà analysé dans la carte TikTok 7717258499272494369 du 9 décembre 2026.",
+   "verdict": "faisable_sous_conditions",
+   "conditions": [
+    "Préciser quelles données seraient accessibles (bulletin n° 2, FIJAISV, attestation d'honorabilité) et sous quelle forme (accès direct ou attestation).",
+    "Définir le périmètre des employeurs visés, publics comme privés, et des fonctions « au contact des enfants ».",
+    "Encadrer le traitement de ces données sensibles (finalité, accès limité, durée de conservation) et prévoir les voies de recours.",
+    "Étendre, le cas échéant, le contrôle aux structures non déclarées comme accueils collectifs de mineurs."
+   ],
+   "fiabilite": "moyenne",
+   "doutes": "Sous-titres automatiques non relus ; « quand on est mère » y est probablement une transcription de « quand on est maire ». La vidéo ne précise ni le fichier visé ni les modalités d'accès."
+  }
+ ],
+ "sources": [],
+ "notes": "Une proposition retenue : l'accès de tous les employeurs de personnel adulte au contact des enfants aux données sur les condamnations pour pédophilie. Sujet déjà traité dans la carte TikTok 7717258499272494369 (9/12/2026). Transcription gardée en local seulement.",
+ "analyse_ia": true,
+ "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+ "genere_le": "2026-12-26T17:50:00+01:00",
+ "genere_par": "Grok Bot (veille Lisnard 2026-12-26 17:37)"
+}
