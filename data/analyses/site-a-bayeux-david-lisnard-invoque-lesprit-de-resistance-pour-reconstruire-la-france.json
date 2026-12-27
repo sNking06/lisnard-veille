@@ -1,0 +1,123 @@
+{
+  "id": "a-bayeux-david-lisnard-invoque-lesprit-de-resistance-pour-reconstruire-la-france",
+  "titre": "À Bayeux, David Lisnard invoque l’esprit de résistance pour reconstruire la France",
+  "date": "2026-06-19T08:57:08.000Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/a-bayeux-david-lisnard-invoque-lesprit-de-resistance-pour-reconstruire-la-france/",
+  "integration": {
+    "type": "none",
+    "id": "a-bayeux-david-lisnard-invoque-lesprit-de-resistance-pour-reconstruire-la-france"
+  },
+  "statut": "ok",
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie (article du Figaro repris par le site)",
+  "resume": "Article du Figaro repris par Nouvelle Énergie le 19 juin 2026, consacré au discours de David Lisnard à Bayeux. Il y présente une refonte des institutions comme la condition du redressement du pays, en se référant au général de Gaulle. L'article énumère les orientations du discours : rétablissement du septennat, réforme de la Constitution par référendum, rôle du juge constitutionnel, abrogation du principe de précaution, nominations, souveraineté juridique et recentrage de l'État sur ses missions régaliennes. Il rapporte aussi sa position en faveur d'une large primaire à droite.",
+  "citations": [
+    "Il est temps de reprendre le contrôle",
+    "Rien ne nous condamne à l’impuissance, sauf les conformismes"
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Rétablir le septennat présidentiel.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 6 de la Constitution fixe la durée du mandat présidentiel à cinq ans et limite le nombre de mandats consécutifs à deux. L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes.",
+      "competence": "État (pouvoir constituant).",
+      "precedents": "France : l'article 6 actuel fixe un mandat de cinq ans ; autres précédents non vérifiés ici.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Préciser les règles de renouvellement et la date d'application de la nouvelle durée."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Modalités non précisées dans la publication."
+    },
+    {
+      "texte": "Réformer la Constitution à partir d'un référendum.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes. L'article 11 organise un référendum législatif dont le champ est limité.",
+      "competence": "État (pouvoir constituant).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Obtenir le vote préalable des deux assemblées en termes identiques dans le cadre de l'article 89.",
+        "Préciser le contenu du texte soumis au vote."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "L'article ne précise pas la procédure envisagée ni si le référendum interviendrait avant ou après un vote du Parlement."
+    },
+    {
+      "texte": "Redéfinir le rôle du juge constitutionnel (« remettre le juge constitutionnel à sa place »).",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Les articles 61 et 61-1 organisent le contrôle de constitutionnalité des lois avant leur promulgation et, sur renvoi, à l'occasion d'une instance. Selon l'article 62, les décisions du Conseil constitutionnel ne sont susceptibles d'aucun recours et s'imposent aux pouvoirs publics.",
+      "competence": "État (pouvoir constituant pour modifier les compétences du Conseil constitutionnel ; loi organique pour certains aspects de procédure).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir précisément les changements de compétence ou de procédure.",
+        "Faire adopter une révision constitutionnelle si la réforme touche aux articles 61 à 62."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La formule n'est pas détaillée dans cet article ; l'évaluation reste générale."
+    },
+    {
+      "texte": "Abroger le principe de précaution.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 5 de la Charte de l'environnement de 2004, à laquelle renvoie le préambule de la Constitution, inscrit le principe de précaution pour les autorités publiques. L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes.",
+      "competence": "État (pouvoir constituant) ; UE pour le droit européen de l'environnement.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Articuler la suppression avec les obligations issues du droit de l'Union européenne, non vérifiées ici."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Modalités non précisées dans la publication."
+    },
+    {
+      "texte": "Mettre fin aux nominations de complaisance.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 13 encadre les nominations par le président de la République et prévoit, pour certains emplois, un avis public des commissions parlementaires pouvant s'opposer à une nomination. L'article 56 fixe la composition et les modalités de nomination des membres du Conseil constitutionnel.",
+      "competence": "État (loi, loi organique ou révision constitutionnelle selon les fonctions).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les nominations concernées et les critères ou procédures de sélection.",
+        "Adapter la voie juridique aux fonctions visées : loi, loi organique ou révision constitutionnelle."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucune modalité concrète n'est donnée dans l'article."
+    },
+    {
+      "texte": "Restaurer la souveraineté juridique de la France.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 55 donne aux traités régulièrement ratifiés une autorité supérieure à celle des lois. L'article 88-1 consacre la participation de la France à l'Union européenne.",
+      "competence": "État ; UE et autres parties aux traités pour toute modification des engagements internationaux.",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Préciser les domaines dans lesquels le droit français pourrait déroger aux engagements internationaux.",
+        "Obtenir une révision constitutionnelle et, le cas échéant, une modification des traités avec les autres États parties."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La formule n'est pas détaillée dans l'article. Le verdict suppose une remise en cause de la hiérarchie actuelle entre traités et lois."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "titre": "Charte de l'environnement de 2004 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "notes": "Article ancien, collecté le 27/12/2026. Le document joint à l'article n'a pas été analysé ; aucune vidéo YouTube correspondante n'a été trouvée dans le dépôt. La primaire à droite relève de la stratégie électorale et n'est pas évaluée. Le recentrage de l'État sur ses missions régaliennes est une orientation générale. Sondage et autres affirmations de l'article non vérifiés ici.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-27T09:40:05+01:00",
+  "genere_par": "Grok Bot (veille Lisnard 2026-12-27 09:37)"
+}

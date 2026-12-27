@@ -1,0 +1,361 @@
+{
+  "id": "a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-",
+  "titre": "À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait»",
+  "date": "2026-07-10T14:54:50.000Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/",
+  "integration": {
+    "type": "none",
+    "id": "a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-"
+  },
+  "statut": "ok",
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie",
+  "resume": "Compte rendu publié par Nouvelle Énergie le 10 juillet 2026 du meeting de lancement de campagne de David Lisnard à Saint-Raphaël. Il y appelle à la mobilisation et défend un « État-performance » recentré sur ses missions régaliennes. L'article présente des mesures de dérégulation, de réduction de la dépense publique et des cotisations, de réforme des retraites, de sécurité et de justice, d'immigration, d'éducation, d'énergie et de réforme des institutions.",
+  "citations": [
+    "Il n’y a pas une seconde à perdre.",
+    "L’État-providence est mort. Vive l’État-performance !",
+    "Cotiser moins pour gagner plus."
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Renforcer les effectifs de terrain : policiers, soignants, magistrats et greffiers, surveillants pénitentiaires et enseignants.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 de la Constitution réserve à la loi les garanties fondamentales accordées aux fonctionnaires ; les lois de finances déterminent les ressources et les charges de l'État.",
+      "competence": "État principalement ; collectivités et établissements de santé pour certains personnels.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Fixer les effectifs visés et le calendrier.",
+        "Financer les recrutements ou organiser les redéploiements depuis d'autres fonctions.",
+        "Assurer la formation et l'attractivité des postes."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun nombre de postes ni calendrier n'est indiqué."
+    },
+    {
+      "texte": "Supprimer les règles jugées inutiles ou incompréhensibles, notamment dans les marchés publics, la fiscalité, le droit du travail, l'urbanisme et le logement.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 réserve à la loi notamment l'impôt et les principes fondamentaux du droit du travail, de la propriété et de l'environnement ; l'article 37 attribue les autres matières au règlement. L'article 38 permet au Parlement d'autoriser des ordonnances. Les traités sont supérieurs aux lois (article 55).",
+      "competence": "État (loi, ordonnances, décrets) ; UE pour les règles issues du droit européen ; collectivités pour l'urbanisme local.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Identifier précisément les règles à supprimer.",
+        "Distinguer les règles nationales de celles imposées par le droit de l'Union européenne.",
+        "Maintenir les garanties fondamentales et prévoir une transition."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La liste des règles concernées n'est pas fournie."
+    },
+    {
+      "texte": "Créer un droit permettant à chaque citoyen ou porteur de projet de contester une règle jugée absurde, avec suppression de cette règle pour tous si elle est reconnue comme telle.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Les articles 34 et 37 répartissent les domaines de la loi et du règlement. L'article 61-1 permet déjà, dans le cadre d'une instance et sur renvoi, de contester une disposition législative portant atteinte aux droits et libertés constitutionnels ; une disposition déclarée inconstitutionnelle est abrogée (article 62).",
+      "competence": "État (loi ; révision constitutionnelle si la nouvelle procédure modifie les compétences des pouvoirs publics).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le critère d'une règle « absurde » et l'autorité chargée de statuer.",
+        "Organiser les délais, les filtres et les voies de recours.",
+        "Respecter la compétence du Parlement pour l'abrogation des lois."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Les modalités de la procédure ne sont pas précisées."
+    },
+    {
+      "texte": "Supprimer les agences, opérateurs, comités et autorités jugés inutiles, notamment dans la santé, le logement, l'environnement et l'aménagement.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 réserve à la loi la création de catégories d'établissements publics et les garanties fondamentales des fonctionnaires. Certaines modifications réglementaires relèvent de l'article 37.",
+      "competence": "État ; UE si certaines missions découlent du droit européen.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Établir la liste des structures supprimées et désigner qui reprend leurs missions nécessaires.",
+        "Organiser le transfert ou le reclassement des personnels.",
+        "Chiffrer les économies nettes des coûts de transition."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "L'article cite plus de 500 000 agents et près de 100 milliards d'euros de dépenses pour ces structures ; ces chiffres ne sont pas vérifiés ici (non établi)."
+    },
+    {
+      "texte": "Réaliser 80 milliards d'euros d'économies dès la première année, puis 200 milliards d'euros par an à la fin du quinquennat, afin de réduire les prélèvements et de rétablir progressivement l'équilibre budgétaire.",
+      "cout": "Objectif annoncé dans l'article : 80 milliards d'euros d'économies dès la première année, puis 200 milliards par an à la fin du quinquennat. Chiffrage détaillé et coûts de mise en œuvre : non établi.",
+      "cadre_juridique": "Selon l'article 34, les lois de finances déterminent les ressources et les charges de l'État et les lois de financement de la sécurité sociale fixent les conditions générales de son équilibre ; l'article 47-1 encadre le vote de ces dernières.",
+      "competence": "État, avec des effets possibles sur la sécurité sociale et les collectivités territoriales.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Détailler les économies mesure par mesure et leur année de référence.",
+        "Faire adopter les lois de finances et de financement de la sécurité sociale correspondantes.",
+        "Concilier les économies avec les dépenses nouvelles annoncées, notamment les recrutements et les prisons."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Cet article ne détaille pas la répartition des économies. Objectifs similaires déjà analysés sur d'autres cartes."
+    },
+    {
+      "texte": "Réduire fortement les cotisations patronales et salariales afin d'augmenter les salaires nets.",
+      "cout": "non établi pour les finances publiques. L'article avance un gain de plus de 200 euros nets par mois dans un premier temps, puis jusqu'à 400 euros, pour un salarié à environ 2 000 euros nets ; chiffres non vérifiés ici.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux du droit du travail et de la sécurité sociale ; les lois de financement de la sécurité sociale déterminent les conditions générales de son équilibre financier.",
+      "competence": "État (loi de financement de la sécurité sociale ou loi ordinaire).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les cotisations concernées et le calendrier.",
+        "Financer la perte de recettes, notamment par les économies annoncées, ou ajuster les prestations.",
+        "Définir les effets sur les droits ouverts par les cotisations."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Le montant total de la baisse et son financement détaillé ne sont pas indiqués."
+    },
+    {
+      "texte": "Baisser les impôts de production.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 réserve à la loi l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures.",
+      "competence": "État ; collectivités territoriales si les impôts concernés constituent une de leurs ressources.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les impôts concernés et l'ampleur de la baisse.",
+        "Compenser la perte de recettes de l'État et, le cas échéant, des collectivités."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Modalités non précisées dans la publication."
+    },
+    {
+      "texte": "Introduire une part obligatoire de capitalisation dans le système de retraite.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux de la sécurité sociale et du droit du travail. Les lois de financement de la sécurité sociale fixent les conditions générales de son équilibre.",
+      "competence": "État ; UE pour la réglementation financière applicable aux placements.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Fixer le taux de cotisation, les personnes concernées et le mode de gestion.",
+        "Financer la transition tout en versant les pensions du système par répartition.",
+        "Encadrer les risques financiers et les garanties."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Le taux et le financement de la transition ne sont pas précisés dans cet article."
+    },
+    {
+      "texte": "Construire 20 000 places de prison.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "La construction de prisons publiques relève des dépenses de l'État, fixées par les lois de finances (article 34). Les règles d'urbanisme et d'environnement applicables aux projets n'ont pas été consultées.",
+      "competence": "État, en coordination avec les collectivités pour l'implantation.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Financer la construction et le fonctionnement, dont le recrutement de surveillants.",
+        "Choisir les sites et obtenir les autorisations nécessaires.",
+        "Fixer un calendrier de livraison."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Ni coût ni calendrier ne sont donnés dans l'article."
+    },
+    {
+      "texte": "Instaurer la perpétuité réelle et garantir l'exécution intégrale des peines.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 réserve à la loi la détermination des crimes et délits, les peines applicables et la procédure pénale. L'article 66 fait de l'autorité judiciaire la gardienne de la liberté individuelle. Les traités ont une autorité supérieure aux lois (article 55).",
+      "competence": "État (loi).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les infractions concernées et la portée exacte de l'exécution intégrale.",
+        "Vérifier la compatibilité avec la Convention européenne des droits de l'homme, notamment la possibilité d'un réexamen des peines perpétuelles.",
+        "Prévoir les capacités pénitentiaires nécessaires."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La jurisprudence européenne sur les peines perpétuelles n'a pas été vérifiée dans une source à jour. L'article ne précise pas le sort des aménagements de peine."
+    },
+    {
+      "texte": "Lever l'excuse de minorité pour les crimes commis par des mineurs.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Selon franceinfo (11/02/2026), l'atténuation de la responsabilité pénale des mineurs est considérée comme un principe fondamental reconnu par les lois de la République, de valeur constitutionnelle. L'article 34 réserve à la loi la détermination des peines.",
+      "competence": "État (loi ou pouvoir constituant).",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Préciser les âges et les crimes concernés.",
+        "Faire adopter une révision constitutionnelle si la suppression est jugée incompatible avec le principe d'atténuation de la responsabilité des mineurs."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La décision du Conseil constitutionnel elle-même n'a pas été consultée ici ; le principe est rapporté par une source de presse."
+    },
+    {
+      "texte": "Faire payer les dégradations par leurs auteurs ou leur famille, notamment par une retenue sur les aides sociales lorsque cela serait nécessaire.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux des obligations civiles et commerciales et de la sécurité sociale.",
+      "competence": "État (loi).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les aides sociales concernées et un minimum de ressources à préserver.",
+        "Fixer les conditions de responsabilité de la famille.",
+        "Prévoir une décision contestable et respecter les droits de la défense."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Les règles actuelles de saisie des prestations sociales et de responsabilité des parents n'ont pas été consultées."
+    },
+    {
+      "texte": "Supprimer l'aide médicale d'État et la remplacer par une aide médicale d'urgence ciblée sur les soins vitaux.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Selon Service Public, l'aide médicale d'État permet aux étrangers en situation irrégulière d'accéder aux soins, sous conditions de résidence et de ressources ; les enfants mineurs en bénéficient sans délai. L'article 34 confie à la loi les principes fondamentaux de la sécurité sociale.",
+      "competence": "État (loi).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir la liste des soins urgents et vitaux pris en charge.",
+        "Prévoir le traitement des mineurs, des maladies chroniques et de la prévention.",
+        "Évaluer les reports de dépenses vers les hôpitaux."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Les contraintes constitutionnelles et européennes propres à cette mesure n'ont pas été vérifiées ici."
+    },
+    {
+      "texte": "Mettre fin à certaines prestations non contributives versées à des personnes n'ayant jamais cotisé en France.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux de la sécurité sociale. Les traités sont supérieurs aux lois (article 55) et l'article 88-1 concerne la participation à l'Union européenne.",
+      "competence": "État, et collectivités pour certaines aides ; UE pour les bénéficiaires protégés par le droit européen.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Établir la liste des prestations et des personnes concernées.",
+        "Vérifier la compatibilité avec le principe d'égalité et avec les engagements européens et internationaux.",
+        "Prévoir les modalités de transition."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Les prestations visées ne sont pas nommées."
+    },
+    {
+      "texte": "Mettre fin au collège unique et à la carte scolaire, et donner davantage d'autonomie aux établissements scolaires.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux de l'enseignement. L'article 72 encadre les compétences des collectivités territoriales.",
+      "competence": "État (ministère de l'Éducation nationale) ; départements, communes et régions selon le niveau d'enseignement.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir l'organisation qui remplacerait le collège unique et les règles d'affectation des élèves.",
+        "Adapter les capacités d'accueil des établissements.",
+        "Préciser la répartition des compétences entre l'État, les établissements et les collectivités."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Les modalités de remplacement ne sont pas détaillées dans cet article."
+    },
+    {
+      "texte": "Développer le nucléaire et l'hydroélectricité et simplifier les règles d'installation de la climatisation.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 34 confie à la loi les principes fondamentaux de la préservation de l'environnement et du régime de la propriété ; les autres matières relèvent du règlement (article 37). Les traités sont supérieurs aux lois (article 55).",
+      "competence": "État ; UE pour le marché de l'énergie et l'environnement ; collectivités pour l'urbanisme local.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Fixer un calendrier et un financement.",
+        "Obtenir les autorisations environnementales et respecter le droit européen.",
+        "Préciser les règles de climatisation à simplifier."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun objectif chiffré n'est donné dans cet article."
+    },
+    {
+      "texte": "Supprimer le principe de précaution de la Constitution et le remplacer par un principe de responsabilité.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 5 de la Charte de l'environnement de 2004, mentionnée par le préambule de la Constitution, inscrit le principe de précaution ; son article 4 prévoit déjà que chacun contribue à la réparation des dommages causés à l'environnement. L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes.",
+      "competence": "État (pouvoir constituant) ; UE pour le droit européen de l'environnement.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Définir le contenu du principe de responsabilité.",
+        "Articuler la réforme avec le droit de l'Union européenne."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Modalités non précisées dans la publication."
+    },
+    {
+      "texte": "Élargir le champ du référendum de l'article 11 et instaurer un référendum d'initiative populaire.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 11 limite les domaines du référendum législatif. Il prévoit un référendum à l'initiative d'un cinquième des membres du Parlement, soutenu par un dixième des électeurs inscrits. L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes.",
+      "competence": "État (pouvoir constituant, puis loi organique).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Définir les nouveaux domaines ouverts au référendum.",
+        "Fixer les seuils, les délais et le contrôle du référendum d'initiative populaire."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Modalités non précisées dans la publication."
+    },
+    {
+      "texte": "Permettre au peuple de dépasser certaines interprétations du Conseil constitutionnel ou des juridictions européennes.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Selon l'article 62, les décisions du Conseil constitutionnel s'imposent aux pouvoirs publics et à toutes les autorités administratives et juridictionnelles. L'article 55 donne aux traités une autorité supérieure aux lois.",
+      "competence": "État (pouvoir constituant) ; UE et autres parties aux traités pour les juridictions européennes.",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Définir la procédure et les décisions pouvant être remises en cause.",
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Résoudre les conflits éventuels avec les engagements européens, le cas échéant par une modification des traités."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La procédure envisagée n'est pas décrite. Une révision constitutionnelle ne suffirait pas, à elle seule, à modifier les obligations issues des traités."
+    },
+    {
+      "texte": "Restaurer la primauté de la législation française.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 55 donne aux traités régulièrement ratifiés une autorité supérieure à celle des lois. L'article 88-1 consacre la participation de la France à l'Union européenne.",
+      "competence": "État ; UE et autres parties aux traités.",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Préciser les traités et les domaines concernés.",
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Obtenir l'accord des autres parties pour modifier les engagements internationaux concernés."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La portée exacte de la primauté envisagée n'est pas précisée."
+    },
+    {
+      "texte": "Mettre fin aux nominations de complaisance dans les grandes institutions publiques.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 13 encadre les nominations présidentielles et prévoit un avis parlementaire pour certains emplois. L'article 56 fixe les modalités de nomination des membres du Conseil constitutionnel.",
+      "competence": "État (loi, loi organique ou révision constitutionnelle selon les fonctions).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les institutions concernées et les nouvelles procédures de sélection.",
+        "Adapter la voie juridique à chaque type de nomination."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucune modalité concrète n'est donnée."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "titre": "Charte de l'environnement de 2004 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "titre": "Qu'est-ce que l'aide médicale de l'État (AME) ? — Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079",
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "titre": "Qu'est-ce que l'excuse de minorité ? — franceinfo, 11/02/2026",
+      "url": "https://www.franceinfo.fr/societe/justice/qu-est-ce-que-l-excuse-de-minorite-que-laurent-nunez-et-gerald-darmanin-remettent-en-cause_7796279.html",
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "notes": "Article ancien, collecté le 27/12/2026. La page officielle intègre la vidéo YouTube f3-ZBwDk9a8, qui n'a pas de carte d'analyse dans le dépôt : l'analyse repose uniquement sur le texte de l'article. La grande primaire ouverte à droite relève de la stratégie électorale et n'est pas évaluée. Les chiffres et constats rapportés par l'article ne sont pas vérifiés ici (non établi).",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-27T09:40:05+01:00",
+  "genere_par": "Grok Bot (veille Lisnard 2026-12-27 09:37)"
+}

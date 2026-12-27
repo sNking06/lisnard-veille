@@ -1,0 +1,52 @@
+{
+  "id": "7723677379310259489",
+  "date": "2026-12-26T18:13:04+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7723677379310259489",
+  "integration": {
+    "type": "tiktok",
+    "id": "7723677379310259489"
+  },
+  "statut": "ok",
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 47 s publiée le 26 décembre 2026 (19:13, heure de Paris), sans légende. David Lisnard critique les aides financées par les prélèvements et la dette, qui pèsent selon lui sur la création de richesse. Il annonce vouloir permettre aux centres communaux d'action sociale et aux associations de créer des liens de solidarité locale, et développer l'accompagnement local des personnes touchées par des accidents de la vie.",
+  "citations": [
+    "permettre à tous les centres communaux d'action sociale les ccs à toutes les associations d'avoir des liens de solidarité local",
+    "on va développer les possibilités locales d'accompagner d'aider de donner 1seconde chance"
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Développer la solidarité locale en permettant aux centres communaux d'action sociale (CCAS) et aux associations d'accompagner les personnes touchées par des accidents de la vie.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 72 de la Constitution consacre la libre administration des collectivités territoriales dans les conditions prévues par la loi. Les CCAS interviennent déjà dans l'action sociale locale : Service Public les cite, avec les associations agréées, parmi les organismes permettant l'élection de domicile des personnes sans domicile fixe. Les textes précis régissant les CCAS n'ont pas été consultés.",
+      "competence": "État pour modifier les compétences et les financements ; communes et leurs CCAS, avec les associations, pour la mise en œuvre locale.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les nouvelles compétences ou moyens accordés aux CCAS et aux associations.",
+        "Définir le financement et l'articulation avec les aides nationales et départementales.",
+        "Garantir une couverture comparable entre territoires et encadrer le partage des données personnelles des bénéficiaires."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Sous-titres automatiques non relus ; « ccs » est interprété comme CCAS d'après le début de la phrase. La vidéo ne dit pas si ces dispositifs remplaceraient des aides nationales."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-27"
+    },
+    {
+      "titre": "Qu'est-ce que l'aide médicale de l'État (AME) ? — Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3079",
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "notes": "Une proposition retenue. Les affirmations sur les effets des aides et des politiques nationales ne sont pas vérifiées ici. Transcription gardée en local seulement.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-27T09:40:05+01:00",
+  "genere_par": "Grok Bot (veille Lisnard 2026-12-27 09:37)"
+}

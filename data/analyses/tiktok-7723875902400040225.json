@@ -1,0 +1,47 @@
+{
+  "id": "7723875902400040225",
+  "date": "2026-12-27T07:03:38+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7723875902400040225",
+  "integration": {
+    "type": "tiktok",
+    "id": "7723875902400040225"
+  },
+  "statut": "ok",
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 41 s publiée le 27 décembre 2026 (08:03, heure de Paris), sans légende, extrait d'entretien. Interrogé sur les référendums, David Lisnard répond qu'il en a déjà annoncé certains. Il prévoit un référendum pour reprendre la maîtrise des flux migratoires, par une révision de la Constitution, puis la fixation de quotas. Il dit vouloir réduire et maîtriser l'immigration et développer l'intégration et l'assimilation.",
+  "citations": [
+    "il y aura 1 référendum pour retrouver évidemment la maîtrise des flux migratoires",
+    "ça passe par 1 révision de la constitution et ensuite par le fait de fixer euh des cotas"
+  ],
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Organiser un référendum pour réviser la Constitution afin de reprendre la maîtrise des flux migratoires, puis fixer des quotas d'immigration.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 11 limite le référendum législatif à certains domaines, dont l'organisation des pouvoirs publics et les réformes de politique économique, sociale ou environnementale. L'article 89 de la Constitution prévoit que la révision est votée en termes identiques par les deux assemblées, puis approuvée par référendum ou, pour un projet, par le Congrès à la majorité des trois cinquièmes. Les articles 55 et 88-1 concernent la supériorité des traités sur les lois et la participation de la France à l'Union européenne.",
+      "competence": "État (pouvoir constituant, puis loi) ; UE pour les domaines relevant du droit européen (asile, libre circulation, frontières).",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire adopter une révision constitutionnelle selon la procédure de l'article 89.",
+        "Définir le contenu de la révision et le champ des quotas (travail, études, regroupement familial, asile).",
+        "Mettre le dispositif en conformité avec les traités européens et internationaux, ou faire évoluer ces engagements."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Sous-titres automatiques non relus ; « cotas » est lu comme « quotas ». Aucun niveau de quota ni contenu précis de la révision n'est indiqué."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-27"
+    }
+  ],
+  "notes": "Une proposition retenue. Sujet proche déjà analysé sur la carte YouTube x1zq7Ul3_FA. Transcription gardée en local seulement.",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-27T09:40:05+01:00",
+  "genere_par": "Grok Bot (veille Lisnard 2026-12-27 09:37)"
+}
