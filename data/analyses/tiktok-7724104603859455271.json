@@ -1,0 +1,24 @@
+{
+  "id": "7724104603859455271",
+  "date": "2026-12-27T21:50:53+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7724104603859455271",
+  "integration": {
+    "type": "tiktok",
+    "id": "7724104603859455271"
+  },
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 32 s publiée le 27 décembre 2026 (22:50, heure de Paris), sans légende. David Lisnard affirme que la République doit faire une place à chacun, notamment aux personnes en situation de handicap physique ou mental. Il évoque un débat sur l'autisme et le handicap, lié selon lui à la nécessité de faire le point sur l'application de la loi de février 2005. Il indique avoir développé un aspect du sujet concernant l'école, les activités extrascolaires et les établissements spécialisés, avec des chiffres qui ne figurent pas dans cet extrait. Il annonce la publication d'un fascicule et un discours sur le handicap et l'intégration des personnes handicapées avant l'élection présidentielle.",
+  "citations": [
+    "il y aura euh de toute façon avant la présidentielle tout 1 fascicule 1 discours sur le le handicap"
+  ],
+  "statut": "ok",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [],
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-28T09:42:43+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-28 09:41)",
+  "notes": "Résumé seul : prise de position générale et annonce d'une future prise de parole, sans mesure concrète. Sous-titres automatiques non relus ; transcription gardée en local seulement."
+}

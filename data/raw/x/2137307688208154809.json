@@ -1,0 +1,24 @@
+{
+  "id": "2137307688208154809",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-27T22:00:36.000Z",
+  "url": "https://x.com/davidlisnard/status/2137307688208154809",
+  "texte": "Sur notre sol, le mouvement d’extrême-droite turc MHP, dont le leader a fait l’apologie du génocide arménien, organise des réunions communautaristes. Pourtant, la mouvance des « Loups gris » qui lui est liée est censée avoir été interdite depuis 2020.\n\nNos gouvernants laissent prospérer sur notre sol des réseaux politico-religieux, liés à l’islamisme radical, qui font tout pour miner notre cohésion nationale. M. Erdogan avait qualifié l’assimilation de « crime contre l’humanité » et s’emploie à s’ingérer dans notre vie publique en instrumentalisant la diaspora.\n\nCes pratiques sont extrêmement graves et dangereuses pour la France. Nous les réprimerons et y mettrons un terme.",
+  "citation": {
+    "id": "2136924274145300984",
+    "texte": "Fransa Türk Federasyon,\nGAGNY Türk Kültür Ocağı’nın düzenlediği Kültür ve Ülkü Şöleninde Paris’te yaşayan Ülküdaşlarımızla bir araya geldik.\n#Paris https://t.co/S7eQePZALl",
+    "auteur_id": "3252737921"
+  },
+  "metriques": {
+    "bookmark_count": 132,
+    "impression_count": 74306,
+    "like_count": 2461,
+    "quote_count": 45,
+    "reply_count": 196,
+    "retweet_count": 547
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
