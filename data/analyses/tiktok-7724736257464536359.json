@@ -1,0 +1,24 @@
+{
+  "id": "7724736257464536359",
+  "date": "2026-12-29T14:42:03+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7724736257464536359",
+  "integration": {
+    "type": "tiktok",
+    "id": "7724736257464536359"
+  },
+  "base_du_resume": "transcription automatique faster-whisper (small, non relue) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 42 s publiée le 29 décembre 2026 (15:42, heure de Paris), sans légende. Une femme se présentant comme une mère exprime ses attentes envers David Lisnard pour la génération des parents et pour leurs enfants. Elle souhaite une amélioration du niveau éducatif, l'intérêt des enfants pour l'intelligence artificielle, le quantique et les évolutions du monde du travail, davantage de sécurité, ainsi que le développement de l'esprit critique. Elle indique se reconnaître dans ce qu'elle décrit comme l'anticonformisme de David Lisnard.",
+  "citations": [
+    "Un esprit critique aussi"
+  ],
+  "statut": "ok",
+  "analyse_realisee": false,
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-29T17:47:54+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-29 17:44)",
+  "propositions": [],
+  "sources": [],
+  "notes": "Résumé seul : témoignage exprimant des attentes générales ; aucune mesure concrète n'est formulée par David Lisnard dans cette vidéo. Aucun sous-titre fourni par TikTok ; transcription automatique de l'audio gardée en local seulement."
+}

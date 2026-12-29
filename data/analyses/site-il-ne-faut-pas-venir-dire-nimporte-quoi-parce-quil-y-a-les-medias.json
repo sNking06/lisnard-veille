@@ -1,0 +1,172 @@
+{
+  "id": "il-ne-faut-pas-venir-dire-nimporte-quoi-parce-quil-y-a-les-medias",
+  "titre": "« Il ne faut pas venir dire n’importe quoi parce qu’il y a les médias ! »",
+  "date": "2026-12-29T16:08:50.480Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/il-ne-faut-pas-venir-dire-nimporte-quoi-parce-quil-y-a-les-medias/",
+  "integration": {
+    "type": "none",
+    "id": "il-ne-faut-pas-venir-dire-nimporte-quoi-parce-quil-y-a-les-medias"
+  },
+  "base_du_resume": "texte de l'article du site Nouvelle Énergie (article de Nice-Matin repris par le site)",
+  "resume": "Article de Nouvelle Énergie du 29 décembre 2026, reprenant un article de Nice-Matin, consacré au débat du conseil municipal de Cannes sur le rapport de développement durable. Selon l'article, la municipalité annonce une baisse de 28 % des émissions de gaz à effet de serre entre 2022 et 2025, trois réseaux de chauffage et de climatisation renouvelables, le développement des bus à hydrogène, du solaire et de l'intelligence artificielle, ainsi que des projets urbains et 779 nouveaux logements sociaux d'ici 2029. L'article rapporte les critiques et les propositions d'élus de l'opposition, notamment sur les travaux, les coûts et les écoles. David Lisnard indique que les grands chantiers énergétiques sont financés par des fonds privés et que la ville continue de développer la climatisation dans les écoles.",
+  "citations": [
+    "On continue de développer la climatisation"
+  ],
+  "statut": "ok",
+  "analyse_realisee": true,
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-29T17:47:54+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-29 17:44)",
+  "propositions": [
+    {
+      "texte": "Déployer dans l'agglomération Cannes-Pays de Lérins trois réseaux de chauffage et de climatisation à énergie renouvelable : thalassothermie sur la Croisette, biomasse à La Bocca et récupération de chaleur des eaux usées entre Cannes et Mandelieu.",
+      "cout": "Non établi pour l'ensemble. Selon l'article, un élu de l'opposition évoque 22,4 millions d'euros pour la centrale biomasse. Le maire indique que les grands chantiers énergétiques sont intégralement financés par des fonds privés après mise en concurrence. Ces montants et ce financement n'ont pas été vérifiés indépendamment.",
+      "cadre_juridique": "L'ADEME soutient la création et l'extension de réseaux de chaleur alimentés par des énergies renouvelables ou de récupération. Pour l'aide consultée, qui vise les services publics de distribution de chaleur, la collectivité est l'autorité organisatrice. Contrats propres à ces réseaux : non consultés.",
+      "competence": "Agglomération Cannes-Pays de Lérins et commune de Cannes, avec des opérateurs privés ; commune de Mandelieu pour le réseau qui la concerne.",
+      "precedents": "non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Achever les installations et raccorder les bâtiments prévus.",
+        "Définir les tarifs contractuels et obtenir suffisamment de raccordements pour assurer l'équilibre économique.",
+        "Coordonner les chantiers avec les autres travaux de voirie."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Le calendrier de mise en service et les contrats ne figurent pas dans cet article. L'article du 8 décembre 2026 sur le réseau d'énergie marine indiquait une mise en service à l'hiver 2027-2028. Les économies de CO₂ annoncées ne sont pas vérifiées."
+    },
+    {
+      "texte": "Porter la flotte de bus alimentés par la station d'hydrogène produisant ce gaz par électrolyse de 14 bus actuellement à 41 bus à terme.",
+      "cout": "non établi : l'article mentionne le coût de la centrale hydrogène évoqué par un élu de l'opposition, sans donner de montant.",
+      "cadre_juridique": "Le Cerema indique que les autorités organisatrices de la mobilité doivent choisir des véhicules à faibles ou très faibles émissions lors du renouvellement de leur flotte ; les bus à hydrogène font partie des solutions prévues. L'ADEME présente l'hydrogène comme une solution possible pour les mobilités lourdes, qui nécessite des infrastructures locales de production et de distribution.",
+      "competence": "Autorité organisatrice de la mobilité ; selon le maire, le projet a été voté au sein de l'agglomération.",
+      "precedents": "France : le Cerema cite en 2023 des essais de bus à hydrogène à Pau, La Roche-sur-Yon, Lens, Versailles et Auxerre. À Cannes, 14 bus sont déjà en service selon l'article.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Adapter la capacité de production et de distribution de la station à l'augmentation de la flotte.",
+        "Financer l'achat des bus supplémentaires et assurer leur maintenance."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "L'article ne précise ni le calendrier ni le coût de l'extension."
+    },
+    {
+      "texte": "Installer 358 panneaux photovoltaïques sur la Rotonde du Palais des festivals, pour une production annoncée de près de 211 MWh par an.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Le budget d'une collectivité distingue fonctionnement et investissement. Le budget primitif est voté par l'assemblée délibérante et chaque section doit respecter l'équilibre réel entre dépenses et recettes. Cadre juridique propre à ce projet : non établi.",
+      "competence": "Commune de Cannes.",
+      "precedents": "À Cannes, la centrale photovoltaïque du boulodrome Troncy alimente déjà douze bâtiments communaux, selon l'article.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Financer l'installation et sa maintenance.",
+        "Vérifier la compatibilité technique des équipements avec le bâtiment et obtenir les autorisations nécessaires."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'article ne précise ni l'état d'avancement, ni le calendrier, ni le financement. La base de calcul de la réduction de 60 % de l'empreinte carbone n'est pas indiquée."
+    },
+    {
+      "texte": "Réaménager le centre de La Bocca avec une nouvelle halle du marché, un parking souterrain et un bâtiment multifonction, et requalifier la Croisette en plantant 300 arbres supplémentaires.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Le budget d'une collectivité distingue fonctionnement et investissement. Le budget primitif est voté par l'assemblée délibérante et chaque section doit respecter l'équilibre réel entre dépenses et recettes. Cadre juridique propre à ce projet : non établi.",
+      "competence": "Commune de Cannes ; agglomération pour les équipements ou réseaux relevant de ses compétences.",
+      "precedents": "non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Inscrire le financement et le calendrier des opérations dans les budgets concernés.",
+        "Coordonner ces chantiers avec ceux des réseaux énergétiques et maintenir l'accès aux commerces.",
+        "Prévoir l'entretien des espaces publics et des arbres plantés."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'article ne donne ni coût propre à ces opérations ni calendrier. Certains chantiers de la Croisette sont déjà en cours, d'après les critiques rapportées."
+    },
+    {
+      "texte": "Créer un bassin de rétention à Carimai pour prévenir les inondations.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Depuis 2018, les établissements publics de coopération intercommunale exercent la compétence de gestion des milieux aquatiques et de prévention des inondations (GEMAPI). Le Cerema décrit une démarche fondée sur un diagnostic, la définition d'une stratégie puis la priorisation des actions.",
+      "competence": "Agglomération Cannes-Pays de Lérins au titre de la GEMAPI ; commune de Cannes selon la nature exacte de l'ouvrage.",
+      "precedents": "non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Dimensionner l'ouvrage à partir d'une étude hydraulique et disposer du terrain nécessaire.",
+        "Préciser la collectivité responsable, le financement et l'entretien."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'article ne précise ni la capacité, ni le calendrier, ni le maître d'ouvrage."
+    },
+    {
+      "texte": "Créer 779 nouveaux logements sociaux à Cannes d'ici 2029.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "L'article 55 de la loi solidarité et renouvellement urbain impose à certaines communes une part minimale de logements sociaux, généralement 25 % ou 20 % selon le territoire. Les services de l'État réalisent un inventaire annuel des logements sociaux.",
+      "competence": "Commune de Cannes et agglomération ; État et bailleurs pour le financement et la réalisation des logements.",
+      "precedents": "non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Identifier les terrains et les opérations concernées et obtenir les autorisations de construire.",
+        "Réunir les financements et les bailleurs permettant des livraisons d'ici 2029."
+      ],
+      "fiabilite": "faible",
+      "doutes": "L'article ne précise ni la répartition entre logements déjà engagés et logements à lancer, ni le mode de financement."
+    },
+    {
+      "texte": "Continuer à développer la climatisation dans les écoles de Cannes, où chaque école dispose déjà d'une salle fraîcheur selon le maire.",
+      "cout": "non établi : la publication ne chiffre pas cette mesure.",
+      "cadre_juridique": "Les articles L.212-4 et L.212-5 du code de l'éducation mettent notamment à la charge de la commune la construction, l'équipement, le fonctionnement et l'entretien des locaux des écoles publiques primaires. Ces dépenses sont prévues chaque année au budget communal.",
+      "competence": "Commune de Cannes pour les écoles publiques primaires.",
+      "precedents": "À Cannes, chaque école dispose d'une salle fraîcheur, selon David Lisnard dans l'article.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les écoles et les salles concernées, ainsi que le calendrier des travaux.",
+        "Prévoir le budget d'installation, de consommation d'énergie et d'entretien."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Aucun objectif chiffré ni calendrier n'est indiqué pour la poursuite du plan."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "« Il ne faut pas venir dire n’importe quoi parce qu’il y a les médias ! » — Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/il-ne-faut-pas-venir-dire-nimporte-quoi-parce-quil-y-a-les-medias/",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Extension et création de réseaux de chaleur ou de froid — ADEME",
+      "url": "https://agirpourlatransition.ademe.fr/entreprises/aides-financieres/catalogue/2026/extension-et-creation-de-reseaux-de-chaleur-ou-de-froid",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Cannes : le réseau d’énergie marine franchit une nouvelle étape — Nouvelle Énergie (article du 8 décembre 2026, version collectée)",
+      "url": "https://www.unenouvelleenergie.fr/cannes-le-reseau-denergie-marine-franchit-une-nouvelle-etape/",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Hydrogène : décarbonez vos mobilités lourdes — ADEME",
+      "url": "https://agirpourlatransition.ademe.fr/collectivites/conseils/transport-mobilite/carburants/hydrogene",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "La transition énergétique des flottes de bus : quelles ambitions et stratégies ? — Cerema",
+      "url": "https://www.cerema.fr/fr/actualites/transition-energetique-flottes-bus",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Comment fonctionne le budget d'une collectivité territoriale — info.gouv.fr",
+      "url": "https://www.info.gouv.fr/actualite/comment-fonctionne-le-budget-dune-collectivite-territoriale",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Gestion des milieux aquatiques et prévention des inondations — Cerema",
+      "url": "https://www.cerema.fr/fr/actualites/gestion-milieux-aquatiques-prevention-inondations-fiches-0",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "L’article 55 de la loi solidarité et renouvellement urbain (SRU) — Ministère de la Transition écologique",
+      "url": "https://ecologie.gouv.fr/politiques-publiques/larticle-55-loi-solidarite-renouvellement-urbain-sru",
+      "consulte_le": "2026-12-29"
+    },
+    {
+      "titre": "Communes avec école publique primaire — Préfecture des Côtes-d’Armor",
+      "url": "https://www.cotes-darmor.gouv.fr/actions-de-letat/relations-avec-les-collectivites-territoriales/affaires-scolaires/communes-avec-ecole-publique-primaire",
+      "consulte_le": "2026-12-29"
+    }
+  ],
+  "notes": "Sept projets futurs ou en cours de la municipalité et de l'agglomération sont retenus. Les équipements déjà réalisés ne sont pas évalués comme de nouvelles propositions. Les propositions des élus de l'opposition (climatisation et chauffage à grande échelle dans les écoles, nouveau gymnase pour les étudiants, bus électriques et abonnements préférentiels) sont rapportées comme telles et ne sont pas attribuées à David Lisnard. La thalassothermie a déjà fait l'objet de l'article du 8 décembre 2026 ; plusieurs projets urbains recoupent les investissements mentionnés dans la publication X du 29 décembre 2026 sur le budget. Chiffres et déclarations non vérifiés indépendamment."
+}
