@@ -1,0 +1,474 @@
+{
+  "id": "comment-david-lisnard-veut-presider-la-france",
+  "titre": "Comment David Lisnard veut présider la France.",
+  "date": "2026-12-29T16:54:15.615Z",
+  "source": "site",
+  "lien": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+  "integration": {
+    "type": "none",
+    "id": "comment-david-lisnard-veut-presider-la-france"
+  },
+  "base_du_resume": "texte de l'entretien publié par Le Grand Continent le 28 décembre 2026, repris par le site Nouvelle Énergie le 29 décembre 2026",
+  "resume": "Le site Nouvelle Énergie reprend un entretien de David Lisnard mené par Benjamin Morel pour Le Grand Continent et publié d'abord le 28 décembre 2026. David Lisnard y expose sa conception d'une présidence qui fixe les orientations et laisse gouverner le Premier ministre. Il propose plusieurs réformes institutionnelles, notamment le retour au septennat, l'extension du référendum, des changements constitutionnels sur l'immigration et l'environnement, ainsi qu'un large transfert de pouvoirs aux collectivités territoriales.",
+  "citations": [
+    "je rétablirai le septennat, renouvelable une fois.",
+    "Je serai le chef de l’État, non le chef de la société."
+  ],
+  "statut": "ok",
+  "analyse_realisee": true,
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-30T09:47:52+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-30 matin)",
+  "propositions": [
+    {
+      "texte": "Rétablir le septennat présidentiel, renouvelable une fois.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 6 de la Constitution fixe le mandat présidentiel à cinq ans et limite à deux le nombre de mandats consécutifs. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État (Président de la République, Parlement, électeurs)",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Obtenir un vote identique des deux assemblées puis l'approbation de la révision.",
+        "Préciser la date d'application et son articulation avec les élections législatives."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : même mesure publiée dans l'analyse site du 19/06/2026 « À Bayeux, David Lisnard invoque l’esprit de résistance pour reconstruire la France » [https://www.unenouvelleenergie.fr/a-bayeux-david-lisnard-invoque-lesprit-de-resistance-pour-reconstruire-la-france/] et l'analyse YouTube du 22/12/2026 « 🎄 DLIVE de Noël avec David Lisnard » [https://www.youtube.com/watch?v=x1zq7Ul3_FA]. Le calendrier d'entrée en vigueur n'est pas précisé."
+    },
+    {
+      "texte": "Lancer le programme Portalis : recodifier le droit pour supprimer les normes excessives ou contradictoires, instaurer un moratoire immédiat sur les normes et mettre fin à la surtransposition des directives européennes.",
+      "cout": "non établi",
+      "cadre_juridique": "La loi fixe les règles et principes fondamentaux de l'article 34 ; les autres matières relèvent du règlement (article 37). Le Premier ministre assure l'exécution des lois (article 21). La transposition des directives découle de la participation à l'Union européenne (article 88-1).",
+      "competence": "État (Gouvernement et Parlement) ; UE pour les directives",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le champ, la durée et les exceptions du moratoire, notamment pour les transpositions obligatoires et les urgences.",
+        "Faire adopter par le Parlement la modification des normes législatives.",
+        "Arbitrer les contradictions entre codes existants."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Doublon partiel : moratoire sur les normes et fin des surtranspositions dans l'analyse site du 04/11/2026 « « Toc toc, on arrive ! » : David Lisnard annonce plus de 100 000 adhérents à Nouvelle Énergie sur BFMTV » [https://www.unenouvelleenergie.fr/toc-toc-on-arrive-david-lisnard-annonce-plus-de-100-000-adherents-a-nouvelle-energie-sur-bfmtv/] et l'analyse YouTube du 22/12/2026 « 🎄 DLIVE de Noël avec David Lisnard » [https://www.youtube.com/watch?v=x1zq7Ul3_FA]. Le contenu du programme Portalis n'est pas publié dans l'entretien. Un moratoire décidé par le Gouvernement ne lie pas nécessairement les législatures suivantes."
+    },
+    {
+      "texte": "Donner à chaque habitant, usager, citoyen ou entrepreneur le droit de contester la validité d'une norme, et imposer de justifier toute restriction de liberté.",
+      "cout": "non établi",
+      "cadre_juridique": "Les lois peuvent être déférées au Conseil constitutionnel avant leur promulgation par des autorités limitativement énumérées (article 61). Après promulgation, un justiciable peut soulever une question prioritaire de constitutionnalité au cours d'une instance, sur renvoi du Conseil d'État ou de la Cour de cassation (article 61-1). La loi relève de l'article 34.",
+      "competence": "État (Parlement et juridictions)",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les normes concernées, la juridiction compétente, les délais et les effets d'une contestation.",
+        "Réviser la Constitution si ce droit crée un recours direct contre la loi, au-delà des procédures actuelles.",
+        "Dimensionner les juridictions pour traiter les recours."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Doublon partiel : droit de contester une règle jugée absurde dans l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/]. L'entretien ne précise pas devant quelle autorité ni selon quelle procédure ce droit s'exercerait."
+    },
+    {
+      "texte": "Gouverner largement par ordonnances dès l'été 2027, en commençant par le redressement des comptes publics, la production et l'allègement des contraintes pesant sur les salariés et les entreprises ; recourir au référendum si le Parlement bloque ou modifie les réformes.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 38 permet au Gouvernement de demander au Parlement l'autorisation de prendre des ordonnances pendant un délai limité. Elles sont signées par le Président (article 13) et deviennent caduques si le projet de ratification n'est pas déposé à temps. Le référendum de l'article 11 est limité à certains domaines. La session ordinaire du Parlement finit en juin (article 28).",
+      "competence": "État (Gouvernement, Parlement, Président de la République)",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Faire voter les lois d'habilitation par le Parlement avant l'été 2027, ou convoquer le Parlement si nécessaire.",
+        "Respecter le contrôle constitutionnel et les règles propres aux lois financières.",
+        "Limiter les référendums aux domaines de l'article 11, sauf révision constitutionnelle."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : grandes réformes par ordonnances et session extraordinaire à l'été 2027 dans l'analyse TikTok du 09/11/2026 (7706122542284623137) [https://www.tiktok.com/@david.lisnard/video/7706122542284623137]. Les projets de lois d'habilitation, présentés comme en préparation, n'ont pas été consultés."
+    },
+    {
+      "texte": "Développer le référendum d'initiative populaire, avec une demande présentant une représentativité démographique et géographique suffisante et un résultat valide seulement si un quorum au moins égal à la moitié du corps électoral est atteint.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 11 prévoit déjà un référendum à l'initiative d'un cinquième des parlementaires soutenus par un dixième des électeurs inscrits, sans prévoir de quorum de validation. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir numériquement la représentativité démographique et géographique requise.",
+        "Modifier l'article 11 pour permettre une initiative purement populaire et fixer le quorum.",
+        "Préciser si le quorum porte sur la participation ou sur les votes favorables."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : référendum d'initiative populaire dans l'analyse YouTube du 14/12/2026 « Meeting de David Lisnard à Lyon 🇫🇷 » [https://www.youtube.com/watch?v=AyUk1aeKjAg] et l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/]. Les conditions de représentativité et de quorum sont nouvelles dans cet entretien. Les seuils de l'initiative et la définition exacte du quorum ne sont pas précisés."
+    },
+    {
+      "texte": "Réviser la Constitution par référendum selon l'article 89, à défaut par l'article 11, et en dernier recours par un nouveau texte constituant ; élargir l'article 11 pour soumettre toute disposition législative ordinaire au référendum.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 89 est la procédure de révision prévue par la Constitution. L'article 11 permet de soumettre au référendum des projets de loi dans des domaines limités, dont l'organisation des pouvoirs publics. Le recours à l'article 11 pour réviser la Constitution n'est pas prévu par le texte.",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Obtenir l'adoption du même texte par les deux assemblées si la voie de l'article 89 est retenue.",
+        "Définir les règles d'élaboration et d'adoption d'un éventuel nouveau texte constituant.",
+        "Gagner l'approbation des électeurs."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : élargissement de l'article 11 et voies alternatives de révision dans l'analyse site du 27/11/2026 « Sécurité, immigration… David Lisnard révèle son programme présidentiel au Figaro Magazine » [https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/] et l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/]. L'entretien cite le précédent de 1962 et le référendum de 2000 sur le quinquennat ; ces précédents historiques n'ont pas été vérifiés séparément."
+    },
+    {
+      "texte": "Réduire fortement le nombre d'étrangers entrant en France et inscrire dans le Préambule une charte de l'immigration permettant notamment de fixer des quotas.",
+      "cout": "non établi",
+      "cadre_juridique": "Le Préambule de la Constitution renvoie à la Déclaration de 1789, au Préambule de 1946, qui reconnaît notamment le droit d'asile, et à la Charte de l'environnement. L'article 34 réserve à la loi la nationalité et les droits civiques. L'article 88-1 rappelle l'exercice en commun de compétences au sein de l'Union européenne. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État ; UE",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Fixer les niveaux des quotas et les catégories de personnes concernées.",
+        "Faire adopter la révision constitutionnelle.",
+        "Articuler la charte avec le droit de l'Union européenne et les traités en vigueur, ou obtenir leur modification."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : quotas et révision constitutionnelle sur l'immigration dans l'analyse TikTok du 27/12/2026 (7723875902400040225) [https://www.tiktok.com/@david.lisnard/video/7723875902400040225], l'analyse YouTube du 11/12/2026 « David Lisnard dans L'Heure de vérité sur France 2. » [https://www.youtube.com/watch?v=pyY5BPgxbXA] et l'analyse TikTok du 04/11/2026 (7704345704621247776) [https://www.tiktok.com/@david.lisnard/video/7704345704621247776]. Aucun quota chiffré n'est donné dans cet entretien. Les alternatives consistant à écarter le Préambule de 1946 sont présentées comme possibles, sans être retenues comme voie principale."
+    },
+    {
+      "texte": "Remplacer, dans la Charte de l'environnement, le principe de précaution par un principe de responsabilité, y compris environnementale.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 5 de la Charte de l'environnement impose aux autorités publiques, en cas de risque incertain de dommage grave et irréversible, des procédures d'évaluation et des mesures provisoires et proportionnées. Son article 4 prévoit déjà la contribution de chacun à la réparation des dommages causés à l'environnement. L'article 191 du TFUE fonde aussi la politique environnementale de l'Union sur le principe de précaution. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État ; UE pour les règles environnementales européennes",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le nouveau principe de responsabilité.",
+        "Adopter une révision constitutionnelle.",
+        "Continuer à appliquer les obligations européennes fondées sur la précaution."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : l'analyse TikTok du 03/11/2026 (7703975106036469024) [https://www.tiktok.com/@david.lisnard/video/7703975106036469024], l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/] et l'analyse YouTube du 15/12/2026 « David Lisnard face à Marc Olivier Fogiel sur RTL » [https://www.youtube.com/watch?v=XVzs-pCYG5o]. Les analyses précédentes diffèrent entre faisable sous conditions et difficilement faisable. Le contenu du principe de responsabilité n'est pas détaillé."
+    },
+    {
+      "texte": "Permettre au président de la République de soumettre la question au référendum lorsqu'une loi est censurée au nom du Préambule.",
+      "cout": "non établi",
+      "cadre_juridique": "Selon l'article 62, une disposition déclarée inconstitutionnelle ne peut être promulguée ni mise en application, et les décisions du Conseil constitutionnel s'imposent à tous les pouvoirs publics. L'article 5 définit les missions du Président sans lui donner un tel pouvoir. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Modifier les articles 11 et 62 ou créer une procédure constitutionnelle dédiée.",
+        "Définir les délais, le texte soumis au vote et la valeur de la loi adoptée par référendum."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : l'analyse YouTube du 28/10/2026 « David Lisnard face à Laurence Ferrari dans l'émission Objectif 2027 » [https://www.youtube.com/watch?v=ISEmls4A5Bo] et, plus largement, l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/]. La procédure précise n'est pas décrite."
+    },
+    {
+      "texte": "Interdire les tenues définies par la loi comme « manifestement politiques », comme l'abaya en cas de nouveaux attentats islamistes, et interdire le port du voile par les petites filles dans l'espace public.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 1er de la Constitution garantit l'égalité et le respect de toutes les croyances. L'article 34 confie à la loi les garanties fondamentales des libertés publiques. L'article 9 de la Convention européenne des droits de l'homme protège la manifestation de sa religion en public ; les restrictions doivent être prévues par la loi et nécessaires dans une société démocratique.",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Définir précisément les tenues visées et la limite d'âge pour les mineures.",
+        "Justifier la nécessité et la proportionnalité des restrictions devant les juridictions.",
+        "Fixer les sanctions et les modalités de contrôle."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. David Lisnard écarte une interdiction générale du voile traditionnel des femmes. La partie visant l'abaya est conditionnelle. Aucun âge ni aucune sanction ne sont précisés."
+    },
+    {
+      "texte": "Interdire le Syndicat de la magistrature, tout en maintenant le droit des magistrats à se syndiquer.",
+      "cout": "non établi",
+      "cadre_juridique": "L'alinéa 6 du Préambule de 1946 permet à chacun de défendre ses droits par l'action syndicale et d'adhérer au syndicat de son choix. L'article 11 de la Convention européenne des droits de l'homme protège la liberté de fonder un syndicat. Le statut des magistrats relève d'une loi organique (article 64) ; le droit syndical relève de la loi (article 34).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Établir des manquements précis justifiant une mesure contre cette seule organisation.",
+        "Prévoir un contrôle juridictionnel et, si la mesure est jugée contraire à la Constitution, une révision."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : l'analyse site du 05/10/2026 « «Il faut vite remettre de l’ordre au service de la liberté» » [https://www.unenouvelleenergie.fr/il-faut-vite-remettre-de-lordre-au-service-de-la-liberte/] et l'analyse YouTube du 04/10/2026 « Mon intervention sur CNEWS » [https://www.youtube.com/watch?v=MVsDbjfHpPQ]. David Lisnard invoque l'ordonnance de 1958 sur le statut des magistrats ; ce texte n'a pas été consulté. Les faits reprochés au syndicat ne sont pas vérifiés ici."
+    },
+    {
+      "texte": "Diversifier la formation et l'accès au corps des magistrats en développant les passerelles.",
+      "cout": "non établi",
+      "cadre_juridique": "Le statut des magistrats est fixé par une loi organique (article 64), qui garantit l'inamovibilité des magistrats du siège.",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Déterminer les voies d'accès et les conditions d'admission.",
+        "Modifier le statut des magistrats si les nouvelles voies l'exigent.",
+        "Organiser la formation complémentaire avec l'École nationale de la magistrature."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Aucune modalité ni aucun nombre de postes ne sont indiqués."
+    },
+    {
+      "texte": "Mettre en œuvre le projet scolaire rappelé dans l'entretien : savoirs fondamentaux le matin, compétences l'après-midi, chèque scolaire, liberté de choix des familles et un établissement public de qualité dans chaque ancien canton.",
+      "cout": "non établi",
+      "cadre_juridique": "La loi détermine les principes fondamentaux de l'enseignement et les compétences des collectivités territoriales (article 34). Tout transfert de compétences s'accompagne des ressources correspondantes (article 72-2).",
+      "competence": "État et collectivités territoriales (communes, départements, régions)",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le montant et le financement du chèque scolaire.",
+        "Recenser les anciens cantons sans établissement public et prévoir les locaux et les enseignants.",
+        "Définir les critères d'un établissement de qualité."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Doublon : chèque scolaire et établissement public par ancien canton dans l'analyse site du 18/12/2026 « Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative » [https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/] ; organisation matinées et après-midi dans l'analyse site du 14/10/2026 « David Lisnard sur BFMTV et RMC : « L’hyper-bureaucratisation et l’hyper-centralisation sont en train de flinguer nos enfants » » [https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-et-rmc-lhyper-bureaucratisation-et-lhyper-centralisation-sont-en-train-de-flinguer-nos-enfants/]. Ces mesures sont seulement rappelées dans l'entretien, sans détail supplémentaire."
+    },
+    {
+      "texte": "Renouveler une partie des responsables de l'administration dès le premier Conseil des ministres et nommer un DRH de l'État chargé de la performance, de la réorganisation et de la prise en main politique des nominations.",
+      "cout": "non établi",
+      "cadre_juridique": "Le Président nomme aux emplois civils et militaires de l'État (article 13) ; le Premier ministre nomme aussi à certains emplois (article 21). Le Gouvernement dispose de l'administration (article 20). Les garanties fondamentales des fonctionnaires relèvent de la loi (article 34).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir le rattachement et les pouvoirs du DRH de l'État par rapport aux ministères.",
+        "Respecter les statuts des fonctionnaires, en particulier ceux des magistrats du siège, inamovibles.",
+        "Articuler ces nominations avec les règles de nomination en Conseil des ministres."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon partiel : nomination d'un DRH de l'État dans l'analyse YouTube du 28/10/2026 « David Lisnard face à Laurence Ferrari dans l'émission Objectif 2027 » [https://www.youtube.com/watch?v=ISEmls4A5Bo]. L'étendue des changements de personnes et les emplois concernés ne sont pas précisés."
+    },
+    {
+      "texte": "Réunir le Gouvernement en un même lieu et envisager l'installation d'une partie des services de Bercy à La Défense.",
+      "cout": "non établi",
+      "cadre_juridique": "Le Gouvernement détermine et conduit la politique de la nation et dispose de l'administration (article 20) ; le Premier ministre dirige l'action du Gouvernement (article 21).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Trouver des locaux adaptés et financer leur aménagement.",
+        "Distinguer les services à déplacer et assurer la continuité du service public.",
+        "Consulter les représentants des agents concernés."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Le lieu de réunion du Gouvernement n'est pas indiqué. Le déplacement d'une partie de Bercy est formulé comme une possibilité."
+    },
+    {
+      "texte": "Inscrire plus clairement la subsidiarité dans la Constitution, réviser l'article 72 pour renforcer la libre administration des collectivités et garantir la clause de compétence générale des communes.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 72 prévoit déjà que les collectivités ont vocation à prendre les décisions qui peuvent le mieux être mises en œuvre à leur échelon et qu'elles s'administrent librement. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État et communes",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Rédiger une formulation plus contraignante que la rédaction actuelle.",
+        "Délimiter les compétences communales par rapport aux autres collectivités et aux intercommunalités.",
+        "Adopter la révision constitutionnelle."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : inscription constitutionnelle de la subsidiarité dans l'analyse TikTok du 15/12/2026 (7719444027770260775) [https://www.tiktok.com/@david.lisnard/video/7719444027770260775] et l'analyse YouTube du 14/12/2026 « Meeting de David Lisnard à Lyon 🇫🇷 » [https://www.youtube.com/watch?v=AyUk1aeKjAg]. La garantie de la clause de compétence générale des communes est précisée ici. La nouvelle rédaction de l'article 72 n'est pas donnée. Les textes actuels sur la clause de compétence générale n'ont pas été consultés."
+    },
+    {
+      "texte": "Transférer aux collectivités le pouvoir réglementaire d'application de la loi, hors domaine régalien, l'État prenant le décret si une collectivité n'y parvient pas.",
+      "cout": "non établi",
+      "cadre_juridique": "Le Premier ministre assure l'exécution des lois et exerce le pouvoir réglementaire (article 21). Les collectivités disposent d'un pouvoir réglementaire pour l'exercice de leurs compétences, dans les conditions prévues par la loi (article 72). Les transferts de compétences doivent être financés (article 72-2).",
+      "competence": "État et collectivités territoriales",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Modifier les articles 21 et 72 pour faire du niveau local le niveau normal d'exécution des lois.",
+        "Déterminer quel échelon local rédige les règles et comment sont traitées les règles communes à plusieurs territoires.",
+        "Transférer des ressources et conserver le contrôle de légalité."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : l'analyse site du 15/10/2026 « David Lisnard : « Redresser la France ne se résume pas à un slogan » » [https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/]. David Lisnard reconnaît lui-même l'existence probable de zones grises."
+    },
+    {
+      "texte": "Créer des provinces correspondant à des réalités historiques, géographiques et pratiques, après consultation des élus locaux et décision finale par référendum.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 72 énumère les communes, les départements, les régions et d'autres collectivités ; toute autre collectivité territoriale est créée par la loi, éventuellement en lieu et place d'une ou plusieurs collectivités existantes. Le référendum de l'article 11 peut porter sur l'organisation des pouvoirs publics.",
+      "competence": "État et collectivités territoriales",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser si les provinces remplacent les régions, les départements ou les deux.",
+        "Arrêter une carte après consultation des élus locaux.",
+        "Transférer personnels, biens et ressources."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon partiel : création de provinces mentionnée dans l'analyse site du 18/12/2026 « À Lyon, le souffle de l’espoir : 15 000 Français réunis autour de David Lisnard » [https://www.unenouvelleenergie.fr/a-lyon-le-souffle-de-lespoir-15-000-francais-reunis-autour-de-david-lisnard/] ; suppression d'un échelon dans l'analyse site du 15/10/2026 « David Lisnard : « Redresser la France ne se résume pas à un slogan » » [https://www.unenouvelleenergie.fr/david-lisnard-redresser-la-france-ne-se-resume-pas-a-un-slogan/]. La carte de 1947 attribuée à Michel Debré est seulement une base de discussion. Le devenir exact des régions et des départements n'est pas précisé dans cet entretien."
+    },
+    {
+      "texte": "Appliquer pleinement le nouveau règlement européen sur le retour des étrangers en situation irrégulière, y compris la possibilité de créer des centres de retour.",
+      "cout": "non établi",
+      "cadre_juridique": "Le règlement (UE) 2026/2280 du 7 octobre 2026 établit un système commun de retour des ressortissants de pays tiers en séjour irrégulier et abroge la directive 2008/115/CE.",
+      "competence": "UE et État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Vérifier les dates d'application et prendre les mesures nationales nécessaires.",
+        "Financer et organiser les centres, et conclure les accords éventuellement requis avec des pays tiers.",
+        "Préserver les voies de recours et la protection contre le renvoi vers un pays où la personne serait en danger."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Seules les premières lignes du règlement ont été lues dans un extrait de moteur de recherche ; ses dispositions détaillées sur les centres de retour n'ont pas été vérifiées."
+    },
+    {
+      "texte": "Appliquer une réciprocité commerciale systématique, notamment sur les normes environnementales, et interdire l'importation de tout produit dont la fabrication est interdite en France.",
+      "cout": "non établi",
+      "cadre_juridique": "La politique commerciale commune est une compétence exclusive de l'Union européenne (article 3 du TFUE), exercée selon l'article 207.",
+      "competence": "UE principalement ; État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Obtenir une décision ou un cadre au niveau de l'Union européenne.",
+        "Définir la liste des produits concernés et les moyens de contrôle.",
+        "Vérifier la compatibilité avec les accords commerciaux existants."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Les règles applicables aux produits circulant déjà dans le marché intérieur européen n'ont pas été examinées."
+    },
+    {
+      "texte": "Revoir le fonctionnement de l'Union européenne pour faire de la Commission un outil au service du Conseil européen et limiter l'Union aux compétences déléguées de façon volontaire et manifeste par les États.",
+      "cout": "non établi",
+      "cadre_juridique": "La France participe à l'Union européenne selon les traités (article 88-1 de la Constitution). Une révision des traités européens exige l'accord unanime des États membres et leur ratification (article 48 du traité sur l'Union européenne).",
+      "competence": "UE et États membres",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Réunir l'accord de tous les États membres sur une modification des traités.",
+        "Faire ratifier cette modification dans chaque État membre."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon partiel : nouveau traité européen sur la subsidiarité dans l'analyse site du 18/12/2026 « Dans L’Express, David Lisnard dévoile sa vision de la politique étrangère » [https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/]. L'éventuel départ de la présidente de la Commission est seulement évoqué comme une possibilité conditionnelle, non comme une mesure arrêtée."
+    },
+    {
+      "texte": "Négocier pour la France une dérogation aux règles européennes communes sur l'asile et l'immigration, sur le modèle du Danemark.",
+      "cout": "non établi",
+      "cadre_juridique": "La position particulière du Danemark figure dans le protocole n° 22 annexé aux traités européens, qui se réfère à la décision d'Édimbourg de décembre 1992. Une modification des traités exige l'accord unanime des États membres et leur ratification.",
+      "competence": "UE et États membres ; État pour la négociation (article 52)",
+      "precedents": "Danemark : protocole n° 22 sur la position du Danemark, annexé aux traités européens (EUR-Lex).",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Obtenir l'accord des autres États membres.",
+        "Adopter et ratifier un protocole ou une modification des traités."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. La possibilité d'un autre instrument juridique qu'une révision des traités n'a pas été examinée."
+    },
+    {
+      "texte": "Faire prévaloir la décision nationale sur les traités internationaux et les jurisprudences en matière d'intérêts vitaux (armement, sécurité, immigration), en modifiant l'article 55 et la hiérarchie des normes.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 55 donne aux traités régulièrement ratifiés une autorité supérieure à celle des lois. Selon la Cour de justice de l'Union européenne, le droit de l'Union prime sur les actes nationaux, y compris constitutionnels. Révision de la Constitution selon l'article 89 : adoption du même texte par l'Assemblée nationale et le Sénat, puis approbation par référendum (ou par le Congrès aux trois cinquièmes des suffrages exprimés pour un projet de révision).",
+      "competence": "État et UE",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Adopter une révision constitutionnelle.",
+        "Renégocier les traités européens avec les autres États membres ou définir les conséquences d'un conflit avec le droit de l'Union."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : l'analyse site du 04/11/2026 « « Toc toc, on arrive ! » : David Lisnard annonce plus de 100 000 adhérents à Nouvelle Énergie sur BFMTV » [https://www.unenouvelleenergie.fr/toc-toc-on-arrive-david-lisnard-annonce-plus-de-100-000-adherents-a-nouvelle-energie-sur-bfmtv/], l'analyse TikTok du 04/11/2026 (7704345704621247776) [https://www.tiktok.com/@david.lisnard/video/7704345704621247776] et l'analyse site du 10/07/2026 « À Saint-Raphaël, David Lisnard lance sa campagne pour «faire gagner la France qui fait» » [https://www.unenouvelleenergie.fr/a-saint-raphael-david-lisnard-lance-sa-campagne-pour-faire-gagner-la-france-qui-fait/]. Une modification de la seule Constitution française ne suffirait pas, du point de vue de la Cour de justice, à écarter les obligations européennes."
+    },
+    {
+      "texte": "Réviser la Convention européenne des droits de l'homme par accord entre les États et, en attendant, permettre au Parlement, par un vote exprès, de s'en écarter sur un point précis.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article 15 de la Convention n'autorise des dérogations qu'en cas de guerre ou d'autre danger public menaçant la vie de la nation, dans la stricte mesure exigée, et exclut certaines dispositions. Les réserves ne sont prévues qu'à la signature ou à la ratification (article 57) ; la dénonciation est régie par l'article 58. Les traités priment sur les lois (article 55 de la Constitution).",
+      "competence": "État et États parties à la Convention (Conseil de l'Europe)",
+      "precedents": "non établi",
+      "verdict": "difficilement_faisable",
+      "conditions": [
+        "Obtenir l'accord des autres États parties pour modifier la Convention.",
+        "Modifier l'article 55 si la France veut pouvoir écarter la Convention en droit interne par un simple vote parlementaire."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Un vote national n'effacerait pas, à lui seul, les obligations internationales de la France. Les pays présentés comme prêts à revoir la Convention ne sont pas nommés."
+    },
+    {
+      "texte": "Introduire des clauses de revoyure et des clauses de sortie dans les accords internationaux.",
+      "cout": "non établi",
+      "cadre_juridique": "Le Président négocie et ratifie les traités (article 52). Plusieurs catégories de traités doivent être approuvées par une loi (article 53).",
+      "competence": "État",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Obtenir l'accord des autres parties à chaque accord lors de la négociation.",
+        "Renégocier séparément les accords déjà en vigueur."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. L'entretien ne précise pas si la mesure vise seulement les futurs accords."
+    },
+    {
+      "texte": "Diversifier les sources d'approvisionnement en matériaux critiques et en terres rares, au niveau national et européen.",
+      "cout": "non établi",
+      "cadre_juridique": "L'Union européenne a adopté un règlement sur les matières premières critiques fixant des objectifs de sécurité d'approvisionnement à l'horizon 2030. Les traités relèvent des articles 52 et 53 de la Constitution.",
+      "competence": "État et UE",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Identifier des fournisseurs alternatifs et conclure des contrats de long terme.",
+        "Financer les projets et coordonner les actions nationales avec celles de l'Union européenne."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Aucun doublon identifié parmi les propositions déjà publiées. Aucun pays fournisseur, calendrier ni montant n'est indiqué."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Comment David Lisnard veut présider la France. — Nouvelle Énergie",
+      "url": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Comment David Lisnard veut présider la France. Entretien exclusif — Le Grand Continent, Benjamin Morel, 28 décembre 2026",
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Texte intégral de la Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Préambule de la Constitution du 27 octobre 1946 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Charte de l'environnement de 2004 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/charte-de-l-environnement-de-2004",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Convention européenne des droits de l'homme — Cour européenne des droits de l'homme",
+      "url": "https://www.echr.coe.int/documents/d/echr/convention_fra",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "La primauté du droit européen — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/FR/legal-content/summary/precedence-of-european-law.html",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Revision of EU treaties — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=LEGISSUM:ai0013",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Protocol (No 22) on the position of Denmark — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:12008E/PRO/22",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "L’Union européenne et ses partenaires commerciaux — Parlement européen",
+      "url": "https://www.europarl.europa.eu/factsheets/fr/sheet/160/l-union-europeenne-et-ses-partenaires-commerciaux",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Traité sur le fonctionnement de l'Union européenne, article 191 — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012E191",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Règlement (UE) 2026/2280 établissant un système commun de retour — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R2280",
+      "consulte_le": "2026-12-30"
+    },
+    {
+      "titre": "Document COM(2025) 945 de la Commission européenne — EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:52025DC0945",
+      "consulte_le": "2026-12-30"
+    }
+  ],
+  "notes": "Les propositions retenues proviennent uniquement des réponses de David Lisnard. Les questions et les hypothèses formulées par Benjamin Morel, ainsi que la présentation éditoriale, ne lui sont pas attribuées. Le texte des questions-réponses republié correspond à celui de l'entretien original consulté. Les chiffres, anecdotes et affirmations sur des tiers cités par David Lisnard n'ont pas été vérifiés indépendamment ; aucun coût n'est établi. Plusieurs mesures proches ont été regroupées. Les sources européennes ont été consultées par des extraits de moteur de recherche. À la question de Benjamin Morel sur une éventuelle démission en l'absence de majorité, David Lisnard ne répond pas directement. Aucune mesure précise n'est détaillée sur la récupération d'un logement par son propriétaire ou sur la fiscalité rétroactive ; ces passages ne sont donc pas retenus comme propositions distinctes."
+}

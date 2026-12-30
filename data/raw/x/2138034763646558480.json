@@ -1,0 +1,24 @@
+{
+  "id": "2138034763646558480",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-29T22:09:45.000Z",
+  "url": "https://x.com/davidlisnard/status/2138034763646558480",
+  "texte": "Bien vu. C’est le cœur de toute ma démarche, du projet pour donner une @Nouv_Energie à la France, de cultiver et favoriser l’esprit entrepreneurial, de permettre à chaque Français, notamment des milieux les plus modestes, d’être maître de sa vie, à notre pays de choisir et maîtriser son destin.\nVivement 2027. \nVive le futur de la France.\n\n#cestlemoment",
+  "citation": {
+    "id": "2137980455807013249",
+    "texte": "▶️ Exclusif - Jérôme Fourquet, invité de LCI : “Maîtres de nos vies” : pourquoi Lisnard séduit\n\n« Lisnard parle à toute cette France qui se sent aujourd’hui confrontée à cet enfer réglementaire. »\n\nJérôme Fourquet, sondeur, essayiste et analyste politique français.\n\n#24hPujadas #LCI #Lisnard #Présidentielle2027 #NouvelleÉnergie #Bureaucratie ⤵️",
+    "auteur_id": "765957157175058432"
+  },
+  "metriques": {
+    "bookmark_count": 45,
+    "impression_count": 41641,
+    "like_count": 1619,
+    "quote_count": 22,
+    "reply_count": 222,
+    "retweet_count": 427
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts ; texte complet récupéré avec get_posts_by_ids)"
+}
