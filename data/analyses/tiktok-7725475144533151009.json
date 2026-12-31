@@ -1,0 +1,31 @@
+{
+  "id": "7725475144533151009",
+  "date": "2026-12-31T14:29:18+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7725475144533151009",
+  "integration": {
+    "type": "tiktok",
+    "id": "7725475144533151009"
+  },
+  "base_du_resume": "image de couverture publique de la publication TikTok et métadonnées ; aucune légende ni transcription exploitable",
+  "resume": "Publication photo du 31 décembre 2026 (15:29, heure de Paris) sur le compte de David Lisnard, sans légende et accompagnée d'une musique. Son image de couverture est un dessin satirique intitulé « Dilemme au centre mou », montrant trois personnages caricaturés sur un banc au bord de la mer. Le personnage du centre demande s'il faut voter pour Mélenchon ou Le Pen afin de faire barrage à David Lisnard. Cette image ne présente aucune proposition de politique publique.",
+  "citations": [
+    "Dilemme au centre mou",
+    "Du coup, on vote Mélenchon ou Le Pen pour faire barrage à David Lisnard ?"
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-31T17:43:42+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-31 soir)",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [
+    {
+      "titre": "Publication TikTok du compte de David Lisnard (image de couverture)",
+      "url": "https://www.tiktok.com/@david.lisnard/video/7725475144533151009",
+      "consulte_le": "2026-12-31"
+    }
+  ],
+  "notes": "Résumé seul. La publication n'a pas de légende et aucun sous-titre n'a été trouvé. L'audio récupéré est associé par TikTok à un morceau de musique ; les tentatives de transcription automatique, y compris avec filtrage de la voix, n'ont donné aucune parole exploitable. Seule l'image de couverture a pu être lue ; l'existence éventuelle d'autres images n'a pas pu être vérifiée. La question citée est celle du personnage du dessin et n'est pas attribuée à David Lisnard. L'auteur du dessin n'est pas identifiable sur l'image. Aucun doublon de cette publication n'a été relevé parmi les analyses publiées."
+}
