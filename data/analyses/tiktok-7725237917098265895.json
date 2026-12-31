@@ -1,0 +1,126 @@
+{
+  "id": "7725237917098265895",
+  "date": "2026-12-30T23:08:43+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7725237917098265895",
+  "integration": {
+    "type": "tiktok",
+    "id": "7725237917098265895"
+  },
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 33 s publiée le 31 décembre 2026 (00:08, heure de Paris) sur le compte de David Lisnard, sans légende. Elle présente un projet scolaire visant à permettre aux familles modestes d'accéder à d'autres établissements en milieu urbain, où la sectorisation favoriserait la ségrégation selon l'intervenant. La vidéo évoque la discipline, l'enseignement des fondamentaux le matin et des compétences socio-comportementales l'après-midi, le choix laissé aux parents, le développement des bourses et des bonifications de financement public pour les établissements agréés accueillant des enfants des milieux les plus modestes.",
+  "citations": [
+    "développer les systèmes de bourses"
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2026-12-31T09:41:37+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2026-12-31 matin)",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Donner aux parents, notamment des milieux les plus modestes, davantage de choix pour l'établissement de leurs enfants, en remettant en cause la sectorisation scolaire en milieu urbain.",
+      "cout": "non établi",
+      "cadre_juridique": "Pour les écoles élémentaires publiques, les familles inscrivent en principe leur enfant dans l'école de leur secteur ; une autre école suppose une dérogation demandée à la mairie, qui n'est pas automatique. Au collège public, l'affectation dépend du secteur géographique ; le conseil départemental arrête les secteurs de recrutement des collèges (code de l’éducation).",
+      "competence": "État (Éducation nationale) ; communes pour les écoles ; départements pour les collèges.",
+      "precedents": "France : des dérogations existent déjà pour inscrire un enfant dans une école ou un collège hors de son secteur. Étranger : non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Modifier les règles d'affectation par secteur avec les collectivités compétentes.",
+        "Fixer des critères d'attribution transparents lorsque la demande dépasse les places disponibles.",
+        "Garantir l'information des familles et l'accès effectif des élèves modestes aux établissements demandés."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : même orientation que l'analyse TikTok du 11/12/2026 [https://www.tiktok.com/@david.lisnard/video/7718180833139461415], l'analyse YouTube du 07/10/2026 [https://www.youtube.com/watch?v=XUUzaVk2ntc], l'analyse du 18/12/2026 sur Valeurs actuelles [https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/] et l'entretien du 29/12/2026 [#site-comment-david-lisnard-veut-presider-la-france]. La vidéo ne détaille ni le périmètre ni la procédure d'affectation ; l'effet attribué à la sectorisation n'est pas évalué ici."
+    },
+    {
+      "texte": "Développer les systèmes de bourses pour faciliter l'accès aux établissements scolaires, notamment pour les familles modestes.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article L. 531-1 du code de l'éducation prévoit une bourse nationale de collège selon les ressources de la famille et le nombre d'enfants à charge. Elle concerne les collèges publics, les collèges privés sous contrat et certains collèges privés habilités.",
+      "competence": "État (Éducation nationale).",
+      "precedents": "France : bourses nationales de collège existantes, attribuées selon les ressources de la famille. Étranger : non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les niveaux scolaires, les établissements et les bénéficiaires concernés.",
+        "Fixer les montants ou plafonds de ressources et inscrire le financement au budget.",
+        "Adapter les textes régissant les bourses si les règles d'attribution changent."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La vidéo ne précise pas s'il s'agit d'augmenter les montants, d'élargir le nombre de bénéficiaires ou de créer de nouvelles aides. Aucun doublon désignant explicitement le développement des bourses n'a été relevé parmi les propositions publiées ; le crédit éducation majoré pour les familles modestes de l'analyse YouTube du 11/12/2026 [https://www.youtube.com/watch?v=pyY5BPgxbXA] poursuit un objectif proche, sans être la même mesure."
+    },
+    {
+      "texte": "Accorder des bonifications dans le financement public aux établissements agréés par l'État qui accueillent des enfants des milieux les plus modestes.",
+      "cout": "non établi",
+      "cadre_juridique": "L'article L. 442-5 du code de l'éducation prévoit que les dépenses de fonctionnement des classes sous contrat sont prises en charge dans les mêmes conditions que celles des classes correspondantes de l'enseignement public. L'articulation entre la catégorie d'établissements « agréés » citée dans la vidéo et les établissements sous contrat n'est pas précisée.",
+      "competence": "État (Éducation nationale) et collectivités territoriales participant au financement des écoles.",
+      "precedents": "France : financement public existant des dépenses de fonctionnement des classes privées sous contrat ; il ne s'agit pas nécessairement d'une bonification identique. Étranger : non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les critères d'agrément et les établissements éligibles.",
+        "Définir le public ouvrant droit à la bonification et le calcul du financement.",
+        "Adapter si nécessaire les règles de financement des établissements et prévoir des contrôles."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Doublon proche : l'analyse du 18/12/2026 sur Valeurs actuelles décrit un financement public modulé avec des bonifications selon la pauvreté, ouvert aux établissements publics et privés sous contrat [https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/]. Voir aussi le crédit éducation de l'analyse YouTube du 11/12/2026 [https://www.youtube.com/watch?v=pyY5BPgxbXA]. Montants, payeurs et critères non précisés."
+    },
+    {
+      "texte": "Organiser la journée scolaire autour de l'exigence sur les fondamentaux le matin et des compétences socio-comportementales l'après-midi.",
+      "cout": "non établi",
+      "cadre_juridique": "Dans le premier degré, l'article D. 521-10 du code de l'éducation fixe la durée hebdomadaire des enseignements. Une répartition généralisée entre matin et après-midi demanderait d'adapter l'organisation des programmes et des emplois du temps, en tenant compte des durées réglementaires.",
+      "competence": "État (Éducation nationale), avec les équipes éducatives ; collectivités pour les locaux et le périscolaire.",
+      "precedents": "non établi",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir les niveaux concernés et la répartition des enseignements.",
+        "Prévoir les personnels et les locaux nécessaires aux activités de l'après-midi.",
+        "Concerter les équipes éducatives, les collectivités et les familles."
+      ],
+      "fiabilite": "faible",
+      "doutes": "Doublon : même organisation dans l'analyse de BFMTV et RMC du 13/10/2026 [https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-et-rmc-lhyper-bureaucratisation-et-lhyper-centralisation-sont-en-train-de-flinguer-nos-enfants/] et dans l'entretien du 29/12/2026 [#site-comment-david-lisnard-veut-presider-la-france]. Les sous-titres automatiques de ce passage sont approximatifs (« compétence douce ») et la formulation exacte est incertaine."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Vidéo TikTok du compte de David Lisnard",
+      "url": "https://www.tiktok.com/@david.lisnard/video/7725237917098265895",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Inscription à l'école élémentaire — Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1865",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Carte scolaire des collèges publics — Service Public",
+      "url": "https://www.service-public.gouv.fr/telecharger-pdf?path=aHR0cHM6Ly93d3cuc2VydmljZS1wdWJsaWMuZ291di5mci9wYXJ0aWN1bGllcnMvdm9zZHJvaXRzL0YyMzIy",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Compétences des départements — Code de l'éducation, Légifrance",
+      "url": "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006166574",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Article L531-1 du Code de l'éducation — Légifrance",
+      "url": "https://circulaire.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006071191&idArticle=LEGIARTI000006525129&dateTexte=&categorieLien=cid",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Bourse des collèges — Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F984?quest0=0",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Article L442-5 du Code de l'éducation — texte reproduit par LegalPlanet",
+      "url": "https://legalplanet.pro/article-l442-5-du-code-de-leducation/",
+      "consulte_le": "2026-12-31"
+    },
+    {
+      "titre": "Article D521-10 du Code de l'éducation — vLex France",
+      "url": "https://vlex.fr/vid/article-d521-10-code-909356924",
+      "consulte_le": "2026-12-31"
+    }
+  ],
+  "notes": "Analyse fondée sur les sous-titres automatiques, non relus, conservés en local seulement. La vidéo n'a pas de légende et ne chiffre aucune mesure. L'appel à retrouver de la discipline reste général et n'est pas compté comme une proposition distincte. Les sources juridiques externes ont été consultées par des extraits de moteur de recherche. Les affirmations sur les effets de la sectorisation ne sont pas vérifiées ici."
+}

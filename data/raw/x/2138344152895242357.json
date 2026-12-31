@@ -1,0 +1,24 @@
+{
+  "id": "2138344152895242357",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2026-12-30T18:39:09.000Z",
+  "url": "https://x.com/davidlisnard/status/2138344152895242357",
+  "texte": "Comme beaucoup de ceux qui vous le commentent ne l’ont pas lu, je vous livre l’entretien qui fait causer 😎. \nÀ votre sagacité ! https://t.co/UCoDRXl43x",
+  "citation": {
+    "id": "2137440421844341010",
+    "texte": "Comment @davidlisnard veut présider la France.\n\nNous publions aujourd’hui le sixième et dernier entretien fleuve signé @BenjaminMorel63 avec les six principaux candidats à la présidentielle.\n\nÀ lire absolument.\nhttps://t.co/JVoPNjGL9t",
+    "auteur_id": "1010290538086653953"
+  },
+  "metriques": {
+    "bookmark_count": 64,
+    "impression_count": 50189,
+    "like_count": 1753,
+    "quote_count": 17,
+    "reply_count": 193,
+    "retweet_count": 458
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts)"
+}
