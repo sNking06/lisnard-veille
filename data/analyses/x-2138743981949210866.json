@@ -1,0 +1,108 @@
+{
+  "id": "2138743981949210866",
+  "date": "2026-12-31T21:07:55.000Z",
+  "source": "x",
+  "lien": "https://x.com/davidlisnard/status/2138743981949210866",
+  "integration": {
+    "type": "x",
+    "id": "2138743981949210866"
+  },
+  "base_du_resume": "texte complet de la publication (note_tweet via get_posts_by_ids) ; le champ text était tronqué",
+  "resume": "Publication X du 31 décembre 2026 (22:07, heure de Paris), message de vœux de David Lisnard pour 2027, accompagné de deux images. Il présente quatre libertés : produire et entreprendre en réduisant les normes inutiles ou contradictoires, les charges et les dépenses bureaucratiques ; se constituer une retraite avec une part obligatoire de capitalisation ; choisir l'école de ses enfants ; jouir du fruit de son travail en cotisant moins pour gagner plus. Il relie ces libertés à la prospérité, à la santé, à la sécurité et à la place de la France, et indique qu'il consacrera ses forces à l'élection présidentielle.",
+  "citations": [
+    "en introduisant une part obligatoire de capitalisation dans notre système",
+    "Liberté de choisir l’école de ses enfants",
+    "en cotisant moins pour gagner plus"
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2027-01-01T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2027-01-01 matin)",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Réduire massivement les normes jugées inutiles ou contradictoires, les charges excessives et les dépenses bureaucratiques, afin de favoriser la production et l'entreprise.",
+      "cout": "non établi : la publication ne chiffre ni les normes visées ni les économies attendues.",
+      "cadre_juridique": "L'article 34 de la Constitution répartit le domaine de la loi ; une partie des normes relève du pouvoir réglementaire. La suppression ou la simplification dépend donc du niveau de la norme (loi, décret, règle européenne).",
+      "competence": "État (Parlement et pouvoir réglementaire) ; Union européenne pour les normes issues du droit de l'UE.",
+      "precedents": "non établi pour un programme de réduction massive. Doublon de fond : le programme Portalis de l'entretien du 29/12/2026 vise à supprimer les normes excessives ou contradictoires ; l'article de Saint-Raphaël du 10/07/2026 propose de supprimer les règles jugées inutiles.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Identifier les normes, charges et dépenses visées, et leur niveau juridique.",
+        "Modifier ou abroger chaque texte selon la procédure qui lui est applicable.",
+        "Respecter le droit de l'Union lorsque la norme en découle."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La publication ne précise ni le périmètre, ni le calendrier, ni les textes concernés. Les effets attendus sur la production ne sont pas évalués ici."
+    },
+    {
+      "texte": "Introduire une part obligatoire de capitalisation dans le système de retraite.",
+      "cout": "non établi : la publication ne fixe ni taux ni coût de transition. Le Conseil d'orientation des retraites (dossier du 18/12/2025) indique qu'un passage même partiel vers la capitalisation peut impliquer une double cotisation des actifs, une mise à contribution des retraités, ou une prise en charge par l'État.",
+      "cadre_juridique": "L'article 34 de la Constitution confie à la loi les principes fondamentaux de la sécurité sociale. Les lois de financement de la sécurité sociale fixent les conditions générales de son équilibre.",
+      "competence": "État (Parlement, loi de financement de la sécurité sociale) ; réglementation financière des placements, y compris au niveau européen.",
+      "precedents": "Le COR mentionne des expériences étrangères aux modalités variables. Même mesure déjà analysée, notamment dans l'article de Saint-Raphaël du 10/07/2026 et le TikTok 7709119719122521376.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Fixer le taux, les personnes concernées et le mode de gestion.",
+        "Financer la transition tout en versant les pensions du système par répartition.",
+        "Encadrer les risques financiers et les garanties."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon : même proposition que l'analyse de Saint-Raphaël du 10/07/2026. Le taux et le financement de la transition ne sont pas précisés."
+    },
+    {
+      "texte": "Permettre aux familles de choisir l'école de leurs enfants.",
+      "cout": "non établi",
+      "cadre_juridique": "Pour les écoles élémentaires publiques, l'inscription se fait en principe dans l'école du secteur ; une autre école suppose une dérogation, qui n'est pas automatique. Au collège public, l'affectation dépend du secteur de recrutement.",
+      "competence": "État (Éducation nationale) ; communes pour les écoles ; départements pour les collèges.",
+      "precedents": "France : des dérogations existent déjà pour une inscription hors secteur. Étranger : non établi.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Modifier les règles d'affectation par secteur avec les collectivités compétentes.",
+        "Fixer des critères lorsque la demande dépasse les places disponibles.",
+        "Préciser si le choix porte sur le public, le privé, ou les deux."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "Doublon de fond avec le projet scolaire déjà analysé, notamment le TikTok 7725237917098265895 du 31/12/2026 et l'entretien du 29/12/2026. La publication ne détaille pas la procédure."
+    },
+    {
+      "texte": "Réduire les cotisations afin que chacun puisse gagner davantage en cotisant moins.",
+      "cout": "non établi : la publication ne chiffre ni la baisse des cotisations ni la perte de recettes.",
+      "cadre_juridique": "L'article 34 de la Constitution confie à la loi les principes fondamentaux de la sécurité sociale ; les lois de financement de la sécurité sociale déterminent les conditions générales de son équilibre financier.",
+      "competence": "État (loi de financement de la sécurité sociale ou loi ordinaire).",
+      "precedents": "non établi. Doublon de fond : l'article de Saint-Raphaël du 10/07/2026 propose de réduire fortement les cotisations patronales et salariales afin d'augmenter les salaires nets.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Préciser les cotisations concernées, le montant et le calendrier.",
+        "Financer la perte de recettes ou ajuster les prestations.",
+        "Définir les effets sur les droits ouverts par les cotisations."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La publication ne dit pas quelles cotisations seraient baissées, ni comment les prestations seraient financées."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Publication X de David Lisnard, vœux pour 2027",
+      "url": "https://x.com/davidlisnard/status/2138743981949210866",
+      "consulte_le": "2027-01-01"
+    },
+    {
+      "titre": "COR, dossier du 18 décembre 2025 sur les réserves et la capitalisation",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2025-12/Dossier%20en%20bref_18.12.2025.pdf",
+      "consulte_le": "2027-01-01"
+    },
+    {
+      "titre": "Constitution du 4 octobre 1958 — Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "consulte_le": "2027-01-01"
+    },
+    {
+      "titre": "Inscription à l'école élémentaire — Service Public",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1865",
+      "consulte_le": "2026-12-31"
+    }
+  ],
+  "notes": "Le texte affiché par get_users_posts s'arrêtait à « Liberté de produire et d'entreprendre, en » suivi du lien des images. Le texte complet a été récupéré avec get_posts_by_ids (note_tweet). Les deux images jointes n'ont pas été utilisées pour le résumé. Les affirmations générales sur 2026 et sur les effets des libertés citées ne sont pas vérifiées."
+}

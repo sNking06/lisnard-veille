@@ -1,0 +1,31 @@
+{
+  "id": "7725569336521395495",
+  "date": "2026-12-31T20:34:49+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7725569336521395495",
+  "integration": {
+    "type": "tiktok",
+    "id": "7725569336521395495"
+  },
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 95 secondes publiée le 31 décembre 2026 (21:34, heure de Paris) sur le compte de David Lisnard, sans légende. Il adresse des vœux de bonne année, de santé, de paix et de prospérité, et salue les personnes qui travaillent la nuit de la Saint-Sylvestre, notamment celles qui protègent, soignent, ainsi que les commerçants et restaurateurs. Il formule des espoirs : que le mérite soit récompensé, que l'on gagne plus en cotisant moins, un système de soins plus performant, le retour de l'ordre et de la sécurité, et la confiance de la jeunesse face aux enjeux technologiques. Il n'y décrit pas de mesure précise.",
+  "citations": [
+    "bonne année à tous",
+    "cet espoir que l'on gagne plus en cotisant que moi"
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2027-01-01T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2027-01-01 matin)",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [
+    {
+      "titre": "Vidéo TikTok du compte de David Lisnard",
+      "url": "https://www.tiktok.com/@david.lisnard/video/7725569336521395495",
+      "consulte_le": "2027-01-01"
+    }
+  ],
+  "notes": "Résumé seul : les orientations sont présentées comme des souhaits, sans dispositif, calendrier ni chiffrage. Les sous-titres automatiques écrivent « cotisant que moi », probablement « cotisant moins », et « Lia » pour l'intelligence artificielle. Thèmes proches du message de vœux publié sur X le même soir (2138743981949210866), qui formule lui des propositions plus explicites ; ces propositions ne sont pas reprises ici. Transcription conservée en local, non publiée."
+}

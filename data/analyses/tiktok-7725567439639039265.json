@@ -1,0 +1,31 @@
+{
+  "id": "7725567439639039265",
+  "date": "2026-12-31T20:27:25+00:00",
+  "source": "tiktok",
+  "lien": "https://www.tiktok.com/@david.lisnard/video/7725567439639039265",
+  "integration": {
+    "type": "tiktok",
+    "id": "7725567439639039265"
+  },
+  "base_du_resume": "sous-titres automatiques TikTok (non relus) ; vidéo sans légende",
+  "resume": "Vidéo d'environ 108 secondes publiée le 31 décembre 2026 (21:27, heure de Paris) sur le compte de David Lisnard, sans légende. Une voix off retrace la campagne de Nouvelle Énergie : candidature annoncée, réunions publiques, résultats municipaux à Cannes, nombre d'adhérents et évolution dans des sondages attribués à l'Ifop, puis le meeting de Lyon. Elle salue les militants et évoque l'échéance du 11 avril. Aucune mesure de politique publique n'y est formulée.",
+  "citations": [
+    "il s'est vraiment passé quelque chose",
+    "cap vers le 11/04"
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2027-01-01T09:50:00+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2027-01-01 matin)",
+  "analyse_realisee": false,
+  "propositions": [],
+  "sources": [
+    {
+      "titre": "Vidéo TikTok du compte de David Lisnard",
+      "url": "https://www.tiktok.com/@david.lisnard/video/7725567439639039265",
+      "consulte_le": "2027-01-01"
+    }
+  ],
+  "notes": "Résumé seul. Les sous-titres nomment David Lisnard à la troisième personne ; la voix n'est pas identifiée ici comme étant la sienne. Les chiffres d'adhérents, de scores et de sondages cités dans la vidéo ne sont pas vérifiés. Les sous-titres automatiques déforment certains noms et dates. La transcription est conservée en local et n'est pas publiée. Aucun doublon exact de cette vidéo n'a été relevé ; le meeting de Lyon a déjà fait l'objet d'articles du site."
+}
