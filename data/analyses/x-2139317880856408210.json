@@ -1,0 +1,97 @@
+{
+  "id": "2139317880856408210",
+  "date": "2027-01-02T11:08:24.000Z",
+  "source": "x",
+  "lien": "https://x.com/davidlisnard/status/2139317880856408210",
+  "integration": {
+    "type": "x",
+    "id": "2139317880856408210"
+  },
+  "base_du_resume": "texte complet de la publication (note_tweet via get_posts_by_ids) ; le champ text était tronqué",
+  "resume": "Publication X du 2 janvier 2027 (12:08, heure de Paris). David Lisnard évoque une série de cyberattaques visant des services et institutions publics, ainsi qu'un pirate qui affirme détenir des données du ministère du Logement concernant 13,3 millions de personnes. Il attribue ces risques à la quantité de données collectées et centralisées par l'État. Au nom de Nouvelle Énergie, il propose, en citant l'exemple des armées, de rendre obligatoires des tests réguliers des systèmes informatiques sensibles de l'État par des experts indépendants et autorisés, avec des primes à la découverte de failles, des délais impératifs de correction et des responsables tenus de rendre des comptes. Il propose aussi de réduire la collecte de données personnelles par l'administration.",
+  "citations": [
+    "nous rendrons obligatoires ces tests réguliers pour tous les systèmes informatiques sensibles de l’État.",
+    "Des primes à la découverte de failles. Des délais impératifs de correction.",
+    "nous mettrons fin à la boulimie administrative de données personnelles."
+  ],
+  "statut": "ok",
+  "analyse_ia": true,
+  "avertissement": "Analyse générée par IA, peut contenir des erreurs.",
+  "genere_le": "2027-01-02T17:39:37+01:00",
+  "genere_par": "Grok Bot (routine Veille Lisnard 2027-01-02 soir)",
+  "analyse_realisee": true,
+  "propositions": [
+    {
+      "texte": "Rendre obligatoires des tests de sécurité réguliers de tous les systèmes informatiques sensibles de l'État, réalisés par des experts indépendants et autorisés, avec des primes à la découverte de failles, des délais impératifs de correction et la désignation de responsables tenus de rendre des comptes.",
+      "cout": "non établi : la publication ne chiffre ni les audits, ni les primes, ni les corrections.",
+      "cadre_juridique": "Selon l'ANSSI, la gouvernance de la sécurité numérique des ministères et de leurs établissements publics repose notamment sur le décret n° 2019-1088 modifié par le décret n° 2022-513 du 8 avril 2022, et rend les dirigeants exécutifs des établissements publics d'État responsables de cette sécurité, avec une évaluation annuelle de son niveau. L'article 323-1 du Code pénal punit l'accès ou le maintien frauduleux dans un système de traitement automatisé de données : les tests doivent donc être autorisés. Le CERT-FR reçoit, qualifie et transmet les déclarations de vulnérabilités aux entités concernées.",
+      "competence": "État (gouvernement, ministères et établissements publics d'État, avec l'ANSSI et la DINUM) ; Parlement si la mesure modifie des dispositions législatives, notamment le droit pénal.",
+      "precedents": "France : le ministère des Armées a lancé en 2019, avec le COMCYBER, un programme annuel de prime à la recherche de failles mobilisant des chasseurs volontaires sélectionnés en interne (article de 2023). Le ministère indique qu'en 2025, près de 150 vulnérabilités ont été remontées sur plus d'une quinzaine de cibles, sites et applications du ministère. Étranger : aucun précédent étranger précis consulté.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Définir la liste des systèmes sensibles, la fréquence des tests et les modalités de sélection et de vérification des experts.",
+        "Donner aux experts une autorisation écrite précisant le périmètre des tests et organiser la transmission confidentielle des failles, notamment en lien avec le CERT-FR.",
+        "Adapter les modalités aux systèmes couverts par le secret de la défense nationale.",
+        "Fixer les délais de correction selon la gravité des failles et prévoir des délais transitoires pour les systèmes qui ne peuvent pas être corrigés immédiatement.",
+        "Définir les règles d'attribution des primes et assurer le financement des audits, des primes et des équipes chargées des corrections.",
+        "Articuler le dispositif avec la gouvernance et les responsabilités existantes."
+      ],
+      "fiabilite": "moyenne",
+      "doutes": "La publication ne précise ni la périodicité, ni les délais, ni le montant des primes, ni la nature des comptes à rendre. Le dispositif des armées décrit par le ministère mobilise des volontaires sélectionnés en interne, alors que la proposition porte sur des experts indépendants. Les informations du ministère des Armées et l'article 323-1 du Code pénal ont été lus à partir d'extraits de moteur de recherche ; le texte du décret n° 2022-513 n'a pas été lu directement."
+    },
+    {
+      "texte": "Mettre fin à ce que la publication appelle la « boulimie administrative » de données personnelles, afin de réduire les données que l'État collecte et qui pourraient être volées.",
+      "cout": "non établi : la publication ne chiffre ni les coûts d'adaptation des systèmes ni les économies éventuelles.",
+      "cadre_juridique": "L'article 5 du RGPD impose déjà la minimisation : les données doivent être adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées. Il limite aussi leur durée de conservation. L'article 6 prévoit le respect d'une obligation légale et l'exécution d'une mission d'intérêt public ou de l'autorité publique parmi les bases légales d'un traitement ; ces fondements sont définis par le droit de l'Union ou de l'État membre.",
+      "competence": "État (Parlement ou pouvoir réglementaire, selon le texte qui fonde chaque traitement) et collectivités territoriales pour leurs propres traitements ; Union européenne pour le RGPD et les traitements qu'elle impose.",
+      "precedents": "non établi pour un programme général de réduction de la collecte administrative.",
+      "verdict": "faisable_sous_conditions",
+      "conditions": [
+        "Recenser les données collectées par les administrations et distinguer celles qui sont nécessaires à leurs missions de celles qui ne le sont pas.",
+        "Modifier les textes législatifs ou réglementaires qui imposent la collecte des données qu'il serait décidé de ne plus recueillir, dans le respect du droit de l'Union.",
+        "Adapter les formulaires et les systèmes d'information sans empêcher l'instruction des droits et des services publics.",
+        "Définir les règles de conservation et de suppression des données déjà collectées."
+      ],
+      "fiabilite": "faible",
+      "doutes": "La publication ne précise ni les données ou administrations visées, ni les moyens, ni le calendrier. Réduire la collecte diminue la quantité de données exposées, mais ne protège pas à lui seul les données qui restent conservées."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Publication X de David Lisnard sur la cybersécurité de l'État",
+      "url": "https://x.com/davidlisnard/status/2139317880856408210",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "ANSSI — Cadre de gouvernance de la sécurité numérique de l'État (PSSIE)",
+      "url": "https://cyber.gouv.fr/cadre-de-gouvernance-de-la-securite-numerique-de-letat-pssie",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "ANSSI — Déclaration de vulnérabilités auprès du CERT-FR",
+      "url": "https://cyber.gouv.fr/declaration-vulnerabilites",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "Article 323-1 du Code pénal (Pappers Justice)",
+      "url": "https://justice.pappers.fr/loi/LEGITEXT000006070719/article/LEGIARTI000047052655",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "Ministère des Armées — Bug Bounty : faites la chasse aux bugs ! (2023)",
+      "url": "https://www.defense.gouv.fr/comcyber/actualites/bug-bounty-faites-chasse-aux-bugs",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "Ministère des Armées — Bug Bounty 2025 : les meilleurs chasseurs récompensés",
+      "url": "https://www.defense.gouv.fr/comcyber/actualites/bug-bounty-2025-meilleurs-chasseurs-recompenses",
+      "consulte_le": "2027-01-02"
+    },
+    {
+      "titre": "CNIL — RGPD, chapitre II : principes (articles 5 et 6)",
+      "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2",
+      "consulte_le": "2027-01-02"
+    }
+  ],
+  "notes": "Le texte complet a été récupéré avec get_posts_by_ids (note_tweet). Les cyberattaques mentionnées au début de la publication n'ont pas été vérifiées. Pour le ministère du Logement, la publication rapporte elle-même l'affirmation d'un pirate concernant des données de 13,3 millions de personnes : ce chiffre est non établi ici. Le nombre de près de 150 vulnérabilités remontées en 2025 au ministère des Armées correspond à ce qu'indique ce ministère. Aucune analyse antérieure portant sur ces deux propositions n'a été trouvée dans le dépôt."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2139317880856408210",
+  "reseau": "x",
+  "compte": "davidlisnard",
+  "date": "2027-01-02T11:08:24.000Z",
+  "url": "https://x.com/davidlisnard/status/2139317880856408210",
+  "texte": "Le cadastre. Les amendes. Les titres d’identité. L’Assemblée nationale. Parcoursup.\n\nEn dix jours, cinq cyberattaques au cœur de nos institutions. Et depuis hier soir, un pirate affirme détenir des données du ministère du Logement concernant 13,3 millions de personnes : identités, revenus, enfants, demandes de HLM…\n\nVoilà l’État obèse dans sa version numérique : il exige tout, centralise tout, mais ne sait pas protéger ce qu’il collecte.\n\nIl existe pourtant des Français capables de déceler ces failles avant les criminels : les hackers éthiques.\n\nNos armées font appel à eux depuis 2019. En 2025, ils y ont détecté près de 150 vulnérabilités.\n\nCe qui contribue à protéger nos armées doit aussi protéger tous les Français.\n\nAvec @Nouv_Energie, nous rendrons obligatoires ces tests réguliers pour tous les systèmes informatiques sensibles de l’État.\n\nDes experts indépendants et autorisés. Des primes à la découverte de failles. Des délais impératifs de correction. Des responsables qui rendent des comptes.\n\nEt nous mettrons fin à la boulimie administrative de données personnelles.\n\nCar ce que l’État ne collecte pas, personne ne peut le lui voler.\n\nLa France a eu ses corsaires. Mobilisons ceux du XXIᵉ siècle, avant que les pirates ne forcent les portes de l’État.",
+  "citation": null,
+  "metriques": {
+    "bookmark_count": 84,
+    "impression_count": 102015,
+    "like_count": 3631,
+    "quote_count": 82,
+    "reply_count": 346,
+    "retweet_count": 777
+  },
+  "type": "texte",
+  "statut": "ok",
+  "collecte_par": "Grok Bot (MCP X natif, get_users_posts ; texte complet récupéré avec get_posts_by_ids)"
+}
